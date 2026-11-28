@@ -1,0 +1,634 @@
+{
+  "id": "transport",
+  "emoji": "🚆",
+  "image": "",
+  "title": {
+    "en": "Transport",
+    "ur": "سفر کے ذرائع (ٹرین، بس، ٹیکسی)",
+    "nl": "Vervoer"
+  },
+  "words": [
+    {
+      "id": "train",
+      "emoji": "🚆",
+      "en": "train",
+      "ur": "ٹرین، ریل گاڑی",
+      "nl": "trein",
+      "image": ""
+    },
+    {
+      "id": "train-station",
+      "emoji": "🚉",
+      "en": "train station",
+      "ur": "ریلوے اسٹیشن",
+      "nl": "station",
+      "image": ""
+    },
+    {
+      "id": "bus",
+      "emoji": "🚌",
+      "en": "bus",
+      "ur": "بس",
+      "nl": "bus",
+      "image": ""
+    },
+    {
+      "id": "bus-stop",
+      "emoji": "🚏",
+      "en": "bus stop",
+      "ur": "بس اسٹاپ",
+      "nl": "bushalte",
+      "image": ""
+    },
+    {
+      "id": "tram",
+      "emoji": "🚋",
+      "en": "tram",
+      "ur": "ٹرام",
+      "nl": "tram",
+      "image": ""
+    },
+    {
+      "id": "metro",
+      "emoji": "🚇",
+      "en": "metro",
+      "ur": "میٹرو",
+      "nl": "metro",
+      "image": ""
+    },
+    {
+      "id": "taxi",
+      "emoji": "🚕",
+      "en": "taxi",
+      "ur": "ٹیکسی",
+      "nl": "taxi",
+      "image": ""
+    },
+    {
+      "id": "ticket",
+      "emoji": "🎫",
+      "en": "ticket",
+      "ur": "ٹکٹ",
+      "nl": "kaartje",
+      "image": ""
+    },
+    {
+      "id": "return-ticket",
+      "emoji": "🔄",
+      "en": "return ticket",
+      "ur": "آنے جانے کا ٹکٹ",
+      "nl": "retourtje",
+      "image": ""
+    },
+    {
+      "id": "single-ticket",
+      "emoji": "➡️",
+      "en": "single ticket",
+      "ur": "ایک طرف کا ٹکٹ",
+      "nl": "enkele reis",
+      "image": ""
+    },
+    {
+      "id": "ov-chipkaart-travel-card",
+      "emoji": "💳",
+      "en": "OV-chipkaart, travel card",
+      "ur": "سفری کارڈ (او وی چپ کارٹ)",
+      "nl": "OV-chipkaart",
+      "image": ""
+    },
+    {
+      "id": "platform",
+      "emoji": "🛤️",
+      "en": "platform",
+      "ur": "پلیٹ فارم",
+      "nl": "spoor, perron",
+      "image": ""
+    },
+    {
+      "id": "ticket-machine",
+      "emoji": "🏧",
+      "en": "ticket machine",
+      "ur": "ٹکٹ مشین",
+      "nl": "kaartautomaat",
+      "image": ""
+    },
+    {
+      "id": "timetable",
+      "emoji": "🕐",
+      "en": "timetable",
+      "ur": "ٹائم ٹیبل",
+      "nl": "dienstregeling",
+      "image": ""
+    },
+    {
+      "id": "stop",
+      "emoji": "🛑",
+      "en": "stop",
+      "ur": "اسٹاپ",
+      "nl": "halte",
+      "image": ""
+    },
+    {
+      "id": "change-transfer",
+      "emoji": "🔁",
+      "en": "change, transfer",
+      "ur": "گاڑی بدلنا",
+      "nl": "overstappen",
+      "image": ""
+    },
+    {
+      "id": "departure",
+      "emoji": "⬅️",
+      "en": "departure",
+      "ur": "روانگی",
+      "nl": "vertrek",
+      "image": ""
+    },
+    {
+      "id": "arrival",
+      "emoji": "➡️",
+      "en": "arrival",
+      "ur": "آمد",
+      "nl": "aankomst",
+      "image": ""
+    },
+    {
+      "id": "exit",
+      "emoji": "🚪",
+      "en": "exit",
+      "ur": "باہر نکلنے کا راستہ",
+      "nl": "uitgang",
+      "image": ""
+    },
+    {
+      "id": "first-class-second-class",
+      "emoji": "📍",
+      "en": "first class / second class",
+      "ur": "فرسٹ کلاس / سیکنڈ کلاس",
+      "nl": "eerste klas / tweede klas",
+      "image": ""
+    },
+    {
+      "id": "check-in-check-out-card",
+      "emoji": "🧾",
+      "en": "check in / check out (card)",
+      "ur": "کارڈ لگانا (اندر / باہر)",
+      "nl": "inchecken / uitchecken",
+      "image": ""
+    },
+    {
+      "id": "delay",
+      "emoji": "⏳",
+      "en": "delay",
+      "ur": "تاخیر",
+      "nl": "vertraging",
+      "image": ""
+    }
+  ],
+  "phrases": [
+    {
+      "id": "which-train-goes-to-utrecht",
+      "emoji": "🚆",
+      "en": "Which train goes to Utrecht?",
+      "ur": "کون سی ٹرین یوٹریکٹ جاتی ہے؟",
+      "nl": "Welke trein gaat naar Utrecht?",
+      "image": ""
+    },
+    {
+      "id": "how-much-is-a-ticket-to",
+      "emoji": "💶",
+      "en": "How much is a ticket to Rotterdam?",
+      "ur": "روٹرڈیم کا ٹکٹ کتنے کا ہے؟",
+      "nl": "Hoeveel kost een kaartje naar Rotterdam?",
+      "image": ""
+    },
+    {
+      "id": "one-ticket-to-amsterdam-central-please",
+      "emoji": "🎫",
+      "en": "One ticket to Amsterdam Central, please.",
+      "ur": "ایمسٹرڈیم سنٹرل کا ایک ٹکٹ، مہربانی۔",
+      "nl": "Eén kaartje naar Amsterdam Centraal, alstublieft.",
+      "image": ""
+    },
+    {
+      "id": "a-return-ticket-please",
+      "emoji": "🔄",
+      "en": "A return ticket, please.",
+      "ur": "آنے جانے کا ٹکٹ، مہربانی۔",
+      "nl": "Een retourtje, alstublieft.",
+      "image": ""
+    },
+    {
+      "id": "which-platform",
+      "emoji": "🛤️",
+      "en": "Which platform?",
+      "ur": "کون سا پلیٹ فارم؟",
+      "nl": "Welk spoor?",
+      "image": ""
+    },
+    {
+      "id": "is-this-the-train-to-the",
+      "emoji": "❓",
+      "en": "Is this the train to The Hague?",
+      "ur": "کیا یہ ٹرین دی ہیگ جا رہی ہے؟",
+      "nl": "Is dit de trein naar Den Haag?",
+      "image": ""
+    },
+    {
+      "id": "does-this-bus-go-to-the",
+      "emoji": "❓",
+      "en": "Does this bus go to the city centre?",
+      "ur": "کیا یہ بس شہر کے مرکز جاتی ہے؟",
+      "nl": "Gaat deze bus naar het centrum?",
+      "image": ""
+    },
+    {
+      "id": "where-do-i-get-off",
+      "emoji": "🛑",
+      "en": "Where do I get off?",
+      "ur": "مجھے کہاں اترنا ہے؟",
+      "nl": "Waar moet ik uitstappen?",
+      "image": ""
+    },
+    {
+      "id": "can-you-tell-me-when-to",
+      "emoji": "🙏",
+      "en": "Can you tell me when to get off, please?",
+      "ur": "کیا آپ مجھے بتا دیں گے کہ کہاں اترنا ہے؟",
+      "nl": "Kunt u mij zeggen wanneer ik moet uitstappen?",
+      "image": ""
+    },
+    {
+      "id": "do-i-need-to-change-trains",
+      "emoji": "🔁",
+      "en": "Do I need to change trains?",
+      "ur": "کیا مجھے ٹرین بدلنی پڑے گی؟",
+      "nl": "Moet ik overstappen?",
+      "image": ""
+    },
+    {
+      "id": "what-time-is-the-next-train",
+      "emoji": "⏰",
+      "en": "What time is the next train?",
+      "ur": "اگلی ٹرین کتنے بجے ہے؟",
+      "nl": "Hoe laat gaat de volgende trein?",
+      "image": ""
+    },
+    {
+      "id": "where-is-the-bus-stop",
+      "emoji": "🚏",
+      "en": "Where is the bus stop?",
+      "ur": "بس اسٹاپ کہاں ہے؟",
+      "nl": "Waar is de bushalte?",
+      "image": ""
+    },
+    {
+      "id": "where-is-the-train-station",
+      "emoji": "🚉",
+      "en": "Where is the train station?",
+      "ur": "ریلوے اسٹیشن کہاں ہے؟",
+      "nl": "Waar is het station?",
+      "image": ""
+    },
+    {
+      "id": "where-can-i-get-a-taxi",
+      "emoji": "🚕",
+      "en": "Where can I get a taxi?",
+      "ur": "ٹیکسی کہاں سے ملے گی؟",
+      "nl": "Waar kan ik een taxi nemen?",
+      "image": ""
+    },
+    {
+      "id": "please-take-me-to-this-address",
+      "emoji": "🏠",
+      "en": "Please take me to this address.",
+      "ur": "برائے مہربانی مجھے اس پتے پر لے چلیں۔",
+      "nl": "Brengt u mij naar dit adres, alstublieft.",
+      "image": ""
+    },
+    {
+      "id": "how-much-will-it-cost",
+      "emoji": "💶",
+      "en": "How much will it cost?",
+      "ur": "کتنے پیسے لگیں گے؟",
+      "nl": "Hoeveel gaat het kosten?",
+      "image": ""
+    },
+    {
+      "id": "can-i-pay-by-card",
+      "emoji": "💳",
+      "en": "Can I pay by card?",
+      "ur": "کیا میں کارڈ سے ادائیگی کر {سکتا/سکتی} ہوں؟",
+      "nl": "Kan ik met de kaart betalen?",
+      "image": ""
+    },
+    {
+      "id": "stop-here-please",
+      "emoji": "🛑",
+      "en": "Stop here, please.",
+      "ur": "یہاں روک دیں، مہربانی۔",
+      "nl": "Stopt u hier, alstublieft.",
+      "image": ""
+    },
+    {
+      "id": "how-does-this-machine-work",
+      "emoji": "🏧",
+      "en": "How does this machine work?",
+      "ur": "یہ مشین کیسے کام کرتی ہے؟",
+      "nl": "Hoe werkt deze automaat?",
+      "image": ""
+    },
+    {
+      "id": "is-this-seat-free",
+      "emoji": "💺",
+      "en": "Is this seat free?",
+      "ur": "کیا یہ سیٹ خالی ہے؟",
+      "nl": "Is deze plaats vrij?",
+      "image": ""
+    },
+    {
+      "id": "i-missed-my-stop",
+      "emoji": "😟",
+      "en": "I missed my stop.",
+      "ur": "میرا اسٹاپ نکل گیا۔",
+      "nl": "Ik heb mijn halte gemist.",
+      "image": ""
+    },
+    {
+      "id": "can-you-help-me-with-my",
+      "emoji": "🧳",
+      "en": "Can you help me with my suitcase?",
+      "ur": "کیا آپ سوٹ کیس میں میری مدد کر سکتے ہیں؟",
+      "nl": "Kunt u mij helpen met mijn koffer?",
+      "image": ""
+    },
+    {
+      "id": "which-train-goes-to-schiphol-airport",
+      "emoji": "✈️",
+      "en": "Which train goes to Schiphol Airport?",
+      "ur": "کون سی ٹرین اسخیپول ایئرپورٹ جاتی ہے؟",
+      "nl": "Welke trein gaat naar Schiphol?",
+      "image": ""
+    },
+    {
+      "id": "how-long-does-it-take",
+      "emoji": "⏱️",
+      "en": "How long does it take?",
+      "ur": "کتنا وقت لگتا ہے؟",
+      "nl": "Hoe lang duurt het?",
+      "image": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "where-do-you-want-to-go",
+      "emoji": "🎫",
+      "en": "Where do you want to go?",
+      "ur": "آپ کہاں جانا چاہتے ہیں؟",
+      "nl": "Waar wilt u naartoe?",
+      "image": "",
+      "answers": [
+        {
+          "en": "To Amsterdam Central, please.",
+          "ur": "ایمسٹرڈیم سنٹرل، مہربانی۔",
+          "nl": "Naar Amsterdam Centraal, alstublieft."
+        },
+        {
+          "en": "To this address.",
+          "ur": "اس پتے پر۔",
+          "nl": "Naar dit adres."
+        },
+        {
+          "en": "To Utrecht.",
+          "ur": "یوٹریکٹ۔",
+          "nl": "Naar Utrecht."
+        }
+      ]
+    },
+    {
+      "id": "single-or-return",
+      "emoji": "🔄",
+      "en": "Single or return?",
+      "ur": "ایک طرف کا یا آنے جانے کا؟",
+      "nl": "Enkele reis of retour?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Single, please.",
+          "ur": "ایک طرف کا، مہربانی۔",
+          "nl": "Enkele reis, alstublieft."
+        },
+        {
+          "en": "Return, please.",
+          "ur": "آنے جانے کا، مہربانی۔",
+          "nl": "Retour, alstublieft."
+        }
+      ]
+    },
+    {
+      "id": "first-class-or-second-class",
+      "emoji": "📍",
+      "en": "First class or second class?",
+      "ur": "فرسٹ کلاس یا سیکنڈ کلاس؟",
+      "nl": "Eerste of tweede klas?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Second class, please.",
+          "ur": "سیکنڈ کلاس، مہربانی۔",
+          "nl": "Tweede klas, alstublieft."
+        },
+        {
+          "en": "First class.",
+          "ur": "فرسٹ کلاس۔",
+          "nl": "Eerste klas."
+        }
+      ]
+    },
+    {
+      "id": "how-would-you-like-to-pay",
+      "emoji": "💳",
+      "en": "How would you like to pay?",
+      "ur": "آپ کیسے ادائیگی کریں گے؟",
+      "nl": "Hoe wilt u betalen?",
+      "image": "",
+      "answers": [
+        {
+          "en": "By card.",
+          "ur": "کارڈ سے۔",
+          "nl": "Met de kaart."
+        },
+        {
+          "en": "In cash.",
+          "ur": "نقد۔",
+          "nl": "Contant."
+        }
+      ]
+    },
+    {
+      "id": "ticket-please",
+      "emoji": "🎫",
+      "en": "Ticket, please.",
+      "ur": "ٹکٹ دکھائیں، مہربانی۔",
+      "nl": "Uw kaartje, alstublieft.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Here you are.",
+          "ur": "یہ لیجیے۔",
+          "nl": "Alstublieft."
+        },
+        {
+          "en": "Here is my card.",
+          "ur": "یہ میرا کارڈ ہے۔",
+          "nl": "Hier is mijn kaart."
+        },
+        {
+          "en": "Sorry, where can I buy a ticket?",
+          "ur": "معاف کیجیے، ٹکٹ کہاں سے ملے گا؟",
+          "nl": "Sorry, waar kan ik een kaartje kopen?"
+        }
+      ]
+    },
+    {
+      "id": "did-you-check-in-with-your",
+      "emoji": "🧾",
+      "en": "Did you check in with your card?",
+      "ur": "کیا آپ نے اپنا کارڈ مشین پر لگایا تھا؟",
+      "nl": "Heeft u ingecheckt met uw kaart?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, I did.",
+          "ur": "جی ہاں، لگایا تھا۔",
+          "nl": "Ja, dat heb ik gedaan."
+        },
+        {
+          "en": "No, sorry. Where do I do that?",
+          "ur": "نہیں، معاف کیجیے۔ کہاں لگانا ہے؟",
+          "nl": "Nee, sorry. Waar moet ik dat doen?"
+        }
+      ]
+    },
+    {
+      "id": "where-are-you-going-taxi-driver",
+      "emoji": "🚕",
+      "en": "Where are you going? (taxi driver)",
+      "ur": "آپ کہاں جائیں گے؟ (ٹیکسی ڈرائیور)",
+      "nl": "Waar gaat u naartoe?",
+      "image": "",
+      "answers": [
+        {
+          "en": "To this address, please.",
+          "ur": "اس پتے پر، مہربانی۔",
+          "nl": "Naar dit adres, alstublieft."
+        },
+        {
+          "en": "To the train station, please.",
+          "ur": "ریلوے اسٹیشن، مہربانی۔",
+          "nl": "Naar het station, alstublieft."
+        }
+      ]
+    },
+    {
+      "id": "do-you-have-luggage",
+      "emoji": "🧳",
+      "en": "Do you have luggage?",
+      "ur": "کیا آپ کے پاس سامان ہے؟",
+      "nl": "Heeft u bagage?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, two suitcases.",
+          "ur": "جی ہاں، دو سوٹ کیس۔",
+          "nl": "Ja, twee koffers."
+        },
+        {
+          "en": "Only this bag.",
+          "ur": "صرف یہ بیگ۔",
+          "nl": "Alleen deze tas."
+        }
+      ]
+    },
+    {
+      "id": "is-this-seat-taken",
+      "emoji": "💺",
+      "en": "Is this seat taken?",
+      "ur": "کیا یہ سیٹ کسی کی ہے؟",
+      "nl": "Is deze plaats bezet?",
+      "image": "",
+      "answers": [
+        {
+          "en": "No, please sit down.",
+          "ur": "نہیں، آپ بیٹھ جائیں۔",
+          "nl": "Nee, gaat u zitten."
+        },
+        {
+          "en": "Yes, sorry. My husband is sitting here.",
+          "ur": "جی ہاں، معاف کیجیے۔ یہاں میرے شوہر بیٹھے ہیں۔",
+          "nl": "Ja, sorry. Mijn man zit hier."
+        }
+      ]
+    },
+    {
+      "id": "this-is-the-last-stop",
+      "emoji": "🛑",
+      "en": "This is the last stop.",
+      "ur": "یہ آخری اسٹاپ ہے۔",
+      "nl": "Dit is de laatste halte.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Okay, thank you.",
+          "ur": "ٹھیک ہے، شکریہ۔",
+          "nl": "Oké, dank u."
+        },
+        {
+          "en": "Oh! How do I get to Leiden?",
+          "ur": "اوہ! لائیڈن کیسے جاؤں؟",
+          "nl": "O! Hoe kom ik in Leiden?"
+        }
+      ]
+    },
+    {
+      "id": "you-need-to-change-at-utrecht",
+      "emoji": "🔁",
+      "en": "You need to change at Utrecht.",
+      "ur": "آپ کو یوٹریکٹ میں گاڑی بدلنی ہوگی۔",
+      "nl": "U moet overstappen in Utrecht.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Okay. Which platform?",
+          "ur": "ٹھیک ہے۔ کون سا پلیٹ فارم؟",
+          "nl": "Oké. Welk spoor?"
+        },
+        {
+          "en": "Can you write it down, please?",
+          "ur": "کیا آپ لکھ کر دے سکتے ہیں؟",
+          "nl": "Kunt u het opschrijven, alstublieft?"
+        }
+      ]
+    },
+    {
+      "id": "the-train-is-delayed",
+      "emoji": "⏳",
+      "en": "The train is delayed.",
+      "ur": "ٹرین لیٹ ہے۔",
+      "nl": "De trein heeft vertraging.",
+      "image": "",
+      "answers": [
+        {
+          "en": "How long?",
+          "ur": "کتنی دیر؟",
+          "nl": "Hoe lang?"
+        },
+        {
+          "en": "Is there another train?",
+          "ur": "کیا کوئی اور ٹرین ہے؟",
+          "nl": "Is er een andere trein?"
+        }
+      ]
+    }
+  ]
+}
