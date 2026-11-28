@@ -1,0 +1,594 @@
+{
+  "id": "directions",
+  "emoji": "🧭",
+  "image": "",
+  "title": {
+    "en": "Directions & finding places",
+    "ur": "راستہ پوچھنا اور جگہ ڈھونڈنا",
+    "nl": "De weg vragen"
+  },
+  "words": [
+    {
+      "id": "left",
+      "emoji": "⬅️",
+      "en": "left",
+      "ur": "بائیں",
+      "nl": "links",
+      "image": ""
+    },
+    {
+      "id": "right",
+      "emoji": "➡️",
+      "en": "right",
+      "ur": "دائیں",
+      "nl": "rechts",
+      "image": ""
+    },
+    {
+      "id": "straight-on",
+      "emoji": "⬆️",
+      "en": "straight on",
+      "ur": "سیدھا",
+      "nl": "rechtdoor",
+      "image": ""
+    },
+    {
+      "id": "turn-back",
+      "emoji": "↩️",
+      "en": "turn back",
+      "ur": "واپس مڑیں",
+      "nl": "teruggaan",
+      "image": ""
+    },
+    {
+      "id": "here",
+      "emoji": "📍",
+      "en": "here",
+      "ur": "یہاں",
+      "nl": "hier",
+      "image": ""
+    },
+    {
+      "id": "there",
+      "emoji": "👉",
+      "en": "there",
+      "ur": "وہاں",
+      "nl": "daar",
+      "image": ""
+    },
+    {
+      "id": "near",
+      "emoji": "🤏",
+      "en": "near",
+      "ur": "قریب",
+      "nl": "dichtbij",
+      "image": ""
+    },
+    {
+      "id": "far",
+      "emoji": "🛣️",
+      "en": "far",
+      "ur": "دور",
+      "nl": "ver",
+      "image": ""
+    },
+    {
+      "id": "street",
+      "emoji": "🛣️",
+      "en": "street",
+      "ur": "گلی، سڑک",
+      "nl": "straat",
+      "image": ""
+    },
+    {
+      "id": "traffic-lights",
+      "emoji": "🚦",
+      "en": "traffic lights",
+      "ur": "ٹریفک کی بتیاں",
+      "nl": "stoplicht",
+      "image": ""
+    },
+    {
+      "id": "crossing",
+      "emoji": "🚸",
+      "en": "crossing",
+      "ur": "سڑک پار کرنے کی جگہ",
+      "nl": "oversteekplaats",
+      "image": ""
+    },
+    {
+      "id": "corner",
+      "emoji": "🔄",
+      "en": "corner",
+      "ur": "کونا، موڑ",
+      "nl": "hoek",
+      "image": ""
+    },
+    {
+      "id": "bridge",
+      "emoji": "🌉",
+      "en": "bridge",
+      "ur": "پل",
+      "nl": "brug",
+      "image": ""
+    },
+    {
+      "id": "map",
+      "emoji": "🗺️",
+      "en": "map",
+      "ur": "نقشہ",
+      "nl": "kaart",
+      "image": ""
+    },
+    {
+      "id": "city-centre",
+      "emoji": "🏙️",
+      "en": "city centre",
+      "ur": "شہر کا مرکز",
+      "nl": "centrum",
+      "image": ""
+    },
+    {
+      "id": "mosque",
+      "emoji": "🕌",
+      "en": "mosque",
+      "ur": "مسجد",
+      "nl": "moskee",
+      "image": ""
+    },
+    {
+      "id": "hospital",
+      "emoji": "🏥",
+      "en": "hospital",
+      "ur": "ہسپتال",
+      "nl": "ziekenhuis",
+      "image": ""
+    },
+    {
+      "id": "pharmacy",
+      "emoji": "💊",
+      "en": "pharmacy",
+      "ur": "دوائیوں کی دکان، فارمیسی",
+      "nl": "apotheek",
+      "image": ""
+    },
+    {
+      "id": "supermarket",
+      "emoji": "🛒",
+      "en": "supermarket",
+      "ur": "سپر مارکیٹ",
+      "nl": "supermarkt",
+      "image": ""
+    },
+    {
+      "id": "bank-cash-machine",
+      "emoji": "🏦",
+      "en": "bank, cash machine",
+      "ur": "بینک، اے ٹی ایم",
+      "nl": "bank, geldautomaat",
+      "image": ""
+    },
+    {
+      "id": "parking",
+      "emoji": "🅿️",
+      "en": "parking",
+      "ur": "پارکنگ",
+      "nl": "parkeerplaats",
+      "image": ""
+    },
+    {
+      "id": "bicycle-path",
+      "emoji": "🚲",
+      "en": "bicycle path",
+      "ur": "سائیکل کا راستہ",
+      "nl": "fietspad",
+      "image": ""
+    },
+    {
+      "id": "upstairs-downstairs",
+      "emoji": "🔝",
+      "en": "upstairs / downstairs",
+      "ur": "اوپر / نیچے",
+      "nl": "boven / beneden",
+      "image": ""
+    },
+    {
+      "id": "opposite",
+      "emoji": "🧭",
+      "en": "opposite",
+      "ur": "سامنے",
+      "nl": "tegenover",
+      "image": ""
+    },
+    {
+      "id": "next-to",
+      "emoji": "🤝",
+      "en": "next to",
+      "ur": "ساتھ، برابر میں",
+      "nl": "naast",
+      "image": ""
+    }
+  ],
+  "phrases": [
+    {
+      "id": "excuse-me-where-is-the-train",
+      "emoji": "🙋",
+      "en": "Excuse me, where is the train station?",
+      "ur": "سنیے، ریلوے اسٹیشن کہاں ہے؟",
+      "nl": "Pardon, waar is het station?",
+      "image": ""
+    },
+    {
+      "id": "where-is-the-nearest-mosque",
+      "emoji": "🕌",
+      "en": "Where is the nearest mosque?",
+      "ur": "سب سے قریبی مسجد کہاں ہے؟",
+      "nl": "Waar is de dichtstbijzijnde moskee?",
+      "image": ""
+    },
+    {
+      "id": "is-there-a-supermarket-near-here",
+      "emoji": "🛒",
+      "en": "Is there a supermarket near here?",
+      "ur": "کیا یہاں قریب کوئی سپر مارکیٹ ہے؟",
+      "nl": "Is er een supermarkt hier in de buurt?",
+      "image": ""
+    },
+    {
+      "id": "how-do-i-get-to-this",
+      "emoji": "🧭",
+      "en": "How do I get to this address?",
+      "ur": "میں اس پتے پر کیسے جاؤں؟",
+      "nl": "Hoe kom ik op dit adres?",
+      "image": ""
+    },
+    {
+      "id": "how-do-i-get-to-the",
+      "emoji": "🧭",
+      "en": "How do I get to the city centre?",
+      "ur": "شہر کے مرکز کیسے جاتے ہیں؟",
+      "nl": "Hoe kom ik in het centrum?",
+      "image": ""
+    },
+    {
+      "id": "is-it-near",
+      "emoji": "🤏",
+      "en": "Is it near?",
+      "ur": "کیا یہ قریب ہے؟",
+      "nl": "Is het dichtbij?",
+      "image": ""
+    },
+    {
+      "id": "is-it-far",
+      "emoji": "🛣️",
+      "en": "Is it far?",
+      "ur": "کیا یہ دور ہے؟",
+      "nl": "Is het ver?",
+      "image": ""
+    },
+    {
+      "id": "can-i-walk-there",
+      "emoji": "🚶",
+      "en": "Can I walk there?",
+      "ur": "کیا میں پیدل جا {سکتا/سکتی} ہوں؟",
+      "nl": "Kan ik er lopen?",
+      "image": ""
+    },
+    {
+      "id": "how-many-minutes-on-foot",
+      "emoji": "⏱️",
+      "en": "How many minutes on foot?",
+      "ur": "پیدل کتنے منٹ ہیں؟",
+      "nl": "Hoeveel minuten lopen?",
+      "image": ""
+    },
+    {
+      "id": "can-you-show-me-on-the",
+      "emoji": "🗺️",
+      "en": "Can you show me on the map?",
+      "ur": "کیا آپ مجھے نقشے پر دکھا سکتے ہیں؟",
+      "nl": "Kunt u het op de kaart laten zien?",
+      "image": ""
+    },
+    {
+      "id": "can-you-write-it-down-please",
+      "emoji": "✍️",
+      "en": "Can you write it down, please?",
+      "ur": "کیا آپ لکھ کر دے سکتے ہیں؟",
+      "nl": "Kunt u het opschrijven, alstublieft?",
+      "image": ""
+    },
+    {
+      "id": "i-am-lost",
+      "emoji": "😟",
+      "en": "I am lost.",
+      "ur": "میں راستہ بھول {گیا/گئی} ہوں۔",
+      "nl": "Ik ben verdwaald.",
+      "image": ""
+    },
+    {
+      "id": "where-am-i",
+      "emoji": "📍",
+      "en": "Where am I?",
+      "ur": "میں کہاں ہوں؟",
+      "nl": "Waar ben ik?",
+      "image": ""
+    },
+    {
+      "id": "i-am-looking-for-this-street",
+      "emoji": "📍",
+      "en": "I am looking for this street.",
+      "ur": "میں یہ گلی ڈھونڈ {رہا/رہی} ہوں۔",
+      "nl": "Ik zoek deze straat.",
+      "image": ""
+    },
+    {
+      "id": "left-or-right",
+      "emoji": "⬅️",
+      "en": "Left or right?",
+      "ur": "بائیں یا دائیں؟",
+      "nl": "Links of rechts?",
+      "image": ""
+    },
+    {
+      "id": "sorry-again-please-slowly",
+      "emoji": "🐢",
+      "en": "Sorry, again please, slowly.",
+      "ur": "معاف کیجیے، دوبارہ، آہستہ آہستہ۔",
+      "nl": "Sorry, nog een keer, langzaam.",
+      "image": ""
+    },
+    {
+      "id": "thank-you-for-your-help",
+      "emoji": "👍",
+      "en": "Thank you for your help.",
+      "ur": "آپ کی مدد کا شکریہ۔",
+      "nl": "Dank u voor uw hulp.",
+      "image": ""
+    },
+    {
+      "id": "where-is-the-toilet",
+      "emoji": "🚻",
+      "en": "Where is the toilet?",
+      "ur": "ٹوائلٹ کہاں ہے؟",
+      "nl": "Waar is het toilet?",
+      "image": ""
+    },
+    {
+      "id": "where-is-the-exit",
+      "emoji": "🚪",
+      "en": "Where is the exit?",
+      "ur": "باہر نکلنے کا راستہ کہاں ہے؟",
+      "nl": "Waar is de uitgang?",
+      "image": ""
+    },
+    {
+      "id": "where-is-the-lift",
+      "emoji": "🛗",
+      "en": "Where is the lift?",
+      "ur": "لفٹ کہاں ہے؟",
+      "nl": "Waar is de lift?",
+      "image": ""
+    },
+    {
+      "id": "watch-out-bicycles",
+      "emoji": "🚲",
+      "en": "Watch out, bicycles!",
+      "ur": "دھیان سے، سائیکلیں آ رہی ہیں!",
+      "nl": "Pas op, fietsers!",
+      "image": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "are-you-lost",
+      "emoji": "🙋",
+      "en": "Are you lost?",
+      "ur": "کیا آپ راستہ بھول گئے ہیں؟",
+      "nl": "Bent u verdwaald?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes. I am looking for this address.",
+          "ur": "جی ہاں۔ میں یہ پتہ ڈھونڈ {رہا/رہی} ہوں۔",
+          "nl": "Ja. Ik zoek dit adres."
+        },
+        {
+          "en": "Yes. Where is the train station?",
+          "ur": "جی ہاں۔ ریلوے اسٹیشن کہاں ہے؟",
+          "nl": "Ja. Waar is het station?"
+        },
+        {
+          "en": "No, thank you. I am okay.",
+          "ur": "نہیں، شکریہ۔ میں ٹھیک ہوں۔",
+          "nl": "Nee, dank u. Het gaat goed."
+        }
+      ]
+    },
+    {
+      "id": "where-do-you-want-to-go",
+      "emoji": "🧭",
+      "en": "Where do you want to go?",
+      "ur": "آپ کہاں جانا چاہتے ہیں؟",
+      "nl": "Waar wilt u naartoe?",
+      "image": "",
+      "answers": [
+        {
+          "en": "To the train station.",
+          "ur": "ریلوے اسٹیشن۔",
+          "nl": "Naar het station."
+        },
+        {
+          "en": "To this address.",
+          "ur": "اس پتے پر۔",
+          "nl": "Naar dit adres."
+        },
+        {
+          "en": "To the city centre.",
+          "ur": "شہر کے مرکز۔",
+          "nl": "Naar het centrum."
+        }
+      ]
+    },
+    {
+      "id": "go-straight-on-then-turn-left",
+      "emoji": "➡️",
+      "en": "Go straight on, then turn left.",
+      "ur": "سیدھا جائیں، پھر بائیں مڑیں۔",
+      "nl": "Ga rechtdoor en dan links.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Straight on, then left. Thank you!",
+          "ur": "سیدھا، پھر بائیں۔ شکریہ!",
+          "nl": "Rechtdoor, dan links. Dank u!"
+        },
+        {
+          "en": "Sorry, can you show me?",
+          "ur": "معاف کیجیے، کیا آپ دکھا سکتے ہیں؟",
+          "nl": "Sorry, kunt u het laten zien?"
+        }
+      ]
+    },
+    {
+      "id": "turn-right-at-the-traffic-lights",
+      "emoji": "🚦",
+      "en": "Turn right at the traffic lights.",
+      "ur": "ٹریفک کی بتیوں سے دائیں مڑیں۔",
+      "nl": "Bij het stoplicht rechtsaf.",
+      "image": "",
+      "answers": [
+        {
+          "en": "At the traffic lights, right. Thank you.",
+          "ur": "بتیوں سے دائیں۔ شکریہ۔",
+          "nl": "Bij het stoplicht rechts. Dank u."
+        },
+        {
+          "en": "Is it far from there?",
+          "ur": "کیا وہاں سے دور ہے؟",
+          "nl": "Is het ver vanaf daar?"
+        }
+      ]
+    },
+    {
+      "id": "it-is-very-close-five-minutes",
+      "emoji": "🤏",
+      "en": "It is very close. Five minutes.",
+      "ur": "یہ بہت قریب ہے۔ پانچ منٹ۔",
+      "nl": "Het is heel dichtbij. Vijf minuten.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Great, thank you!",
+          "ur": "بہت اچھا، شکریہ!",
+          "nl": "Fijn, dank u!"
+        },
+        {
+          "en": "Walking?",
+          "ur": "پیدل؟",
+          "nl": "Lopend?"
+        }
+      ]
+    },
+    {
+      "id": "it-is-far-take-the-bus",
+      "emoji": "🛣️",
+      "en": "It is far. Take the bus.",
+      "ur": "یہ دور ہے۔ بس لے لیں۔",
+      "nl": "Het is ver. Neem de bus.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Which bus?",
+          "ur": "کون سی بس؟",
+          "nl": "Welke bus?"
+        },
+        {
+          "en": "Where is the bus stop?",
+          "ur": "بس اسٹاپ کہاں ہے؟",
+          "nl": "Waar is de bushalte?"
+        }
+      ]
+    },
+    {
+      "id": "it-is-around-the-corner",
+      "emoji": "🔄",
+      "en": "It is around the corner.",
+      "ur": "یہ موڑ کے ساتھ ہی ہے۔",
+      "nl": "Het is om de hoek.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Thank you very much.",
+          "ur": "بہت شکریہ۔",
+          "nl": "Dank u wel."
+        },
+        {
+          "en": "Which corner? Can you show me?",
+          "ur": "کون سا موڑ؟ کیا آپ دکھا سکتے ہیں؟",
+          "nl": "Welke hoek? Kunt u het laten zien?"
+        }
+      ]
+    },
+    {
+      "id": "it-is-on-the-left-next",
+      "emoji": "🧭",
+      "en": "It is on the left, next to the bank.",
+      "ur": "یہ بائیں طرف ہے، بینک کے ساتھ۔",
+      "nl": "Het is links, naast de bank.",
+      "image": "",
+      "answers": [
+        {
+          "en": "On the left, next to the bank. Thanks!",
+          "ur": "بائیں طرف، بینک کے ساتھ۔ شکریہ!",
+          "nl": "Links, naast de bank. Bedankt!"
+        },
+        {
+          "en": "Sorry, please speak slowly.",
+          "ur": "معاف کیجیے، آہستہ بولیں۔",
+          "nl": "Sorry, wilt u langzaam praten?"
+        }
+      ]
+    },
+    {
+      "id": "do-you-have-the-address",
+      "emoji": "🗺️",
+      "en": "Do you have the address?",
+      "ur": "کیا آپ کے پاس پتہ ہے؟",
+      "nl": "Heeft u het adres?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, here it is.",
+          "ur": "جی ہاں، یہ رہا۔",
+          "nl": "Ja, hier is het."
+        },
+        {
+          "en": "Yes, it is on my phone.",
+          "ur": "جی ہاں، میرے فون میں ہے۔",
+          "nl": "Ja, het staat op mijn telefoon."
+        }
+      ]
+    },
+    {
+      "id": "it-is-upstairs-on-the-first",
+      "emoji": "🔝",
+      "en": "It is upstairs, on the first floor.",
+      "ur": "یہ اوپر، پہلی منزل پر ہے۔",
+      "nl": "Het is boven, op de eerste verdieping.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Where are the stairs?",
+          "ur": "سیڑھیاں کہاں ہیں؟",
+          "nl": "Waar is de trap?"
+        },
+        {
+          "en": "Is there a lift?",
+          "ur": "کیا لفٹ ہے؟",
+          "nl": "Is er een lift?"
+        }
+      ]
+    }
+  ]
+}
