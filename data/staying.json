@@ -1,0 +1,583 @@
+{
+  "id": "staying",
+  "emoji": "🏡",
+  "image": "",
+  "title": {
+    "en": "Staying with family / hotel",
+    "ur": "گھر والوں کے پاس یا ہوٹل میں رہنا",
+    "nl": "Logeren bij familie / hotel"
+  },
+  "words": [
+    {
+      "id": "hotel",
+      "emoji": "🏨",
+      "en": "hotel",
+      "ur": "ہوٹل",
+      "nl": "hotel",
+      "image": ""
+    },
+    {
+      "id": "reception",
+      "emoji": "🛎️",
+      "en": "reception",
+      "ur": "استقبالیہ، ریسیپشن",
+      "nl": "receptie",
+      "image": ""
+    },
+    {
+      "id": "booking-reservation",
+      "emoji": "📋",
+      "en": "booking, reservation",
+      "ur": "بکنگ",
+      "nl": "reservering",
+      "image": ""
+    },
+    {
+      "id": "room",
+      "emoji": "🛏️",
+      "en": "room",
+      "ur": "کمرہ",
+      "nl": "kamer",
+      "image": ""
+    },
+    {
+      "id": "key",
+      "emoji": "🔑",
+      "en": "key",
+      "ur": "چابی",
+      "nl": "sleutel",
+      "image": ""
+    },
+    {
+      "id": "key-card",
+      "emoji": "💳",
+      "en": "key card",
+      "ur": "کمرے کا کارڈ",
+      "nl": "sleutelkaart",
+      "image": ""
+    },
+    {
+      "id": "wifi",
+      "emoji": "📶",
+      "en": "wifi",
+      "ur": "وائی فائی",
+      "nl": "wifi",
+      "image": ""
+    },
+    {
+      "id": "password",
+      "emoji": "🔐",
+      "en": "password",
+      "ur": "پاس ورڈ",
+      "nl": "wachtwoord",
+      "image": ""
+    },
+    {
+      "id": "breakfast",
+      "emoji": "🍳",
+      "en": "breakfast",
+      "ur": "ناشتہ",
+      "nl": "ontbijt",
+      "image": ""
+    },
+    {
+      "id": "shower",
+      "emoji": "🚿",
+      "en": "shower",
+      "ur": "شاور، غسل",
+      "nl": "douche",
+      "image": ""
+    },
+    {
+      "id": "bathroom",
+      "emoji": "🛁",
+      "en": "bathroom",
+      "ur": "غسل خانہ",
+      "nl": "badkamer",
+      "image": ""
+    },
+    {
+      "id": "towel",
+      "emoji": "🧻",
+      "en": "towel",
+      "ur": "تولیہ",
+      "nl": "handdoek",
+      "image": ""
+    },
+    {
+      "id": "bed",
+      "emoji": "🛌",
+      "en": "bed",
+      "ur": "بستر",
+      "nl": "bed",
+      "image": ""
+    },
+    {
+      "id": "heating",
+      "emoji": "🔥",
+      "en": "heating",
+      "ur": "ہیٹر، ہیٹنگ",
+      "nl": "verwarming",
+      "image": ""
+    },
+    {
+      "id": "lift",
+      "emoji": "🛗",
+      "en": "lift",
+      "ur": "لفٹ",
+      "nl": "lift",
+      "image": ""
+    },
+    {
+      "id": "floor",
+      "emoji": "🏢",
+      "en": "floor",
+      "ur": "منزل",
+      "nl": "verdieping",
+      "image": ""
+    },
+    {
+      "id": "shoes-off",
+      "emoji": "👟",
+      "en": "shoes off",
+      "ur": "جوتے اتارنا",
+      "nl": "schoenen uit",
+      "image": ""
+    },
+    {
+      "id": "washing-machine",
+      "emoji": "🧺",
+      "en": "washing machine",
+      "ur": "کپڑے دھونے کی مشین",
+      "nl": "wasmachine",
+      "image": ""
+    },
+    {
+      "id": "rubbish-bin",
+      "emoji": "🗑️",
+      "en": "rubbish, bin",
+      "ur": "کوڑا، کوڑے دان",
+      "nl": "afval, prullenbak",
+      "image": ""
+    },
+    {
+      "id": "doorbell",
+      "emoji": "🔔",
+      "en": "doorbell",
+      "ur": "گھنٹی",
+      "nl": "deurbel",
+      "image": ""
+    },
+    {
+      "id": "gift",
+      "emoji": "🎁",
+      "en": "gift",
+      "ur": "تحفہ",
+      "nl": "cadeau",
+      "image": ""
+    },
+    {
+      "id": "quiet",
+      "emoji": "🤫",
+      "en": "quiet",
+      "ur": "خاموشی، آرام سے",
+      "nl": "stil, rustig",
+      "image": ""
+    }
+  ],
+  "phrases": [
+    {
+      "id": "i-have-a-booking-my-name",
+      "emoji": "📋",
+      "en": "I have a booking. My name is Imran Ahmed.",
+      "ur": "میری بکنگ ہے۔ میرا نام عمران احمد ہے۔",
+      "nl": "Ik heb een reservering. Mijn naam is Imran Ahmed.",
+      "image": ""
+    },
+    {
+      "id": "can-i-have-the-key-please",
+      "emoji": "🔑",
+      "en": "Can I have the key, please?",
+      "ur": "کیا مجھے چابی مل سکتی ہے؟",
+      "nl": "Mag ik de sleutel, alstublieft?",
+      "image": ""
+    },
+    {
+      "id": "what-is-the-wifi-password",
+      "emoji": "📶",
+      "en": "What is the wifi password?",
+      "ur": "وائی فائی کا پاس ورڈ کیا ہے؟",
+      "nl": "Wat is het wifi-wachtwoord?",
+      "image": ""
+    },
+    {
+      "id": "what-time-is-breakfast",
+      "emoji": "🍳",
+      "en": "What time is breakfast?",
+      "ur": "ناشتہ کتنے بجے ہے؟",
+      "nl": "Hoe laat is het ontbijt?",
+      "image": ""
+    },
+    {
+      "id": "which-floor-is-my-room",
+      "emoji": "🏢",
+      "en": "Which floor is my room?",
+      "ur": "میرا کمرہ کون سی منزل پر ہے؟",
+      "nl": "Op welke verdieping is mijn kamer?",
+      "image": ""
+    },
+    {
+      "id": "can-i-have-another-towel-please",
+      "emoji": "🧻",
+      "en": "Can I have another towel, please?",
+      "ur": "کیا مجھے ایک اور تولیہ مل سکتا ہے؟",
+      "nl": "Mag ik nog een handdoek, alstublieft?",
+      "image": ""
+    },
+    {
+      "id": "the-room-is-cold",
+      "emoji": "🥶",
+      "en": "The room is cold.",
+      "ur": "کمرہ ٹھنڈا ہے۔",
+      "nl": "De kamer is koud.",
+      "image": ""
+    },
+    {
+      "id": "the-shower-is-not-working",
+      "emoji": "🚿",
+      "en": "The shower is not working.",
+      "ur": "شاور کام نہیں کر رہا۔",
+      "nl": "De douche werkt niet.",
+      "image": ""
+    },
+    {
+      "id": "i-lost-my-key",
+      "emoji": "🔐",
+      "en": "I lost my key.",
+      "ur": "میری چابی گم ہو گئی۔",
+      "nl": "Ik ben mijn sleutel kwijt.",
+      "image": ""
+    },
+    {
+      "id": "can-i-leave-my-suitcase-here",
+      "emoji": "🧳",
+      "en": "Can I leave my suitcase here?",
+      "ur": "کیا میں اپنا سوٹ کیس یہاں چھوڑ {سکتا/سکتی} ہوں؟",
+      "nl": "Mag ik mijn koffer hier laten?",
+      "image": ""
+    },
+    {
+      "id": "thank-you-for-having-me",
+      "emoji": "🙏",
+      "en": "Thank you for having me.",
+      "ur": "مجھے اپنے گھر رکھنے کا شکریہ۔",
+      "nl": "Bedankt dat ik bij jullie mag logeren.",
+      "image": ""
+    },
+    {
+      "id": "this-is-a-small-gift-for",
+      "emoji": "🎁",
+      "en": "This is a small gift for you.",
+      "ur": "یہ آپ کے لیے ایک چھوٹا سا تحفہ ہے۔",
+      "nl": "Dit is een klein cadeautje voor jullie.",
+      "image": ""
+    },
+    {
+      "id": "should-i-take-off-my-shoes",
+      "emoji": "👟",
+      "en": "Should I take off my shoes?",
+      "ur": "کیا میں جوتے اتار دوں؟",
+      "nl": "Moet ik mijn schoenen uitdoen?",
+      "image": ""
+    },
+    {
+      "id": "can-i-take-a-shower",
+      "emoji": "🚿",
+      "en": "Can I take a shower?",
+      "ur": "کیا میں نہا {سکتا/سکتی} ہوں؟",
+      "nl": "Mag ik douchen?",
+      "image": ""
+    },
+    {
+      "id": "can-i-use-the-washing-machine",
+      "emoji": "🧺",
+      "en": "Can I use the washing machine?",
+      "ur": "کیا میں کپڑے دھونے کی مشین استعمال کر {سکتا/سکتی} ہوں؟",
+      "nl": "Mag ik de wasmachine gebruiken?",
+      "image": ""
+    },
+    {
+      "id": "can-i-help-you-in-the",
+      "emoji": "🙋",
+      "en": "Can I help you in the kitchen?",
+      "ur": "کیا میں کچن میں آپ کی مدد کر {سکتا/سکتی} ہوں؟",
+      "nl": "Kan ik helpen in de keuken?",
+      "image": ""
+    },
+    {
+      "id": "i-am-tired-i-want-to",
+      "emoji": "😴",
+      "en": "I am tired. I want to sleep.",
+      "ur": "میں {تھکا ہوا/تھکی ہوئی} ہوں۔ میں سونا {چاہتا/چاہتی} ہوں۔",
+      "nl": "Ik ben moe. Ik wil slapen.",
+      "image": ""
+    },
+    {
+      "id": "what-time-will-you-come-home",
+      "emoji": "🔑",
+      "en": "What time will you come home?",
+      "ur": "آپ گھر کتنے بجے آئیں گے؟",
+      "nl": "Hoe laat komen jullie thuis?",
+      "image": ""
+    },
+    {
+      "id": "i-will-be-back-at-six",
+      "emoji": "🏠",
+      "en": "I will be back at six o'clock.",
+      "ur": "میں چھ بجے واپس {آؤں گا/آؤں گی}۔",
+      "nl": "Ik ben om zes uur terug.",
+      "image": ""
+    },
+    {
+      "id": "the-food-is-delicious",
+      "emoji": "😋",
+      "en": "The food is delicious.",
+      "ur": "کھانا بہت مزیدار ہے۔",
+      "nl": "Het eten is heerlijk.",
+      "image": ""
+    },
+    {
+      "id": "where-do-i-put-the-rubbish",
+      "emoji": "🗑️",
+      "en": "Where do I put the rubbish?",
+      "ur": "کوڑا کہاں ڈالوں؟",
+      "nl": "Waar moet ik het afval laten?",
+      "image": ""
+    },
+    {
+      "id": "sorry-am-i-too-loud",
+      "emoji": "🤫",
+      "en": "Sorry, am I too loud?",
+      "ur": "معاف کیجیے، کیا میں زیادہ شور کر {رہا/رہی} ہوں؟",
+      "nl": "Sorry, ben ik te luid?",
+      "image": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "do-you-have-a-booking",
+      "emoji": "📋",
+      "en": "Do you have a booking?",
+      "ur": "کیا آپ کی بکنگ ہے؟",
+      "nl": "Heeft u een reservering?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, my name is Imran Ahmed.",
+          "ur": "جی ہاں، میرا نام عمران احمد ہے۔",
+          "nl": "Ja, mijn naam is Imran Ahmed."
+        },
+        {
+          "en": "Yes, here is the confirmation.",
+          "ur": "جی ہاں، یہ تصدیق ہے۔",
+          "nl": "Ja, hier is de bevestiging."
+        },
+        {
+          "en": "No. Do you have a room?",
+          "ur": "نہیں۔ کیا آپ کے پاس کمرہ ہے؟",
+          "nl": "Nee. Heeft u een kamer?"
+        }
+      ]
+    },
+    {
+      "id": "can-i-see-your-passport-please",
+      "emoji": "📘",
+      "en": "Can I see your passport, please?",
+      "ur": "کیا میں آپ کا پاسپورٹ دیکھ سکتا ہوں؟",
+      "nl": "Mag ik uw paspoort zien?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, here you are.",
+          "ur": "جی ہاں، یہ لیجیے۔",
+          "nl": "Ja, alstublieft."
+        },
+        {
+          "en": "Of course. One moment.",
+          "ur": "ضرور۔ ایک منٹ۔",
+          "nl": "Natuurlijk. Een moment."
+        }
+      ]
+    },
+    {
+      "id": "how-many-nights",
+      "emoji": "🌙",
+      "en": "How many nights?",
+      "ur": "کتنی راتیں؟",
+      "nl": "Hoeveel nachten?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Three nights.",
+          "ur": "تین راتیں۔",
+          "nl": "Drie nachten."
+        },
+        {
+          "en": "One night only.",
+          "ur": "صرف ایک رات۔",
+          "nl": "Maar één nacht."
+        }
+      ]
+    },
+    {
+      "id": "would-you-like-breakfast",
+      "emoji": "🍳",
+      "en": "Would you like breakfast?",
+      "ur": "کیا آپ ناشتہ لیں گے؟",
+      "nl": "Wilt u ontbijt?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, please.",
+          "ur": "جی ہاں، مہربانی۔",
+          "nl": "Ja, graag."
+        },
+        {
+          "en": "No, thank you.",
+          "ur": "نہیں، شکریہ۔",
+          "nl": "Nee, dank u."
+        }
+      ]
+    },
+    {
+      "id": "did-you-sleep-well",
+      "emoji": "😊",
+      "en": "Did you sleep well?",
+      "ur": "کیا آپ اچھی طرح سوئے؟",
+      "nl": "Heeft u goed geslapen?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, very well, thank you.",
+          "ur": "جی ہاں، بہت اچھی طرح، شکریہ۔",
+          "nl": "Ja, heel goed, dank u."
+        },
+        {
+          "en": "Not really. I was cold.",
+          "ur": "زیادہ نہیں۔ مجھے سردی لگ رہی تھی۔",
+          "nl": "Niet echt. Ik had het koud."
+        }
+      ]
+    },
+    {
+      "id": "are-you-hungry",
+      "emoji": "🍽️",
+      "en": "Are you hungry?",
+      "ur": "کیا آپ کو بھوک لگی ہے؟",
+      "nl": "Heeft u honger?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, a little.",
+          "ur": "جی ہاں، تھوڑی سی۔",
+          "nl": "Ja, een beetje."
+        },
+        {
+          "en": "No, thank you. I ate already.",
+          "ur": "نہیں، شکریہ۔ میں کھا {چکا/چکی} ہوں۔",
+          "nl": "Nee, dank u. Ik heb al gegeten."
+        }
+      ]
+    },
+    {
+      "id": "would-you-like-tea",
+      "emoji": "☕",
+      "en": "Would you like tea?",
+      "ur": "کیا آپ چائے پئیں گے؟",
+      "nl": "Wilt u thee?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, please. With milk.",
+          "ur": "جی ہاں، دودھ کے ساتھ۔",
+          "nl": "Ja, graag. Met melk."
+        },
+        {
+          "en": "No, thank you. Some water, please.",
+          "ur": "نہیں، شکریہ۔ تھوڑا پانی دے دیں۔",
+          "nl": "Nee, dank u. Wat water, graag."
+        }
+      ]
+    },
+    {
+      "id": "make-yourself-at-home",
+      "emoji": "🏠",
+      "en": "Make yourself at home.",
+      "ur": "اسے اپنا ہی گھر سمجھیں۔",
+      "nl": "Doe alsof je thuis bent.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Thank you, that is very kind.",
+          "ur": "شکریہ، آپ بہت مہربان ہیں۔",
+          "nl": "Dank je, dat is heel aardig."
+        },
+        {
+          "en": "Thank you so much.",
+          "ur": "بہت بہت شکریہ۔",
+          "nl": "Heel erg bedankt."
+        }
+      ]
+    },
+    {
+      "id": "do-you-need-anything",
+      "emoji": "🧺",
+      "en": "Do you need anything?",
+      "ur": "کیا آپ کو کچھ چاہیے؟",
+      "nl": "Heb je iets nodig?",
+      "image": "",
+      "answers": [
+        {
+          "en": "No, thank you. Everything is fine.",
+          "ur": "نہیں، شکریہ۔ سب ٹھیک ہے۔",
+          "nl": "Nee, dank je. Alles is goed."
+        },
+        {
+          "en": "Yes, a towel, please.",
+          "ur": "جی ہاں، ایک تولیہ۔",
+          "nl": "Ja, een handdoek, graag."
+        },
+        {
+          "en": "Can I have the wifi password?",
+          "ur": "کیا مجھے وائی فائی کا پاس ورڈ مل سکتا ہے؟",
+          "nl": "Mag ik het wifi-wachtwoord?"
+        }
+      ]
+    },
+    {
+      "id": "what-do-you-want-to-do",
+      "emoji": "🗓️",
+      "en": "What do you want to do today?",
+      "ur": "آج آپ کیا کرنا چاہتے ہیں؟",
+      "nl": "Wat wil je vandaag doen?",
+      "image": "",
+      "answers": [
+        {
+          "en": "I want to see the city.",
+          "ur": "میں شہر دیکھنا {چاہتا/چاہتی} ہوں۔",
+          "nl": "Ik wil de stad zien."
+        },
+        {
+          "en": "I want to rest today.",
+          "ur": "میں آج آرام کرنا {چاہتا/چاہتی} ہوں۔",
+          "nl": "Ik wil vandaag rusten."
+        },
+        {
+          "en": "I want to go shopping.",
+          "ur": "میں شاپنگ پر جانا {چاہتا/چاہتی} ہوں۔",
+          "nl": "Ik wil gaan winkelen."
+        }
+      ]
+    }
+  ]
+}
