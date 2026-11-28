@@ -1,0 +1,599 @@
+{
+  "id": "customs-baggage",
+  "emoji": "🧳",
+  "image": "",
+  "title": {
+    "en": "Customs & baggage",
+    "ur": "کسٹم اور سامان",
+    "nl": "Douane en bagage"
+  },
+  "words": [
+    {
+      "id": "customs",
+      "emoji": "🛃",
+      "en": "customs",
+      "ur": "کسٹم",
+      "nl": "douane",
+      "image": ""
+    },
+    {
+      "id": "baggage-claim",
+      "emoji": "🧳",
+      "en": "baggage claim",
+      "ur": "سامان لینے کی جگہ",
+      "nl": "bagageband / bagage ophalen",
+      "image": ""
+    },
+    {
+      "id": "baggage-belt",
+      "emoji": "🔄",
+      "en": "baggage belt",
+      "ur": "سامان کی بیلٹ",
+      "nl": "bagageband",
+      "image": ""
+    },
+    {
+      "id": "trolley",
+      "emoji": "🛒",
+      "en": "trolley",
+      "ur": "ٹرالی",
+      "nl": "bagagekar",
+      "image": ""
+    },
+    {
+      "id": "suitcase",
+      "emoji": "🧳",
+      "en": "suitcase",
+      "ur": "سوٹ کیس، اٹیچی",
+      "nl": "koffer",
+      "image": ""
+    },
+    {
+      "id": "baggage-tag",
+      "emoji": "🏷️",
+      "en": "baggage tag",
+      "ur": "سامان کا ٹیگ",
+      "nl": "bagagelabel",
+      "image": ""
+    },
+    {
+      "id": "lost",
+      "emoji": "❓",
+      "en": "lost",
+      "ur": "گم",
+      "nl": "kwijt / verloren",
+      "image": ""
+    },
+    {
+      "id": "damaged-broken",
+      "emoji": "💔",
+      "en": "damaged, broken",
+      "ur": "ٹوٹا ہوا، خراب",
+      "nl": "beschadigd, kapot",
+      "image": ""
+    },
+    {
+      "id": "desk-counter",
+      "emoji": "🖥️",
+      "en": "desk, counter",
+      "ur": "کاؤنٹر",
+      "nl": "balie",
+      "image": ""
+    },
+    {
+      "id": "nothing-to-declare",
+      "emoji": "🟢",
+      "en": "nothing to declare",
+      "ur": "بتانے کو کچھ نہیں (سبز راستہ)",
+      "nl": "niets aan te geven",
+      "image": ""
+    },
+    {
+      "id": "goods-to-declare",
+      "emoji": "🔴",
+      "en": "goods to declare",
+      "ur": "بتانے والی چیزیں (سرخ راستہ)",
+      "nl": "aan te geven goederen",
+      "image": ""
+    },
+    {
+      "id": "food",
+      "emoji": "🥭",
+      "en": "food",
+      "ur": "کھانے کی چیزیں",
+      "nl": "eten",
+      "image": ""
+    },
+    {
+      "id": "meat",
+      "emoji": "🥩",
+      "en": "meat",
+      "ur": "گوشت",
+      "nl": "vlees",
+      "image": ""
+    },
+    {
+      "id": "milk-products",
+      "emoji": "🧀",
+      "en": "milk products",
+      "ur": "دودھ سے بنی چیزیں",
+      "nl": "zuivel",
+      "image": ""
+    },
+    {
+      "id": "cigarettes",
+      "emoji": "🚬",
+      "en": "cigarettes",
+      "ur": "سگریٹ",
+      "nl": "sigaretten",
+      "image": ""
+    },
+    {
+      "id": "medicines",
+      "emoji": "💊",
+      "en": "medicines",
+      "ur": "دوائیاں",
+      "nl": "medicijnen",
+      "image": ""
+    },
+    {
+      "id": "gifts",
+      "emoji": "🎁",
+      "en": "gifts",
+      "ur": "تحفے",
+      "nl": "cadeaus",
+      "image": ""
+    },
+    {
+      "id": "sweets",
+      "emoji": "🍬",
+      "en": "sweets",
+      "ur": "مٹھائی",
+      "nl": "snoep, zoetigheid",
+      "image": ""
+    },
+    {
+      "id": "money-cash",
+      "emoji": "💶",
+      "en": "money, cash",
+      "ur": "پیسے، نقد رقم",
+      "nl": "geld, contant geld",
+      "image": ""
+    },
+    {
+      "id": "exit",
+      "emoji": "🚪",
+      "en": "exit",
+      "ur": "باہر نکلنے کا راستہ",
+      "nl": "uitgang",
+      "image": ""
+    },
+    {
+      "id": "form",
+      "emoji": "📄",
+      "en": "form",
+      "ur": "فارم",
+      "nl": "formulier",
+      "image": ""
+    }
+  ],
+  "phrases": [
+    {
+      "id": "where-is-the-baggage-claim",
+      "emoji": "❓",
+      "en": "Where is the baggage claim?",
+      "ur": "سامان کہاں سے ملے گا؟",
+      "nl": "Waar is de bagageband?",
+      "image": ""
+    },
+    {
+      "id": "which-belt-is-for-the-flight",
+      "emoji": "🔄",
+      "en": "Which belt is for the flight from Doha?",
+      "ur": "دوحہ والی فلائٹ کا سامان کس بیلٹ پر ہے؟",
+      "nl": "Welke band is voor de vlucht uit Doha?",
+      "image": ""
+    },
+    {
+      "id": "where-can-i-get-a-trolley",
+      "emoji": "🛒",
+      "en": "Where can I get a trolley?",
+      "ur": "ٹرالی کہاں سے ملے گی؟",
+      "nl": "Waar kan ik een bagagekar krijgen?",
+      "image": ""
+    },
+    {
+      "id": "my-suitcase-is-not-here",
+      "emoji": "❓",
+      "en": "My suitcase is not here.",
+      "ur": "میرا سوٹ کیس یہاں نہیں ہے۔",
+      "nl": "Mijn koffer is er niet.",
+      "image": ""
+    },
+    {
+      "id": "my-suitcase-is-lost",
+      "emoji": "😟",
+      "en": "My suitcase is lost.",
+      "ur": "میرا سوٹ کیس گم ہو گیا ہے۔",
+      "nl": "Mijn koffer is kwijt.",
+      "image": ""
+    },
+    {
+      "id": "my-suitcase-is-damaged",
+      "emoji": "💔",
+      "en": "My suitcase is damaged.",
+      "ur": "میرا سوٹ کیس ٹوٹ گیا ہے۔",
+      "nl": "Mijn koffer is beschadigd.",
+      "image": ""
+    },
+    {
+      "id": "here-is-my-baggage-tag",
+      "emoji": "🏷️",
+      "en": "Here is my baggage tag.",
+      "ur": "یہ میرے سامان کا ٹیگ ہے۔",
+      "nl": "Hier is mijn bagagelabel.",
+      "image": ""
+    },
+    {
+      "id": "it-is-a-big-black-suitcase",
+      "emoji": "🎨",
+      "en": "It is a big black suitcase.",
+      "ur": "یہ ایک بڑا کالا سوٹ کیس ہے۔",
+      "nl": "Het is een grote zwarte koffer.",
+      "image": ""
+    },
+    {
+      "id": "it-is-a-red-suitcase-with",
+      "emoji": "🔴",
+      "en": "It is a red suitcase with my name on it.",
+      "ur": "یہ سرخ سوٹ کیس ہے، اس پر میرا نام لکھا ہے۔",
+      "nl": "Het is een rode koffer met mijn naam erop.",
+      "image": ""
+    },
+    {
+      "id": "where-is-the-lost-baggage-desk",
+      "emoji": "🖥️",
+      "en": "Where is the lost baggage desk?",
+      "ur": "گمشدہ سامان کا کاؤنٹر کہاں ہے؟",
+      "nl": "Waar is de balie voor verloren bagage?",
+      "image": ""
+    },
+    {
+      "id": "when-will-my-suitcase-come",
+      "emoji": "⏰",
+      "en": "When will my suitcase come?",
+      "ur": "میرا سوٹ کیس کب آئے گا؟",
+      "nl": "Wanneer komt mijn koffer?",
+      "image": ""
+    },
+    {
+      "id": "please-send-it-to-this-address",
+      "emoji": "🏠",
+      "en": "Please send it to this address.",
+      "ur": "برائے مہربانی اسے اس پتے پر بھیج دیں۔",
+      "nl": "Stuurt u hem naar dit adres, alstublieft.",
+      "image": ""
+    },
+    {
+      "id": "this-is-my-phone-number",
+      "emoji": "📞",
+      "en": "This is my phone number.",
+      "ur": "یہ میرا فون نمبر ہے۔",
+      "nl": "Dit is mijn telefoonnummer.",
+      "image": ""
+    },
+    {
+      "id": "i-have-nothing-to-declare",
+      "emoji": "🟢",
+      "en": "I have nothing to declare.",
+      "ur": "میرے پاس بتانے والی کوئی چیز نہیں ہے۔",
+      "nl": "Ik heb niets aan te geven.",
+      "image": ""
+    },
+    {
+      "id": "these-are-gifts-for-my-family",
+      "emoji": "🎁",
+      "en": "These are gifts for my family.",
+      "ur": "یہ میرے گھر والوں کے لیے تحفے ہیں۔",
+      "nl": "Dit zijn cadeaus voor mijn familie.",
+      "image": ""
+    },
+    {
+      "id": "these-are-sweets-and-spices",
+      "emoji": "🍬",
+      "en": "These are sweets and spices.",
+      "ur": "یہ مٹھائی اور مصالحے ہیں۔",
+      "nl": "Dit zijn snoep en kruiden.",
+      "image": ""
+    },
+    {
+      "id": "this-is-my-medicine-i-have",
+      "emoji": "💊",
+      "en": "This is my medicine. I have a prescription.",
+      "ur": "یہ میری دوائی ہے۔ میرے پاس ڈاکٹر کا نسخہ ہے۔",
+      "nl": "Dit is mijn medicijn. Ik heb een recept.",
+      "image": ""
+    },
+    {
+      "id": "these-are-my-clothes",
+      "emoji": "👕",
+      "en": "These are my clothes.",
+      "ur": "یہ میرے کپڑے ہیں۔",
+      "nl": "Dit zijn mijn kleren.",
+      "image": ""
+    },
+    {
+      "id": "where-is-the-exit",
+      "emoji": "🚪",
+      "en": "Where is the exit?",
+      "ur": "باہر نکلنے کا راستہ کہاں ہے؟",
+      "nl": "Waar is de uitgang?",
+      "image": ""
+    },
+    {
+      "id": "can-you-help-me-with-my",
+      "emoji": "🙏",
+      "en": "Can you help me with my suitcase, please?",
+      "ur": "کیا آپ سوٹ کیس اٹھانے میں میری مدد کر سکتے ہیں؟",
+      "nl": "Kunt u mij helpen met mijn koffer, alstublieft?",
+      "image": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "do-you-have-anything-to-declare",
+      "emoji": "🛃",
+      "en": "Do you have anything to declare?",
+      "ur": "کیا آپ کے پاس کوئی ایسی چیز ہے جس کا بتانا ضروری ہو؟",
+      "nl": "Heeft u iets aan te geven?",
+      "image": "",
+      "answers": [
+        {
+          "en": "No, nothing.",
+          "ur": "نہیں، کچھ نہیں۔",
+          "nl": "Nee, niets."
+        },
+        {
+          "en": "No, only clothes and gifts.",
+          "ur": "نہیں، صرف کپڑے اور تحفے ہیں۔",
+          "nl": "Nee, alleen kleren en cadeaus."
+        },
+        {
+          "en": "I am not sure. I have some food.",
+          "ur": "مجھے پکا نہیں پتا۔ میرے پاس کچھ کھانے کی چیزیں ہیں۔",
+          "nl": "Ik weet het niet zeker. Ik heb wat eten."
+        }
+      ]
+    },
+    {
+      "id": "is-this-your-suitcase",
+      "emoji": "🧳",
+      "en": "Is this your suitcase?",
+      "ur": "کیا یہ آپ کا سوٹ کیس ہے؟",
+      "nl": "Is dit uw koffer?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, it is mine.",
+          "ur": "جی ہاں، میرا ہے۔",
+          "nl": "Ja, die is van mij."
+        },
+        {
+          "en": "No, it is not mine.",
+          "ur": "نہیں، یہ میرا نہیں ہے۔",
+          "nl": "Nee, die is niet van mij."
+        }
+      ]
+    },
+    {
+      "id": "can-you-open-your-bag-please",
+      "emoji": "🔓",
+      "en": "Can you open your bag, please?",
+      "ur": "کیا آپ اپنا بیگ کھول سکتے ہیں؟",
+      "nl": "Kunt u uw tas openmaken, alstublieft?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, of course.",
+          "ur": "جی ہاں، ضرور۔",
+          "nl": "Ja, natuurlijk."
+        },
+        {
+          "en": "Okay, one moment.",
+          "ur": "ٹھیک ہے، ایک منٹ۔",
+          "nl": "Oké, een moment."
+        }
+      ]
+    },
+    {
+      "id": "do-you-have-any-food-with",
+      "emoji": "🥭",
+      "en": "Do you have any food with you?",
+      "ur": "کیا آپ کے پاس کھانے کی کوئی چیز ہے؟",
+      "nl": "Heeft u eten bij u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, some sweets and spices.",
+          "ur": "جی ہاں، کچھ مٹھائی اور مصالحے۔",
+          "nl": "Ja, wat snoep en kruiden."
+        },
+        {
+          "en": "No, no food.",
+          "ur": "نہیں، کھانے کی کوئی چیز نہیں۔",
+          "nl": "Nee, geen eten."
+        }
+      ]
+    },
+    {
+      "id": "do-you-have-meat-or-milk",
+      "emoji": "🥩",
+      "en": "Do you have meat or milk products?",
+      "ur": "کیا آپ کے پاس گوشت یا دودھ سے بنی چیزیں ہیں؟",
+      "nl": "Heeft u vlees of zuivel bij u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "No.",
+          "ur": "نہیں۔",
+          "nl": "Nee."
+        },
+        {
+          "en": "No, only dry food.",
+          "ur": "نہیں، صرف سوکھی چیزیں۔",
+          "nl": "Nee, alleen droog eten."
+        }
+      ]
+    },
+    {
+      "id": "what-is-this",
+      "emoji": "❓",
+      "en": "What is this?",
+      "ur": "یہ کیا ہے؟",
+      "nl": "Wat is dit?",
+      "image": "",
+      "answers": [
+        {
+          "en": "These are spices.",
+          "ur": "یہ مصالحے ہیں۔",
+          "nl": "Dit zijn kruiden."
+        },
+        {
+          "en": "This is my medicine.",
+          "ur": "یہ میری دوائی ہے۔",
+          "nl": "Dit is mijn medicijn."
+        },
+        {
+          "en": "It is a gift for my sister.",
+          "ur": "یہ میری بہن کے لیے تحفہ ہے۔",
+          "nl": "Het is een cadeau voor mijn zus."
+        }
+      ]
+    },
+    {
+      "id": "do-you-have-more-than-10",
+      "emoji": "💶",
+      "en": "Do you have more than 10,000 euros in cash?",
+      "ur": "کیا آپ کے پاس دس ہزار یورو سے زیادہ نقد رقم ہے؟",
+      "nl": "Heeft u meer dan 10.000 euro contant bij u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "No.",
+          "ur": "نہیں۔",
+          "nl": "Nee."
+        },
+        {
+          "en": "No, I have 500 euros.",
+          "ur": "نہیں، میرے پاس 500 یورو ہیں۔",
+          "nl": "Nee, ik heb 500 euro."
+        }
+      ]
+    },
+    {
+      "id": "do-you-have-cigarettes",
+      "emoji": "🚬",
+      "en": "Do you have cigarettes?",
+      "ur": "کیا آپ کے پاس سگریٹ ہیں؟",
+      "nl": "Heeft u sigaretten?",
+      "image": "",
+      "answers": [
+        {
+          "en": "No, I don't smoke.",
+          "ur": "نہیں، میں سگریٹ نہیں {پیتا/پیتی}۔",
+          "nl": "Nee, ik rook niet."
+        },
+        {
+          "en": "Yes, one pack.",
+          "ur": "جی ہاں، ایک ڈبی۔",
+          "nl": "Ja, één pakje."
+        }
+      ]
+    },
+    {
+      "id": "do-you-have-your-baggage-tag",
+      "emoji": "🏷️",
+      "en": "Do you have your baggage tag?",
+      "ur": "کیا آپ کے پاس سامان کا ٹیگ ہے؟",
+      "nl": "Heeft u uw bagagelabel?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, here it is.",
+          "ur": "جی ہاں، یہ رہا۔",
+          "nl": "Ja, hier is het."
+        },
+        {
+          "en": "It is on my boarding pass.",
+          "ur": "یہ میرے بورڈنگ پاس پر لگا ہے۔",
+          "nl": "Het zit op mijn instapkaart."
+        }
+      ]
+    },
+    {
+      "id": "what-does-your-suitcase-look-like",
+      "emoji": "🎨",
+      "en": "What does your suitcase look like?",
+      "ur": "آپ کا سوٹ کیس کیسا دکھتا ہے؟",
+      "nl": "Hoe ziet uw koffer eruit?",
+      "image": "",
+      "answers": [
+        {
+          "en": "It is big and black.",
+          "ur": "بڑا اور کالا ہے۔",
+          "nl": "Hij is groot en zwart."
+        },
+        {
+          "en": "It is a small blue suitcase.",
+          "ur": "چھوٹا نیلا سوٹ کیس ہے۔",
+          "nl": "Het is een kleine blauwe koffer."
+        },
+        {
+          "en": "It is red, with a ribbon on it.",
+          "ur": "سرخ رنگ کا ہے، اس پر ایک ربن بندھا ہے۔",
+          "nl": "Hij is rood, met een lint erop."
+        }
+      ]
+    },
+    {
+      "id": "where-can-we-send-your-suitcase",
+      "emoji": "🏠",
+      "en": "Where can we send your suitcase?",
+      "ur": "ہم آپ کا سوٹ کیس کہاں بھیجیں؟",
+      "nl": "Waar kunnen we uw koffer naartoe sturen?",
+      "image": "",
+      "answers": [
+        {
+          "en": "To this address, please.",
+          "ur": "اس پتے پر، مہربانی۔",
+          "nl": "Naar dit adres, alstublieft."
+        },
+        {
+          "en": "To my sister's house. Here is the address.",
+          "ur": "میری بہن کے گھر۔ یہ پتہ ہے۔",
+          "nl": "Naar het huis van mijn zus. Hier is het adres."
+        }
+      ]
+    },
+    {
+      "id": "what-is-your-phone-number",
+      "emoji": "📞",
+      "en": "What is your phone number?",
+      "ur": "آپ کا فون نمبر کیا ہے؟",
+      "nl": "Wat is uw telefoonnummer?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Here it is.",
+          "ur": "یہ رہا۔",
+          "nl": "Hier is het."
+        },
+        {
+          "en": "Please call my son. This is his number.",
+          "ur": "برائے مہربانی میرے بیٹے کو فون کریں۔ یہ اس کا نمبر ہے۔",
+          "nl": "Belt u mijn zoon, alstublieft. Dit is zijn nummer."
+        }
+      ]
+    }
+  ]
+}
