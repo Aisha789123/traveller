@@ -1,0 +1,544 @@
+{
+  "id": "phone-internet",
+  "emoji": "📱",
+  "image": "",
+  "title": {
+    "en": "Phone & internet",
+    "ur": "فون اور انٹرنیٹ",
+    "nl": "Telefoon en internet"
+  },
+  "words": [
+    {
+      "id": "phone-mobile",
+      "emoji": "📱",
+      "en": "phone, mobile",
+      "ur": "فون، موبائل",
+      "nl": "telefoon, mobiel",
+      "image": ""
+    },
+    {
+      "id": "wifi",
+      "emoji": "📶",
+      "en": "wifi",
+      "ur": "وائی فائی",
+      "nl": "wifi",
+      "image": ""
+    },
+    {
+      "id": "password",
+      "emoji": "🔐",
+      "en": "password",
+      "ur": "پاس ورڈ",
+      "nl": "wachtwoord",
+      "image": ""
+    },
+    {
+      "id": "sim-card",
+      "emoji": "💳",
+      "en": "SIM card",
+      "ur": "سم کارڈ",
+      "nl": "simkaart",
+      "image": ""
+    },
+    {
+      "id": "internet",
+      "emoji": "🌐",
+      "en": "internet",
+      "ur": "انٹرنیٹ",
+      "nl": "internet",
+      "image": ""
+    },
+    {
+      "id": "data-mobile-data",
+      "emoji": "📊",
+      "en": "data, mobile data",
+      "ur": "موبائل ڈیٹا",
+      "nl": "mobiele data",
+      "image": ""
+    },
+    {
+      "id": "top-up-credit",
+      "emoji": "💶",
+      "en": "top up, credit",
+      "ur": "بیلنس ڈلوانا",
+      "nl": "opwaarderen, beltegoed",
+      "image": ""
+    },
+    {
+      "id": "charger",
+      "emoji": "🔌",
+      "en": "charger",
+      "ur": "چارجر",
+      "nl": "oplader",
+      "image": ""
+    },
+    {
+      "id": "battery",
+      "emoji": "🔋",
+      "en": "battery",
+      "ur": "بیٹری",
+      "nl": "batterij",
+      "image": ""
+    },
+    {
+      "id": "plug-socket",
+      "emoji": "🔌",
+      "en": "plug, socket",
+      "ur": "پلگ، ساکٹ",
+      "nl": "stekker, stopcontact",
+      "image": ""
+    },
+    {
+      "id": "adapter",
+      "emoji": "🔀",
+      "en": "adapter",
+      "ur": "اڈاپٹر",
+      "nl": "adapter, verloopstekker",
+      "image": ""
+    },
+    {
+      "id": "call",
+      "emoji": "📞",
+      "en": "call",
+      "ur": "فون کرنا، کال",
+      "nl": "bellen",
+      "image": ""
+    },
+    {
+      "id": "message",
+      "emoji": "💬",
+      "en": "message",
+      "ur": "پیغام، میسج",
+      "nl": "bericht",
+      "image": ""
+    },
+    {
+      "id": "whatsapp",
+      "emoji": "🟢",
+      "en": "WhatsApp",
+      "ur": "واٹس ایپ",
+      "nl": "WhatsApp",
+      "image": ""
+    },
+    {
+      "id": "video-call",
+      "emoji": "🎥",
+      "en": "video call",
+      "ur": "ویڈیو کال",
+      "nl": "videobellen",
+      "image": ""
+    },
+    {
+      "id": "phone-number",
+      "emoji": "🔢",
+      "en": "phone number",
+      "ur": "فون نمبر",
+      "nl": "telefoonnummer",
+      "image": ""
+    },
+    {
+      "id": "country-code-92-31",
+      "emoji": "➕",
+      "en": "country code (+92, +31)",
+      "ur": "ملک کا کوڈ",
+      "nl": "landcode",
+      "image": ""
+    },
+    {
+      "id": "map-app",
+      "emoji": "🗺️",
+      "en": "map app",
+      "ur": "نقشے کی ایپ",
+      "nl": "kaarten-app",
+      "image": ""
+    },
+    {
+      "id": "no-signal",
+      "emoji": "📵",
+      "en": "no signal",
+      "ur": "سگنل نہیں",
+      "nl": "geen bereik",
+      "image": ""
+    },
+    {
+      "id": "photo",
+      "emoji": "📷",
+      "en": "photo",
+      "ur": "تصویر",
+      "nl": "foto",
+      "image": ""
+    }
+  ],
+  "phrases": [
+    {
+      "id": "is-there-wifi-here",
+      "emoji": "📶",
+      "en": "Is there wifi here?",
+      "ur": "کیا یہاں وائی فائی ہے؟",
+      "nl": "Is er hier wifi?",
+      "image": ""
+    },
+    {
+      "id": "what-is-the-wifi-password",
+      "emoji": "🔐",
+      "en": "What is the wifi password?",
+      "ur": "وائی فائی کا پاس ورڈ کیا ہے؟",
+      "nl": "Wat is het wifi-wachtwoord?",
+      "image": ""
+    },
+    {
+      "id": "can-you-write-the-password-down",
+      "emoji": "✍️",
+      "en": "Can you write the password down, please?",
+      "ur": "کیا آپ پاس ورڈ لکھ کر دے سکتے ہیں؟",
+      "nl": "Kunt u het wachtwoord opschrijven?",
+      "image": ""
+    },
+    {
+      "id": "the-internet-is-not-working",
+      "emoji": "🌐",
+      "en": "The internet is not working.",
+      "ur": "انٹرنیٹ نہیں چل رہا۔",
+      "nl": "Het internet werkt niet.",
+      "image": ""
+    },
+    {
+      "id": "i-want-to-buy-a-sim",
+      "emoji": "💳",
+      "en": "I want to buy a SIM card.",
+      "ur": "میں سم کارڈ خریدنا {چاہتا/چاہتی} ہوں۔",
+      "nl": "Ik wil een simkaart kopen.",
+      "image": ""
+    },
+    {
+      "id": "i-need-a-sim-card-with",
+      "emoji": "📊",
+      "en": "I need a SIM card with internet.",
+      "ur": "مجھے انٹرنیٹ والا سم کارڈ چاہیے۔",
+      "nl": "Ik heb een simkaart met internet nodig.",
+      "image": ""
+    },
+    {
+      "id": "for-three-weeks-please",
+      "emoji": "📅",
+      "en": "For three weeks, please.",
+      "ur": "تین ہفتوں کے لیے، مہربانی۔",
+      "nl": "Voor drie weken, alstublieft.",
+      "image": ""
+    },
+    {
+      "id": "can-i-call-pakistan-with-this",
+      "emoji": "📞",
+      "en": "Can I call Pakistan with this?",
+      "ur": "کیا میں اس سے پاکستان فون کر {سکتا/سکتی} ہوں؟",
+      "nl": "Kan ik hiermee naar Pakistan bellen?",
+      "image": ""
+    },
+    {
+      "id": "can-you-help-me-set-it",
+      "emoji": "🙏",
+      "en": "Can you help me set it up?",
+      "ur": "کیا آپ اسے چلانے میں میری مدد کر سکتے ہیں؟",
+      "nl": "Kunt u mij helpen het in te stellen?",
+      "image": ""
+    },
+    {
+      "id": "my-battery-is-empty",
+      "emoji": "🔋",
+      "en": "My battery is empty.",
+      "ur": "میری بیٹری ختم ہو گئی ہے۔",
+      "nl": "Mijn batterij is leeg.",
+      "image": ""
+    },
+    {
+      "id": "can-i-charge-my-phone-here",
+      "emoji": "🔌",
+      "en": "Can I charge my phone here?",
+      "ur": "کیا میں یہاں اپنا فون چارج کر {سکتا/سکتی} ہوں؟",
+      "nl": "Kan ik hier mijn telefoon opladen?",
+      "image": ""
+    },
+    {
+      "id": "do-you-have-a-charger",
+      "emoji": "🔌",
+      "en": "Do you have a charger?",
+      "ur": "کیا آپ کے پاس چارجر ہے؟",
+      "nl": "Heeft u een oplader?",
+      "image": ""
+    },
+    {
+      "id": "i-need-an-adapter-for-my",
+      "emoji": "🔀",
+      "en": "I need an adapter for my plug.",
+      "ur": "مجھے اپنے پلگ کے لیے اڈاپٹر چاہیے۔",
+      "nl": "Ik heb een adapter nodig voor mijn stekker.",
+      "image": ""
+    },
+    {
+      "id": "can-i-use-your-phone-please",
+      "emoji": "📞",
+      "en": "Can I use your phone, please?",
+      "ur": "کیا میں آپ کا فون استعمال کر {سکتا/سکتی} ہوں؟",
+      "nl": "Mag ik uw telefoon gebruiken, alstublieft?",
+      "image": ""
+    },
+    {
+      "id": "please-call-this-number",
+      "emoji": "📞",
+      "en": "Please call this number.",
+      "ur": "برائے مہربانی اس نمبر پر فون کریں۔",
+      "nl": "Belt u dit nummer, alstublieft.",
+      "image": ""
+    },
+    {
+      "id": "do-you-have-whatsapp",
+      "emoji": "🟢",
+      "en": "Do you have WhatsApp?",
+      "ur": "کیا آپ کے پاس واٹس ایپ ہے؟",
+      "nl": "Heeft u WhatsApp?",
+      "image": ""
+    },
+    {
+      "id": "what-is-your-phone-number",
+      "emoji": "🔢",
+      "en": "What is your phone number?",
+      "ur": "آپ کا فون نمبر کیا ہے؟",
+      "nl": "Wat is uw telefoonnummer?",
+      "image": ""
+    },
+    {
+      "id": "my-number-is-06-12-34",
+      "emoji": "🔢",
+      "en": "My number is 06 12 34 56 78.",
+      "ur": "میرا نمبر ہے 06 12 34 56 78۔",
+      "nl": "Mijn nummer is 06 12 34 56 78.",
+      "image": ""
+    },
+    {
+      "id": "i-have-no-signal",
+      "emoji": "📵",
+      "en": "I have no signal.",
+      "ur": "میرے فون میں سگنل نہیں ہے۔",
+      "nl": "Ik heb geen bereik.",
+      "image": ""
+    },
+    {
+      "id": "i-want-to-video-call-my",
+      "emoji": "🎥",
+      "en": "I want to video call my family.",
+      "ur": "میں اپنے گھر والوں کو ویڈیو کال کرنا {چاہتا/چاہتی} ہوں۔",
+      "nl": "Ik wil mijn familie videobellen.",
+      "image": ""
+    },
+    {
+      "id": "can-you-take-a-photo-of",
+      "emoji": "📷",
+      "en": "Can you take a photo of us, please?",
+      "ur": "کیا آپ ہماری تصویر کھینچ دیں گے؟",
+      "nl": "Kunt u een foto van ons maken, alstublieft?",
+      "image": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "which-sim-card-do-you-want",
+      "emoji": "💳",
+      "en": "Which SIM card do you want?",
+      "ur": "آپ کو کون سا سم کارڈ چاہیے؟",
+      "nl": "Welke simkaart wilt u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "One with internet, please.",
+          "ur": "انٹرنیٹ والا، مہربانی۔",
+          "nl": "Eén met internet, alstublieft."
+        },
+        {
+          "en": "The cheapest one, please.",
+          "ur": "سب سے سستا، مہربانی۔",
+          "nl": "De goedkoopste, alstublieft."
+        }
+      ]
+    },
+    {
+      "id": "how-much-data-do-you-need",
+      "emoji": "📊",
+      "en": "How much data do you need?",
+      "ur": "آپ کو کتنا ڈیٹا چاہیے؟",
+      "nl": "Hoeveel data heeft u nodig?",
+      "image": "",
+      "answers": [
+        {
+          "en": "About 10 gigabytes.",
+          "ur": "تقریباً 10 جی بی۔",
+          "nl": "Ongeveer 10 gigabyte."
+        },
+        {
+          "en": "I don't know. For three weeks.",
+          "ur": "مجھے نہیں معلوم۔ تین ہفتوں کے لیے۔",
+          "nl": "Ik weet het niet. Voor drie weken."
+        }
+      ]
+    },
+    {
+      "id": "how-long-are-you-staying",
+      "emoji": "📅",
+      "en": "How long are you staying?",
+      "ur": "آپ کتنے دن رہیں گے؟",
+      "nl": "Hoe lang blijft u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Three weeks.",
+          "ur": "تین ہفتے۔",
+          "nl": "Drie weken."
+        },
+        {
+          "en": "One month.",
+          "ur": "ایک مہینہ۔",
+          "nl": "Een maand."
+        }
+      ]
+    },
+    {
+      "id": "can-i-see-your-passport",
+      "emoji": "📘",
+      "en": "Can I see your passport?",
+      "ur": "کیا میں آپ کا پاسپورٹ دیکھ سکتا ہوں؟",
+      "nl": "Mag ik uw paspoort zien?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, here it is.",
+          "ur": "جی ہاں، یہ رہا۔",
+          "nl": "Ja, hier is het."
+        },
+        {
+          "en": "Why do you need it?",
+          "ur": "آپ کو اس کی ضرورت کیوں ہے؟",
+          "nl": "Waarom heeft u het nodig?"
+        }
+      ]
+    },
+    {
+      "id": "have-you-turned-your-phone-off",
+      "emoji": "🔄",
+      "en": "Have you turned your phone off and on?",
+      "ur": "کیا آپ نے فون بند کر کے دوبارہ چلایا؟",
+      "nl": "Heeft u uw telefoon uit- en aangezet?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, I did.",
+          "ur": "جی ہاں، کیا تھا۔",
+          "nl": "Ja, dat heb ik gedaan."
+        },
+        {
+          "en": "No. How do I do that?",
+          "ur": "نہیں۔ یہ کیسے کرتے ہیں؟",
+          "nl": "Nee. Hoe doe ik dat?"
+        }
+      ]
+    },
+    {
+      "id": "who-do-you-want-to-call",
+      "emoji": "📞",
+      "en": "Who do you want to call?",
+      "ur": "آپ کس کو فون کرنا چاہتے ہیں؟",
+      "nl": "Wie wilt u bellen?",
+      "image": "",
+      "answers": [
+        {
+          "en": "My son. This is his number.",
+          "ur": "اپنے بیٹے کو۔ یہ اس کا نمبر ہے۔",
+          "nl": "Mijn zoon. Dit is zijn nummer."
+        },
+        {
+          "en": "My sister. She lives in Utrecht.",
+          "ur": "اپنی بہن کو۔ وہ یوٹریکٹ میں رہتی ہے۔",
+          "nl": "Mijn zus. Zij woont in Utrecht."
+        }
+      ]
+    },
+    {
+      "id": "what-is-your-phone-number-2",
+      "emoji": "🔢",
+      "en": "What is your phone number?",
+      "ur": "آپ کا فون نمبر کیا ہے؟",
+      "nl": "Wat is uw telefoonnummer?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Here it is.",
+          "ur": "یہ رہا۔",
+          "nl": "Hier is het."
+        },
+        {
+          "en": "I don't know it. It is a new SIM card.",
+          "ur": "مجھے یاد نہیں۔ یہ نیا سم کارڈ ہے۔",
+          "nl": "Ik weet het niet. Het is een nieuwe simkaart."
+        }
+      ]
+    },
+    {
+      "id": "do-you-have-whatsapp-2",
+      "emoji": "🟢",
+      "en": "Do you have WhatsApp?",
+      "ur": "کیا آپ کے پاس واٹس ایپ ہے؟",
+      "nl": "Heeft u WhatsApp?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, I do.",
+          "ur": "جی ہاں، ہے۔",
+          "nl": "Ja, die heb ik."
+        },
+        {
+          "en": "Yes. Here is my number.",
+          "ur": "جی ہاں۔ یہ میرا نمبر ہے۔",
+          "nl": "Ja. Hier is mijn nummer."
+        }
+      ]
+    },
+    {
+      "id": "hello-who-is-this-on-the",
+      "emoji": "☎️",
+      "en": "Hello, who is this? (on the phone)",
+      "ur": "ہیلو، کون بات کر رہا ہے؟ (فون پر)",
+      "nl": "Hallo, met wie spreek ik?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Hello, this is Ali.",
+          "ur": "ہیلو، میں علی بول رہا ہوں۔",
+          "nl": "Hallo, met Ali."
+        },
+        {
+          "en": "Hello, it's Zainab, Sara's mother.",
+          "ur": "ہیلو، میں زینب ہوں، سارہ کی امی۔",
+          "nl": "Hallo, met Zainab, de moeder van Sara."
+        }
+      ]
+    },
+    {
+      "id": "can-you-hear-me",
+      "emoji": "🔊",
+      "en": "Can you hear me?",
+      "ur": "کیا آپ کو میری آواز آ رہی ہے؟",
+      "nl": "Kunt u mij horen?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, I can hear you.",
+          "ur": "جی ہاں، آواز آ رہی ہے۔",
+          "nl": "Ja, ik kan u horen."
+        },
+        {
+          "en": "Sorry, the line is bad.",
+          "ur": "معاف کیجیے، آواز صاف نہیں آ رہی۔",
+          "nl": "Sorry, de verbinding is slecht."
+        }
+      ]
+    }
+  ]
+}
