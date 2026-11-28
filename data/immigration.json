@@ -1,0 +1,1021 @@
+{
+  "id": "immigration",
+  "emoji": "🛂",
+  "image": "",
+  "title": {
+    "en": "Arrival: passport control",
+    "ur": "آمد: پاسپورٹ کنٹرول (امیگریشن)",
+    "nl": "Aankomst: paspoortcontrole"
+  },
+  "words": [
+    {
+      "id": "passport-control",
+      "emoji": "🛂",
+      "en": "passport control",
+      "ur": "پاسپورٹ کنٹرول",
+      "nl": "paspoortcontrole",
+      "image": ""
+    },
+    {
+      "id": "passport",
+      "emoji": "📘",
+      "en": "passport",
+      "ur": "پاسپورٹ",
+      "nl": "paspoort",
+      "image": ""
+    },
+    {
+      "id": "visa",
+      "emoji": "🪪",
+      "en": "visa",
+      "ur": "ویزا",
+      "nl": "visum",
+      "image": ""
+    },
+    {
+      "id": "officer",
+      "emoji": "👮",
+      "en": "officer",
+      "ur": "افسر",
+      "nl": "ambtenaar / marechaussee",
+      "image": ""
+    },
+    {
+      "id": "border",
+      "emoji": "🚧",
+      "en": "border",
+      "ur": "سرحد، بارڈر",
+      "nl": "grens",
+      "image": ""
+    },
+    {
+      "id": "queue-line",
+      "emoji": "🧍",
+      "en": "queue, line",
+      "ur": "لائن، قطار",
+      "nl": "rij",
+      "image": ""
+    },
+    {
+      "id": "return-ticket-2",
+      "emoji": "🔄",
+      "en": "return ticket",
+      "ur": "واپسی کا ٹکٹ",
+      "nl": "retourticket",
+      "image": ""
+    },
+    {
+      "id": "invitation-letter-2",
+      "emoji": "✉️",
+      "en": "invitation letter",
+      "ur": "دعوت نامہ",
+      "nl": "uitnodigingsbrief",
+      "image": ""
+    },
+    {
+      "id": "travel-insurance-2",
+      "emoji": "🛡️",
+      "en": "travel insurance",
+      "ur": "سفری انشورنس",
+      "nl": "reisverzekering",
+      "image": ""
+    },
+    {
+      "id": "address",
+      "emoji": "🏠",
+      "en": "address",
+      "ur": "پتہ",
+      "nl": "adres",
+      "image": ""
+    },
+    {
+      "id": "hotel-booking",
+      "emoji": "🏨",
+      "en": "hotel booking",
+      "ur": "ہوٹل کی بکنگ",
+      "nl": "hotelreservering",
+      "image": ""
+    },
+    {
+      "id": "purpose",
+      "emoji": "🎯",
+      "en": "purpose",
+      "ur": "مقصد",
+      "nl": "doel",
+      "image": ""
+    },
+    {
+      "id": "family-visit",
+      "emoji": "👨‍👩‍👧",
+      "en": "family visit",
+      "ur": "گھر والوں سے ملاقات",
+      "nl": "familiebezoek",
+      "image": ""
+    },
+    {
+      "id": "holiday",
+      "emoji": "🌴",
+      "en": "holiday",
+      "ur": "چھٹیاں",
+      "nl": "vakantie",
+      "image": ""
+    },
+    {
+      "id": "how-long-2",
+      "emoji": "📅",
+      "en": "how long",
+      "ur": "کتنے عرصے کے لیے",
+      "nl": "hoe lang",
+      "image": ""
+    },
+    {
+      "id": "stamp",
+      "emoji": "🔖",
+      "en": "stamp",
+      "ur": "مہر",
+      "nl": "stempel",
+      "image": ""
+    },
+    {
+      "id": "fingerprints",
+      "emoji": "☝️",
+      "en": "fingerprints",
+      "ur": "انگلیوں کے نشان",
+      "nl": "vingerafdrukken",
+      "image": ""
+    },
+    {
+      "id": "camera-photo",
+      "emoji": "📷",
+      "en": "camera, photo",
+      "ur": "کیمرہ، تصویر",
+      "nl": "camera, foto",
+      "image": ""
+    },
+    {
+      "id": "cash",
+      "emoji": "💶",
+      "en": "cash",
+      "ur": "نقد رقم",
+      "nl": "contant geld",
+      "image": ""
+    },
+    {
+      "id": "bank-card",
+      "emoji": "💳",
+      "en": "bank card",
+      "ur": "بینک کارڈ",
+      "nl": "bankpas",
+      "image": ""
+    },
+    {
+      "id": "documents",
+      "emoji": "📁",
+      "en": "documents",
+      "ur": "کاغذات",
+      "nl": "documenten",
+      "image": ""
+    },
+    {
+      "id": "interpreter",
+      "emoji": "🗣️",
+      "en": "interpreter",
+      "ur": "ترجمان",
+      "nl": "tolk",
+      "image": ""
+    },
+    {
+      "id": "non-eu-passports",
+      "emoji": "🇪🇺",
+      "en": "non-EU passports",
+      "ur": "غیر یورپی پاسپورٹ (آپ کی لائن)",
+      "nl": "niet-EU-paspoorten",
+      "image": ""
+    }
+  ],
+  "phrases": [
+    {
+      "id": "here-is-my-passport",
+      "emoji": "📘",
+      "en": "Here is my passport.",
+      "ur": "یہ میرا پاسپورٹ ہے۔",
+      "nl": "Hier is mijn paspoort.",
+      "image": ""
+    },
+    {
+      "id": "here-you-are",
+      "emoji": "🤲",
+      "en": "Here you are.",
+      "ur": "یہ لیجیے۔",
+      "nl": "Alstublieft.",
+      "image": ""
+    },
+    {
+      "id": "i-am-here-to-visit-my",
+      "emoji": "👨‍👩‍👧",
+      "en": "I am here to visit my family.",
+      "ur": "میں یہاں اپنے گھر والوں سے ملنے {آیا/آئی} ہوں۔",
+      "nl": "Ik ben hier om mijn familie te bezoeken.",
+      "image": ""
+    },
+    {
+      "id": "i-am-here-on-holiday",
+      "emoji": "🌴",
+      "en": "I am here on holiday.",
+      "ur": "میں یہاں چھٹیوں پر {آیا/آئی} ہوں۔",
+      "nl": "Ik ben hier op vakantie.",
+      "image": ""
+    },
+    {
+      "id": "i-will-stay-for-three-weeks",
+      "emoji": "📅",
+      "en": "I will stay for three weeks.",
+      "ur": "میں تین ہفتے {رہوں گا/رہوں گی}۔",
+      "nl": "Ik blijf drie weken.",
+      "image": ""
+    },
+    {
+      "id": "i-will-stay-with-my-sister",
+      "emoji": "🏠",
+      "en": "I will stay with my sister.",
+      "ur": "میں اپنی بہن کے پاس {رہوں گا/رہوں گی}۔",
+      "nl": "Ik verblijf bij mijn zus.",
+      "image": ""
+    },
+    {
+      "id": "i-will-stay-at-my-sons",
+      "emoji": "🏡",
+      "en": "I will stay at my son's house in Rotterdam.",
+      "ur": "میں روٹرڈیم میں اپنے بیٹے کے گھر {رہوں گا/رہوں گی}۔",
+      "nl": "Ik verblijf in het huis van mijn zoon in Rotterdam.",
+      "image": ""
+    },
+    {
+      "id": "here-is-the-address",
+      "emoji": "📝",
+      "en": "Here is the address.",
+      "ur": "یہ پتہ ہے۔",
+      "nl": "Hier is het adres.",
+      "image": ""
+    },
+    {
+      "id": "this-is-my-invitation-letter",
+      "emoji": "✉️",
+      "en": "This is my invitation letter.",
+      "ur": "یہ میرا دعوت نامہ ہے۔",
+      "nl": "Dit is mijn uitnodigingsbrief.",
+      "image": ""
+    },
+    {
+      "id": "this-is-my-return-ticket",
+      "emoji": "🔄",
+      "en": "This is my return ticket.",
+      "ur": "یہ میرا واپسی کا ٹکٹ ہے۔",
+      "nl": "Dit is mijn retourticket.",
+      "image": ""
+    },
+    {
+      "id": "i-am-going-back-on-15",
+      "emoji": "📆",
+      "en": "I am going back on 15 March.",
+      "ur": "میں 15 مارچ کو واپس {جاؤں گا/جاؤں گی}۔",
+      "nl": "Ik ga op 15 maart terug.",
+      "image": ""
+    },
+    {
+      "id": "i-have-travel-insurance-here-it",
+      "emoji": "🛡️",
+      "en": "I have travel insurance. Here it is.",
+      "ur": "میرے پاس سفری انشورنس ہے۔ یہ رہی۔",
+      "nl": "Ik heb een reisverzekering. Hier is hij.",
+      "image": ""
+    },
+    {
+      "id": "i-have-500-euros-with-me",
+      "emoji": "💶",
+      "en": "I have 500 euros with me.",
+      "ur": "میرے پاس 500 یورو ہیں۔",
+      "nl": "Ik heb 500 euro bij me.",
+      "image": ""
+    },
+    {
+      "id": "my-sister-is-waiting-for-me",
+      "emoji": "🚶",
+      "en": "My sister is waiting for me outside.",
+      "ur": "میری بہن باہر میرا انتظار کر رہی ہے۔",
+      "nl": "Mijn zus wacht buiten op mij.",
+      "image": ""
+    },
+    {
+      "id": "my-brothers-phone-number-is-on",
+      "emoji": "📞",
+      "en": "My brother's phone number is on this paper.",
+      "ur": "میرے بھائی کا فون نمبر اس کاغذ پر ہے۔",
+      "nl": "Het telefoonnummer van mijn broer staat op dit papier.",
+      "image": ""
+    },
+    {
+      "id": "can-you-call-my-son-please",
+      "emoji": "☎️",
+      "en": "Can you call my son, please? He is waiting outside.",
+      "ur": "کیا آپ میرے بیٹے کو فون کر سکتے ہیں؟ وہ باہر انتظار کر رہا ہے۔",
+      "nl": "Kunt u mijn zoon bellen, alstublieft? Hij wacht buiten.",
+      "image": ""
+    },
+    {
+      "id": "i-dont-understand-please-speak-slowly",
+      "emoji": "🐢",
+      "en": "I don't understand. Please speak slowly.",
+      "ur": "مجھے سمجھ نہیں آیا۔ برائے مہربانی آہستہ بولیں۔",
+      "nl": "Ik begrijp het niet. Wilt u langzaam praten?",
+      "image": ""
+    },
+    {
+      "id": "can-i-have-an-urdu-interpreter",
+      "emoji": "🗣️",
+      "en": "Can I have an Urdu interpreter, please?",
+      "ur": "کیا مجھے اردو کا ترجمان مل سکتا ہے؟",
+      "nl": "Mag ik een tolk Urdu, alstublieft?",
+      "image": ""
+    },
+    {
+      "id": "i-am-travelling-alone",
+      "emoji": "🧍",
+      "en": "I am travelling alone.",
+      "ur": "میں اکیلے سفر کر {رہا/رہی} ہوں۔",
+      "nl": "Ik reis alleen.",
+      "image": ""
+    },
+    {
+      "id": "i-am-travelling-with-my-husband",
+      "emoji": "👫",
+      "en": "I am travelling with my husband.",
+      "ur": "میں اپنے شوہر کے ساتھ سفر کر رہی ہوں۔",
+      "nl": "Ik reis met mijn man.",
+      "image": ""
+    },
+    {
+      "id": "i-am-travelling-with-my-wife",
+      "emoji": "👨‍👩‍👧‍👦",
+      "en": "I am travelling with my wife and children.",
+      "ur": "میں اپنی بیوی اور بچوں کے ساتھ سفر کر رہا ہوں۔",
+      "nl": "Ik reis met mijn vrouw en kinderen.",
+      "image": ""
+    },
+    {
+      "id": "i-am-a-teacher-in-pakistan",
+      "emoji": "👩‍🏫",
+      "en": "I am a teacher in Pakistan.",
+      "ur": "میں پاکستان میں ٹیچر ہوں۔",
+      "nl": "Ik ben leraar in Pakistan.",
+      "image": ""
+    },
+    {
+      "id": "this-is-my-first-time-in",
+      "emoji": "✈️",
+      "en": "This is my first time in Europe.",
+      "ur": "میں پہلی بار یورپ {آیا/آئی} ہوں۔",
+      "nl": "Dit is mijn eerste keer in Europa.",
+      "image": ""
+    },
+    {
+      "id": "all-my-documents-are-in-this",
+      "emoji": "📁",
+      "en": "All my documents are in this folder.",
+      "ur": "میرے سارے کاغذات اس فائل میں ہیں۔",
+      "nl": "Al mijn documenten zitten in deze map.",
+      "image": ""
+    },
+    {
+      "id": "where-is-passport-control",
+      "emoji": "❓",
+      "en": "Where is passport control?",
+      "ur": "پاسپورٹ کنٹرول کہاں ہے؟",
+      "nl": "Waar is de paspoortcontrole?",
+      "image": ""
+    },
+    {
+      "id": "which-line-is-for-me",
+      "emoji": "🧍",
+      "en": "Which line is for me?",
+      "ur": "میرے لیے کون سی لائن ہے؟",
+      "nl": "Welke rij is voor mij?",
+      "image": ""
+    },
+    {
+      "id": "sorry-one-moment-i-will-find",
+      "emoji": "⏳",
+      "en": "Sorry, one moment. I will find it.",
+      "ur": "معاف کیجیے، ایک منٹ۔ میں ابھی {ڈھونڈتا/ڈھونڈتی} ہوں۔",
+      "nl": "Sorry, een moment. Ik zoek het even.",
+      "image": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "passport-please",
+      "emoji": "👮",
+      "en": "Good morning. Passport, please.",
+      "ur": "صبح بخیر۔ پاسپورٹ دیجیے۔",
+      "nl": "Goedemorgen. Uw paspoort, alstublieft.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Here you are.",
+          "ur": "یہ لیجیے۔",
+          "nl": "Alstublieft."
+        },
+        {
+          "en": "Good morning. Here is my passport.",
+          "ur": "صبح بخیر۔ یہ میرا پاسپورٹ ہے۔",
+          "nl": "Goedemorgen. Hier is mijn paspoort."
+        }
+      ]
+    },
+    {
+      "id": "purpose-of-visit",
+      "emoji": "🎯",
+      "en": "What is the purpose of your visit?",
+      "ur": "آپ کے سفر کا مقصد کیا ہے؟",
+      "nl": "Wat is het doel van uw bezoek?",
+      "image": "",
+      "answers": [
+        {
+          "en": "I am visiting my family.",
+          "ur": "میں اپنے گھر والوں سے ملنے {آیا/آئی} ہوں۔",
+          "nl": "Ik bezoek mijn familie."
+        },
+        {
+          "en": "I am visiting my sister.",
+          "ur": "میں اپنی بہن سے ملنے {آیا/آئی} ہوں۔",
+          "nl": "Ik bezoek mijn zus."
+        },
+        {
+          "en": "Holiday. I am visiting my son.",
+          "ur": "چھٹیاں۔ میں اپنے بیٹے سے ملنے {آیا/آئی} ہوں۔",
+          "nl": "Vakantie. Ik bezoek mijn zoon."
+        }
+      ]
+    },
+    {
+      "id": "why-travelling",
+      "emoji": "✈️",
+      "en": "Why are you travelling?",
+      "ur": "آپ کیوں سفر کر رہے ہیں؟",
+      "nl": "Waarom reist u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "To visit my son and his family.",
+          "ur": "اپنے بیٹے اور اس کے گھر والوں سے ملنے کے لیے۔",
+          "nl": "Om mijn zoon en zijn gezin te bezoeken."
+        },
+        {
+          "en": "For a holiday.",
+          "ur": "چھٹیوں کے لیے۔",
+          "nl": "Voor vakantie."
+        },
+        {
+          "en": "To see my family.",
+          "ur": "اپنے گھر والوں سے ملنے کے لیے۔",
+          "nl": "Om mijn familie te zien."
+        }
+      ]
+    },
+    {
+      "id": "where-going",
+      "emoji": "🗺️",
+      "en": "Where are you going?",
+      "ur": "آپ کہاں جا رہے ہیں؟",
+      "nl": "Waar gaat u naartoe?",
+      "image": "",
+      "answers": [
+        {
+          "en": "To Amsterdam.",
+          "ur": "ایمسٹرڈیم۔",
+          "nl": "Naar Amsterdam."
+        },
+        {
+          "en": "I am going to my brother's house in The Hague.",
+          "ur": "میں دی ہیگ میں اپنے بھائی کے گھر جا {رہا/رہی} ہوں۔",
+          "nl": "Ik ga naar het huis van mijn broer in Den Haag."
+        },
+        {
+          "en": "To Rotterdam, to my sister.",
+          "ur": "روٹرڈیم، اپنی بہن کے پاس۔",
+          "nl": "Naar Rotterdam, naar mijn zus."
+        }
+      ]
+    },
+    {
+      "id": "where-from",
+      "emoji": "🇵🇰",
+      "en": "Where are you from?",
+      "ur": "آپ کہاں سے ہیں؟",
+      "nl": "Waar komt u vandaan?",
+      "image": "",
+      "answers": [
+        {
+          "en": "I am from Pakistan.",
+          "ur": "میں پاکستان سے ہوں۔",
+          "nl": "Ik kom uit Pakistan."
+        },
+        {
+          "en": "From Lahore, in Pakistan.",
+          "ur": "پاکستان کے شہر لاہور سے۔",
+          "nl": "Uit Lahore, in Pakistan."
+        }
+      ]
+    },
+    {
+      "id": "coming-from",
+      "emoji": "🛫",
+      "en": "Where are you coming from?",
+      "ur": "آپ کہاں سے آ رہے ہیں؟",
+      "nl": "Waar komt u nu vandaan?",
+      "image": "",
+      "answers": [
+        {
+          "en": "From Lahore.",
+          "ur": "لاہور سے۔",
+          "nl": "Uit Lahore."
+        },
+        {
+          "en": "From Islamabad, via Doha.",
+          "ur": "اسلام آباد سے، دوحہ کے راستے۔",
+          "nl": "Uit Islamabad, via Doha."
+        },
+        {
+          "en": "I came from Karachi, via Dubai.",
+          "ur": "میں کراچی سے دبئی کے راستے {آیا/آئی} ہوں۔",
+          "nl": "Ik kom uit Karachi, via Dubai."
+        }
+      ]
+    },
+    {
+      "id": "how-long",
+      "emoji": "📅",
+      "en": "How long will you stay?",
+      "ur": "آپ کتنے عرصے کے لیے رہیں گے؟",
+      "nl": "Hoe lang blijft u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Three weeks.",
+          "ur": "تین ہفتے۔",
+          "nl": "Drie weken."
+        },
+        {
+          "en": "One month.",
+          "ur": "ایک مہینہ۔",
+          "nl": "Een maand."
+        },
+        {
+          "en": "Twenty days.",
+          "ur": "بیس دن۔",
+          "nl": "Twintig dagen."
+        }
+      ]
+    },
+    {
+      "id": "where-stay",
+      "emoji": "🏠",
+      "en": "Where will you stay?",
+      "ur": "آپ کہاں رہیں گے؟",
+      "nl": "Waar verblijft u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "With my sister.",
+          "ur": "اپنی بہن کے پاس۔",
+          "nl": "Bij mijn zus."
+        },
+        {
+          "en": "At my son's house.",
+          "ur": "اپنے بیٹے کے گھر۔",
+          "nl": "In het huis van mijn zoon."
+        },
+        {
+          "en": "At a hotel in Amsterdam.",
+          "ur": "ایمسٹرڈیم کے ایک ہوٹل میں۔",
+          "nl": "In een hotel in Amsterdam."
+        }
+      ]
+    },
+    {
+      "id": "stay-address",
+      "emoji": "📝",
+      "en": "What is the address where you will stay?",
+      "ur": "جہاں آپ رہیں گے، اس جگہ کا پتہ کیا ہے؟",
+      "nl": "Wat is het adres waar u verblijft?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Here is the address.",
+          "ur": "یہ پتہ ہے۔",
+          "nl": "Hier is het adres."
+        },
+        {
+          "en": "It is on this paper.",
+          "ur": "یہ اس کاغذ پر لکھا ہے۔",
+          "nl": "Het staat op dit papier."
+        },
+        {
+          "en": "Kerkstraat 12, Utrecht.",
+          "ur": "کیرک سٹراٹ 12، یوٹریکٹ۔",
+          "nl": "Kerkstraat 12, Utrecht."
+        }
+      ]
+    },
+    {
+      "id": "who-visiting",
+      "emoji": "👨‍👩‍👧",
+      "en": "Who are you visiting?",
+      "ur": "آپ کس سے ملنے آئے ہیں؟",
+      "nl": "Bij wie gaat u op bezoek?",
+      "image": "",
+      "answers": [
+        {
+          "en": "My sister.",
+          "ur": "اپنی بہن سے۔",
+          "nl": "Mijn zus."
+        },
+        {
+          "en": "My son and his family.",
+          "ur": "اپنے بیٹے اور اس کے گھر والوں سے۔",
+          "nl": "Mijn zoon en zijn gezin."
+        },
+        {
+          "en": "My cousin, Ahmed.",
+          "ur": "اپنے کزن احمد سے۔",
+          "nl": "Mijn neef, Ahmed."
+        }
+      ]
+    },
+    {
+      "id": "relationship",
+      "emoji": "🤝",
+      "en": "What is their relationship to you?",
+      "ur": "ان کا آپ سے کیا رشتہ ہے؟",
+      "nl": "Wat is uw relatie met die persoon?",
+      "image": "",
+      "answers": [
+        {
+          "en": "She is my sister.",
+          "ur": "وہ میری بہن ہے۔",
+          "nl": "Zij is mijn zus."
+        },
+        {
+          "en": "He is my son.",
+          "ur": "وہ میرا بیٹا ہے۔",
+          "nl": "Hij is mijn zoon."
+        },
+        {
+          "en": "He is my cousin.",
+          "ur": "وہ میرا کزن ہے۔",
+          "nl": "Hij is mijn neef."
+        }
+      ]
+    },
+    {
+      "id": "return-ticket",
+      "emoji": "🔄",
+      "en": "Do you have a return ticket?",
+      "ur": "کیا آپ کے پاس واپسی کا ٹکٹ ہے؟",
+      "nl": "Heeft u een retourticket?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, here it is.",
+          "ur": "جی ہاں، یہ رہا۔",
+          "nl": "Ja, hier is het."
+        },
+        {
+          "en": "Yes. I go back on 20 April.",
+          "ur": "جی ہاں۔ میں 20 اپریل کو واپس {جاؤں گا/جاؤں گی}۔",
+          "nl": "Ja. Ik ga op 20 april terug."
+        }
+      ]
+    },
+    {
+      "id": "return-date",
+      "emoji": "📆",
+      "en": "When are you going back?",
+      "ur": "آپ واپس کب جائیں گے؟",
+      "nl": "Wanneer gaat u terug?",
+      "image": "",
+      "answers": [
+        {
+          "en": "On 20 April.",
+          "ur": "20 اپریل کو۔",
+          "nl": "Op 20 april."
+        },
+        {
+          "en": "In three weeks.",
+          "ur": "تین ہفتے بعد۔",
+          "nl": "Over drie weken."
+        },
+        {
+          "en": "On the 5th of May. Here is my ticket.",
+          "ur": "5 مئی کو۔ یہ میرا ٹکٹ ہے۔",
+          "nl": "Op 5 mei. Hier is mijn ticket."
+        }
+      ]
+    },
+    {
+      "id": "invitation-letter",
+      "emoji": "✉️",
+      "en": "Do you have an invitation letter?",
+      "ur": "کیا آپ کے پاس دعوت نامہ ہے؟",
+      "nl": "Heeft u een uitnodigingsbrief?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, here it is.",
+          "ur": "جی ہاں، یہ رہا۔",
+          "nl": "Ja, hier is hij."
+        },
+        {
+          "en": "Yes, from my sister. Here it is.",
+          "ur": "جی ہاں، میری بہن کی طرف سے۔ یہ رہا۔",
+          "nl": "Ja, van mijn zus. Hier is hij."
+        }
+      ]
+    },
+    {
+      "id": "travel-insurance",
+      "emoji": "🛡️",
+      "en": "Do you have travel insurance?",
+      "ur": "کیا آپ کے پاس سفری انشورنس ہے؟",
+      "nl": "Heeft u een reisverzekering?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, here it is.",
+          "ur": "جی ہاں، یہ رہی۔",
+          "nl": "Ja, hier is hij."
+        },
+        {
+          "en": "Yes, it is in my folder. One moment.",
+          "ur": "جی ہاں، میری فائل میں ہے۔ ایک منٹ۔",
+          "nl": "Ja, hij zit in mijn map. Een moment."
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "emoji": "💶",
+      "en": "How much money do you have with you?",
+      "ur": "آپ کے پاس کتنے پیسے ہیں؟",
+      "nl": "Hoeveel geld heeft u bij u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "I have 500 euros.",
+          "ur": "میرے پاس 500 یورو ہیں۔",
+          "nl": "Ik heb 500 euro."
+        },
+        {
+          "en": "About 600 euros, and a bank card.",
+          "ur": "تقریباً 600 یورو، اور ایک بینک کارڈ۔",
+          "nl": "Ongeveer 600 euro, en een bankpas."
+        },
+        {
+          "en": "300 euros. My son will pay for my stay.",
+          "ur": "300 یورو۔ میرے رہنے کا خرچ میرا بیٹا دے گا۔",
+          "nl": "300 euro. Mijn zoon betaalt mijn verblijf."
+        }
+      ]
+    },
+    {
+      "id": "job-in-pakistan",
+      "emoji": "💼",
+      "en": "What is your job in Pakistan?",
+      "ur": "پاکستان میں آپ کیا کام کرتے ہیں؟",
+      "nl": "Wat is uw werk in Pakistan?",
+      "image": "",
+      "answers": [
+        {
+          "en": "I am a teacher.",
+          "ur": "میں ٹیچر ہوں۔",
+          "nl": "Ik ben leraar."
+        },
+        {
+          "en": "I have a shop.",
+          "ur": "میری اپنی دکان ہے۔",
+          "nl": "Ik heb een winkel."
+        },
+        {
+          "en": "I am retired.",
+          "ur": "میں ریٹائرڈ ہوں۔",
+          "nl": "Ik ben met pensioen."
+        }
+      ]
+    },
+    {
+      "id": "europe-before",
+      "emoji": "🌍",
+      "en": "Have you been to Europe before?",
+      "ur": "کیا آپ پہلے کبھی یورپ آئے ہیں؟",
+      "nl": "Bent u eerder in Europa geweest?",
+      "image": "",
+      "answers": [
+        {
+          "en": "No, this is my first time.",
+          "ur": "نہیں، یہ میرا پہلا سفر ہے۔",
+          "nl": "Nee, dit is mijn eerste keer."
+        },
+        {
+          "en": "Yes, I was in the Netherlands in 2022.",
+          "ur": "جی ہاں، میں 2022 میں نیدرلینڈز {آیا تھا/آئی تھی}۔",
+          "nl": "Ja, ik was in 2022 in Nederland."
+        }
+      ]
+    },
+    {
+      "id": "travelling-alone",
+      "emoji": "🧍",
+      "en": "Are you travelling alone?",
+      "ur": "کیا آپ اکیلے سفر کر رہے ہیں؟",
+      "nl": "Reist u alleen?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, I am alone.",
+          "ur": "جی ہاں، میں {اکیلا/اکیلی} ہوں۔",
+          "nl": "Ja, ik ben alleen."
+        },
+        {
+          "en": "No, with my husband.",
+          "ur": "نہیں، اپنے شوہر کے ساتھ۔",
+          "nl": "Nee, met mijn man."
+        },
+        {
+          "en": "No, with my wife and children.",
+          "ur": "نہیں، اپنی بیوی اور بچوں کے ساتھ۔",
+          "nl": "Nee, met mijn vrouw en kinderen."
+        }
+      ]
+    },
+    {
+      "id": "who-paid",
+      "emoji": "🎫",
+      "en": "Who paid for your ticket?",
+      "ur": "آپ کے ٹکٹ کے پیسے کس نے دیے؟",
+      "nl": "Wie heeft uw ticket betaald?",
+      "image": "",
+      "answers": [
+        {
+          "en": "I paid for it myself.",
+          "ur": "میں نے خود دیے۔",
+          "nl": "Ik heb het zelf betaald."
+        },
+        {
+          "en": "My son paid for it.",
+          "ur": "میرے بیٹے نے دیے۔",
+          "nl": "Mijn zoon heeft het betaald."
+        }
+      ]
+    },
+    {
+      "id": "someone-waiting",
+      "emoji": "🚶",
+      "en": "Is someone waiting for you?",
+      "ur": "کیا کوئی آپ کا انتظار کر رہا ہے؟",
+      "nl": "Wacht er iemand op u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, my sister is waiting outside.",
+          "ur": "جی ہاں، میری بہن باہر انتظار کر رہی ہے۔",
+          "nl": "Ja, mijn zus wacht buiten."
+        },
+        {
+          "en": "Yes, my son. He is here at the airport.",
+          "ur": "جی ہاں، میرا بیٹا۔ وہ یہیں ایئرپورٹ پر ہے۔",
+          "nl": "Ja, mijn zoon. Hij is hier op het vliegveld."
+        }
+      ]
+    },
+    {
+      "id": "host-phone",
+      "emoji": "📞",
+      "en": "Do you have the phone number of the person you are visiting?",
+      "ur": "کیا آپ کے پاس اس شخص کا فون نمبر ہے جس سے آپ ملنے آئے ہیں؟",
+      "nl": "Heeft u het telefoonnummer van de persoon die u bezoekt?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, here it is.",
+          "ur": "جی ہاں، یہ رہا۔",
+          "nl": "Ja, hier is het."
+        },
+        {
+          "en": "Yes, my sister's number is in my phone.",
+          "ur": "جی ہاں، میری بہن کا نمبر میرے فون میں ہے۔",
+          "nl": "Ja, het nummer van mijn zus staat in mijn telefoon."
+        }
+      ]
+    },
+    {
+      "id": "show-visa",
+      "emoji": "🪪",
+      "en": "Can I see your visa?",
+      "ur": "کیا میں آپ کا ویزا دیکھ سکتا ہوں؟",
+      "nl": "Mag ik uw visum zien?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, it is in my passport.",
+          "ur": "جی ہاں، یہ میرے پاسپورٹ میں ہے۔",
+          "nl": "Ja, het zit in mijn paspoort."
+        },
+        {
+          "en": "Yes, here it is.",
+          "ur": "جی ہاں، یہ رہا۔",
+          "nl": "Ja, hier is het."
+        }
+      ]
+    },
+    {
+      "id": "look-camera",
+      "emoji": "📷",
+      "en": "Please look at the camera.",
+      "ur": "برائے مہربانی کیمرے کی طرف دیکھیں۔",
+      "nl": "Kijk in de camera, alstublieft.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Okay.",
+          "ur": "ٹھیک ہے۔",
+          "nl": "Oké."
+        },
+        {
+          "en": "Like this?",
+          "ur": "ایسے؟",
+          "nl": "Zo?"
+        }
+      ]
+    },
+    {
+      "id": "fingers-here",
+      "emoji": "☝️",
+      "en": "Put your fingers here, please.",
+      "ur": "برائے مہربانی اپنی انگلیاں یہاں رکھیں۔",
+      "nl": "Legt u uw vingers hier, alstublieft.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Okay.",
+          "ur": "ٹھیک ہے۔",
+          "nl": "Oké."
+        },
+        {
+          "en": "This hand?",
+          "ur": "یہ ہاتھ؟",
+          "nl": "Deze hand?"
+        }
+      ]
+    },
+    {
+      "id": "wait-here",
+      "emoji": "⏳",
+      "en": "Please wait here.",
+      "ur": "برائے مہربانی یہاں انتظار کریں۔",
+      "nl": "Wacht u hier, alstublieft.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Okay, no problem.",
+          "ur": "ٹھیک ہے، کوئی بات نہیں۔",
+          "nl": "Oké, geen probleem."
+        },
+        {
+          "en": "How long do I have to wait?",
+          "ur": "مجھے کتنی دیر انتظار کرنا ہوگا؟",
+          "nl": "Hoe lang moet ik wachten?"
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "emoji": "🌷",
+      "en": "Welcome to the Netherlands. Enjoy your stay.",
+      "ur": "نیدرلینڈز میں خوش آمدید۔ اچھا وقت گزاریں۔",
+      "nl": "Welkom in Nederland. Een fijn verblijf.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Thank you very much!",
+          "ur": "بہت شکریہ!",
+          "nl": "Dank u wel!"
+        },
+        {
+          "en": "Thank you. Have a nice day.",
+          "ur": "شکریہ۔ آپ کا دن اچھا گزرے۔",
+          "nl": "Dank u. Fijne dag."
+        }
+      ]
+    }
+  ]
+}
