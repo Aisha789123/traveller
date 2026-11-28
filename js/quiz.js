@@ -229,7 +229,7 @@ const QuizPage = {
 
 // The answer to show as "correct": the traveller's own answer when there is one.
 function getBestAnswer(questionItem) {
-  return questionItem.answers[0];
+  return Profile.getPersonalAnswer(questionItem.key) || questionItem.answers[0];
 }
 
 // Short replies like "Yes." or "Okay." fit many questions, so they are never used as wrong options.

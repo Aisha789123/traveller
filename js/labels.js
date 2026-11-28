@@ -85,7 +85,36 @@ const LABELS = {
     en: 'Could not load the lessons. Please check your internet and reload.',
     ur: 'اسباق لوڈ نہیں ہو سکے۔ انٹرنیٹ چیک کر کے دوبارہ کھولیں۔'
   },
-  pageNotFound: { en: 'Page not found.', ur: 'صفحہ نہیں ملا۔' }
+  pageNotFound: { en: 'Page not found.', ur: 'صفحہ نہیں ملا۔' },
+  myStoryIntro: {
+    en: 'Fill in your own details (everything is optional). The app makes your own English sentences, so you can practise your real answers.',
+    ur: 'اپنی معلومات لکھیں (سب کچھ اختیاری ہے)۔ ایپ آپ کے اپنے انگریزی جملے بنائے گی، تاکہ آپ اپنے اصل جوابوں کی مشق کر سکیں۔'
+  },
+  gender: { en: 'I am a', ur: 'میں ہوں' },
+  man: { en: 'Man', ur: 'مرد' },
+  woman: { en: 'Woman', ur: 'عورت' },
+  yourName: { en: 'Your name (as in your passport)', ur: 'آپ کا نام (پاسپورٹ کے مطابق)' },
+  yourAge: { en: 'Your age', ur: 'آپ کی عمر' },
+  yourCity: { en: 'Your city in Pakistan', ur: 'پاکستان میں آپ کا شہر' },
+  yourJob: { en: 'Your work', ur: 'آپ کا کام' },
+  whoVisiting: { en: 'Who are you visiting?', ur: 'آپ کس سے ملنے جا رہے ہیں؟' },
+  hostName: { en: 'Their name (optional)', ur: 'ان کا نام (اختیاری)' },
+  visitCity: { en: 'Which city are you going to?', ur: 'آپ کس شہر جا رہے ہیں؟' },
+  stayAddress: { en: 'Address where you will stay', ur: 'جہاں آپ رہیں گے، اس کا پتہ' },
+  stayLength: { en: 'How long will you stay?', ur: 'آپ کتنا عرصہ رہیں گے؟' },
+  returnDate: { en: 'Return date', ur: 'واپسی کی تاریخ' },
+  companion: { en: 'Are you travelling alone?', ur: 'کیا آپ اکیلے سفر کر رہے ہیں؟' },
+  choose: { en: 'Choose…', ur: 'چنیں…' },
+  other: { en: 'Other', ur: 'کوئی اور' },
+  typeInEnglish: { en: 'Type it in English', ur: 'انگریزی میں لکھیں' },
+  privacyNote: { en: 'Your details stay only on this phone.', ur: 'آپ کی معلومات صرف اسی فون میں رہتی ہیں۔' },
+  mySentences: { en: 'My sentences', ur: 'میرے جملے' },
+  playAll: { en: 'Play all', ur: 'سب سنیں' },
+  learnMyStory: { en: 'Learn my story', ur: 'اپنی کہانی سیکھیں' },
+  fillMyStory: {
+    en: 'Fill in "My story" to practise your own answers.',
+    ur: 'اپنے جواب بنانے کے لیے "میری کہانی" بھریں۔'
+  }
 };
 
 // Returns the label as English + Urdu markup.

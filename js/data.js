@@ -4,12 +4,17 @@ const Data = {
   categories: [],
   categoriesById: {},
   itemsByKey: {},
+  myStory: null,
 
   async loadAll() {
     const index = await this.fetchJson('data/categories.json');
     const categoryFiles = index.categories.map((categoryId) => this.fetchJson(`data/${categoryId}.json`));
-    const categories = await Promise.all(categoryFiles);
+    const [categories, myStory] = await Promise.all([
+      Promise.all(categoryFiles),
+      this.fetchJson('data/my-story.json')
+    ]);
     categories.forEach((category) => this.addCategory(category));
+    this.myStory = myStory;
   },
 
   async fetchJson(path) {
@@ -39,6 +44,7 @@ const Data = {
   },
 
   getItem(key) {
+    if (key.startsWith('my-story/')) return Profile.findStoryItem(key);
     return this.itemsByKey[key] || null;
   },
 
@@ -52,7 +58,7 @@ const Data = {
   },
 
   // The link parameters that describe which items a page uses.
-  sourceKeys: ['category', 'section', 'group', 'difficult'],
+  sourceKeys: ['category', 'section', 'group', 'difficult', 'story'],
 
   getSourceParams(params) {
     const source = {};
@@ -63,9 +69,10 @@ const Data = {
   },
 
   // Items for a practice page, based on the link parameters:
-  // ?category=…&section=… or ?difficult=1.
+  // ?category=…&section=…, ?difficult=1 or ?story=1.
   getItemsFromParams(params) {
     if (params.get('difficult')) return Progress.getDifficultItems();
+    if (params.get('story')) return Profile.getStoryItems();
     if (params.get('category')) {
       return this.getCategoryItems(params.get('category'), params.get('section'), params.get('group'));
     }

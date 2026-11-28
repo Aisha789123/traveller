@@ -69,9 +69,23 @@ const CategoryPage = {
     return `<div class="practice-buttons">${buttons.join('')}</div>`;
   },
 
-  // Personal sentences from "My story" are added by the profile module.
-  personalSection() {
-    return '';
+  // Personal sentences from "My story" on the topics where they are most useful.
+  personalSection(category, section) {
+    if (section !== 'phrases' || !['about-me', 'immigration'].includes(category.id)) return '';
+    const storyItems = Profile.getStoryItems();
+    if (!storyItems.length) {
+      return `<div class="page-section">${linkButton('#/my-story', `👤 ${label('fillMyStory')}`, 'button-accent')}</div>`;
+    }
+    return `
+      <section class="page-section personal-section">
+        <h3 class="personal-section-title">✨ ${label('myStory')}</h3>
+        ${storyItems.map((item) => `
+          <div class="item-card-top">
+            ${itemPicture(item, 'item-emoji')}
+            <div class="item-card-text">${phraseBlock(item)}</div>
+          </div>`).join('')}
+        ${linkButton(routeLink('learn', { story: 1 }), `📖 ${label('learnMyStory')}`)}
+      </section>`;
   },
 
   itemList(category, items) {
@@ -109,8 +123,14 @@ function difficultButton(itemKey) {
 
 function answerList(questionItem) {
   const answers = questionItem.answers || [];
+  const personalAnswer = Profile.getPersonalAnswer(questionItem.key);
   return `
     <div class="answer-list">
+      ${personalAnswer ? `
+        <div class="personal-answer">
+          <p class="personal-answer-title">✨ ${label('myAnswer')}</p>
+          ${phraseBlock(personalAnswer, 'answer-block')}
+        </div>` : ''}
       <p class="answer-list-title">${label('exampleAnswers')}</p>
       ${answers.map((answer) => phraseBlock(answer, 'answer-block')).join('')}
     </div>`;

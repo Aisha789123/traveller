@@ -52,6 +52,20 @@ const Speech = {
     window.speechSynthesis.speak(utterance);
   },
 
+  // Plays several sentences one after another.
+  speakSequence(texts) {
+    if (!this.isSupported()) return;
+    window.speechSynthesis.cancel();
+    const voice = this.pickVoice();
+    texts.forEach((text) => {
+      const utterance = new SpeechSynthesisUtterance(text);
+      if (voice) utterance.voice = voice;
+      utterance.lang = voice ? voice.lang : 'en-GB';
+      utterance.rate = this.normalRate;
+      window.speechSynthesis.speak(utterance);
+    });
+  },
+
   // Plays the text only when automatic audio is switched on.
   autoSpeak(text) {
     if (Settings.get('autoPlay')) this.speak(text, false);

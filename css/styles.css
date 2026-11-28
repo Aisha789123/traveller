@@ -1056,3 +1056,86 @@ textarea {
 .interview-intro-urdu {
   font-size: 19px;
 }
+
+/* ==========================================================================
+   My story (profile form)
+   ========================================================================== */
+
+.feature-text-large {
+  font-size: 17px;
+}
+
+.feature-text-urdu {
+  font-size: 17px;
+}
+
+.notice-success {
+  margin-top: 12px;
+  background: var(--color-correct-light);
+  font-weight: 700;
+}
+
+.notice-success .label-ur {
+  display: inline;
+  margin-left: 8px;
+}
+
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-label {
+  font-weight: 700;
+}
+
+.form-label .label-ur {
+  font-weight: 400;
+}
+
+.form-inline {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 8px;
+}
+
+textarea.text-input {
+  resize: vertical;
+}
+
+.privacy-note {
+  color: var(--color-muted);
+  font-size: 15px;
+}
+
+.privacy-note .label-ur {
+  display: inline;
+  margin-left: 6px;
+}
+
+.personal-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px;
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius);
+  background: var(--color-accent-light);
+}
+
+.personal-section-title {
+  font-size: 18px;
+}
+
+.personal-section-title .label-ur {
+  display: inline;
+  margin-left: 8px;
+  font-weight: 400;
+}
