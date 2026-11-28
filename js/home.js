@@ -5,8 +5,8 @@ const HomePage = {
     Router.setTitle('Traveller');
     Router.render(`
       <section class="welcome">
-        <p class="welcome-english">${name ? `Hello, ${escapeHtml(name)}! ` : ''}English for your trip to the Netherlands</p>
-        <p class="welcome-urdu" lang="ur" dir="rtl">نیدرلینڈز کے سفر کے لیے انگریزی</p>
+        <p class="welcome-english">${name ? `Hello, ${escapeHtml(name)}! ` : ''}${escapeHtml(LABELS.welcome.en)}</p>
+        <p class="welcome-urdu" lang="ur" dir="rtl">${escapeHtml(LABELS.welcome.ur)}</p>
       </section>
       <div class="page-section">${Plan.homeSection()}</div>
       <section class="page-section">

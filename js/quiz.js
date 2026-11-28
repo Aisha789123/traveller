@@ -91,7 +91,7 @@ const QuizPage = {
         <div class="progress-bar"><span class="progress-bar-fill" style="width: ${progressPercent}%"></span></div>
         <span class="progress-count">${this.currentIndex + 1} / ${this.questions.length}</span>
       </div>
-      <section class="quiz-prompt">${this.promptMarkup(question.item)}</section>
+      <section class="quiz-question">${this.questionMarkup(question.item)}</section>
       <p class="quiz-instruction">${label(this.mode === 'reverse' ? 'chooseEnglish' : this.mode === 'answer' ? 'chooseBestAnswer' : 'whatDoesItMean')}</p>
       <div class="option-list">
         ${question.options.map((option, index) => this.optionMarkup(option, index)).join('')}
@@ -116,7 +116,7 @@ const QuizPage = {
     }
   },
 
-  promptMarkup(item) {
+  questionMarkup(item) {
     if (this.mode === 'listen' || this.mode === 'answer') {
       return `
         <span class="quiz-emoji" aria-hidden="true">${this.mode === 'answer' ? '👮' : '👂'}</span>

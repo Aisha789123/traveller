@@ -411,11 +411,6 @@ textarea {
   box-shadow: var(--shadow);
 }
 
-.item-card-personal {
-  border-color: var(--color-accent);
-  background: var(--color-accent-light);
-}
-
 .item-card-top {
   display: flex;
   align-items: flex-start;
@@ -808,7 +803,7 @@ textarea {
    Quiz
    ========================================================================== */
 
-.quiz-prompt {
+.quiz-question {
   display: flex;
   flex-direction: column;
   align-items: center;

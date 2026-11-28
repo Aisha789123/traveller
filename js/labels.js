@@ -1,5 +1,6 @@
 // Interface labels in English and Urdu.
 const LABELS = {
+  welcome: { en: 'English for your trip to the Netherlands', ur: 'نیدرلینڈز کے سفر کے لیے انگریزی' },
   home: { en: 'Home', ur: 'ہوم' },
   practice: { en: 'Practice', ur: 'مشق' },
   interview: { en: 'Interview', ur: 'انٹرویو' },
@@ -17,7 +18,6 @@ const LABELS = {
   questions: { en: 'What they ask me', ur: 'لوگ مجھ سے کیا پوچھیں گے' },
   exampleAnswers: { en: 'You can answer', ur: 'آپ یہ جواب دے سکتے ہیں' },
   myAnswer: { en: 'My answer', ur: 'میرا جواب' },
-  myAnswers: { en: 'My own answers', ur: 'میرے اپنے جواب' },
   listen: { en: 'Listen', ur: 'سنیں' },
   slow: { en: 'Slow', ur: 'آہستہ' },
   learn: { en: 'Learn', ur: 'سیکھیں' },
@@ -38,10 +38,8 @@ const LABELS = {
     ur: 'آپ ابھی اسخیپول ایئرپورٹ پر اترے ہیں۔ پاسپورٹ کنٹرول پر افسر آپ سے کچھ سوال پوچھے گا۔ غور سے سنیں اور بہترین جواب چنیں۔'
   },
   correctAnswers: { en: 'Questions and good answers', ur: 'سوال اور اچھے جواب' },
-  markDifficult: { en: 'Difficult', ur: 'مشکل' },
   correct: { en: 'Correct!', ur: 'درست!' },
   wrong: { en: 'Not correct', ur: 'غلط' },
-  correctAnswerIs: { en: 'The right answer', ur: 'صحیح جواب' },
   score: { en: 'Your score', ur: 'آپ کا اسکور' },
   tryAgain: { en: 'Try again', ur: 'دوبارہ کوشش کریں' },
   done: { en: 'Done', ur: 'مکمل' },
@@ -52,12 +50,10 @@ const LABELS = {
   chooseBestAnswer: { en: 'Choose the best answer', ur: 'بہترین جواب چنیں' },
   save: { en: 'Save', ur: 'محفوظ کریں' },
   saved: { en: 'Saved', ur: 'محفوظ ہو گیا' },
-  learningPlan: { en: 'Learning plan', ur: 'سیکھنے کا پلان' },
   choosePlan: { en: 'Choose your plan', ur: 'اپنا پلان چنیں' },
   days15: { en: '15 days', ur: '15 دن' },
   days20: { en: '20 days', ur: '20 دن' },
   day: { en: 'Day', ur: 'دن' },
-  today: { en: 'Today', ur: 'آج' },
   daysCompleted: { en: 'Days completed', ur: 'مکمل دن' },
   streak: { en: 'Streak', ur: 'لگاتار دن' },
   continueLesson: { en: 'Continue', ur: 'جاری رکھیں' },
