@@ -1,0 +1,632 @@
+{
+  "id": "on-the-plane",
+  "emoji": "✈️",
+  "image": "",
+  "title": {
+    "en": "On the plane",
+    "ur": "جہاز میں",
+    "nl": "In het vliegtuig"
+  },
+  "words": [
+    {
+      "id": "plane",
+      "emoji": "✈️",
+      "en": "plane",
+      "ur": "جہاز",
+      "nl": "vliegtuig",
+      "image": ""
+    },
+    {
+      "id": "seat",
+      "emoji": "💺",
+      "en": "seat",
+      "ur": "سیٹ",
+      "nl": "stoel",
+      "image": ""
+    },
+    {
+      "id": "seat-number",
+      "emoji": "🔢",
+      "en": "seat number",
+      "ur": "سیٹ نمبر",
+      "nl": "stoelnummer",
+      "image": ""
+    },
+    {
+      "id": "seat-belt",
+      "emoji": "🪢",
+      "en": "seat belt",
+      "ur": "سیٹ بیلٹ",
+      "nl": "veiligheidsgordel",
+      "image": ""
+    },
+    {
+      "id": "flight-attendant",
+      "emoji": "👩‍✈️",
+      "en": "flight attendant",
+      "ur": "فضائی میزبان (ایئر ہوسٹس)",
+      "nl": "stewardess / steward",
+      "image": ""
+    },
+    {
+      "id": "food-meal",
+      "emoji": "🍽️",
+      "en": "food, meal",
+      "ur": "کھانا",
+      "nl": "eten, maaltijd",
+      "image": ""
+    },
+    {
+      "id": "halal-meal",
+      "emoji": "🥩",
+      "en": "halal meal",
+      "ur": "حلال کھانا",
+      "nl": "halal maaltijd",
+      "image": ""
+    },
+    {
+      "id": "vegetarian-meal",
+      "emoji": "🥗",
+      "en": "vegetarian meal",
+      "ur": "سبزی والا کھانا",
+      "nl": "vegetarische maaltijd",
+      "image": ""
+    },
+    {
+      "id": "water",
+      "emoji": "💧",
+      "en": "water",
+      "ur": "پانی",
+      "nl": "water",
+      "image": ""
+    },
+    {
+      "id": "juice",
+      "emoji": "🧃",
+      "en": "juice",
+      "ur": "جوس",
+      "nl": "sap",
+      "image": ""
+    },
+    {
+      "id": "tea",
+      "emoji": "☕",
+      "en": "tea",
+      "ur": "چائے",
+      "nl": "thee",
+      "image": ""
+    },
+    {
+      "id": "toilet",
+      "emoji": "🚻",
+      "en": "toilet",
+      "ur": "ٹوائلٹ، بیت الخلاء",
+      "nl": "toilet",
+      "image": ""
+    },
+    {
+      "id": "blanket",
+      "emoji": "🛏️",
+      "en": "blanket",
+      "ur": "کمبل",
+      "nl": "deken",
+      "image": ""
+    },
+    {
+      "id": "pillow",
+      "emoji": "🛌",
+      "en": "pillow",
+      "ur": "تکیہ",
+      "nl": "kussen",
+      "image": ""
+    },
+    {
+      "id": "headphones",
+      "emoji": "🎧",
+      "en": "headphones",
+      "ur": "ہیڈ فون",
+      "nl": "koptelefoon",
+      "image": ""
+    },
+    {
+      "id": "sick-bag",
+      "emoji": "🤢",
+      "en": "sick bag",
+      "ur": "الٹی کا تھیلا",
+      "nl": "kotszakje",
+      "image": ""
+    },
+    {
+      "id": "medicine",
+      "emoji": "💊",
+      "en": "medicine",
+      "ur": "دوائی",
+      "nl": "medicijn",
+      "image": ""
+    },
+    {
+      "id": "form",
+      "emoji": "📝",
+      "en": "form",
+      "ur": "فارم",
+      "nl": "formulier",
+      "image": ""
+    },
+    {
+      "id": "pen",
+      "emoji": "🖊️",
+      "en": "pen",
+      "ur": "قلم",
+      "nl": "pen",
+      "image": ""
+    },
+    {
+      "id": "connecting-flight",
+      "emoji": "🔁",
+      "en": "connecting flight",
+      "ur": "اگلی فلائٹ",
+      "nl": "aansluitende vlucht",
+      "image": ""
+    },
+    {
+      "id": "landing",
+      "emoji": "🛬",
+      "en": "landing",
+      "ur": "جہاز کا اترنا",
+      "nl": "landing",
+      "image": ""
+    },
+    {
+      "id": "turbulence",
+      "emoji": "🌀",
+      "en": "turbulence",
+      "ur": "جھٹکے (ہوا کی وجہ سے)",
+      "nl": "turbulentie",
+      "image": ""
+    },
+    {
+      "id": "call-button",
+      "emoji": "🔘",
+      "en": "call button",
+      "ur": "بلانے کا بٹن",
+      "nl": "bel / oproepknop",
+      "image": ""
+    }
+  ],
+  "phrases": [
+    {
+      "id": "excuse-me-this-is-my-seat",
+      "emoji": "💺",
+      "en": "Excuse me, this is my seat.",
+      "ur": "معاف کیجیے، یہ میری سیٹ ہے۔",
+      "nl": "Pardon, dit is mijn stoel.",
+      "image": ""
+    },
+    {
+      "id": "where-is-seat-24b",
+      "emoji": "❓",
+      "en": "Where is seat 24B?",
+      "ur": "سیٹ 24B کہاں ہے؟",
+      "nl": "Waar is stoel 24B?",
+      "image": ""
+    },
+    {
+      "id": "can-you-help-me-with-my",
+      "emoji": "🧳",
+      "en": "Can you help me with my bag, please?",
+      "ur": "کیا آپ میرا بیگ رکھنے میں میری مدد کر سکتے ہیں؟",
+      "nl": "Kunt u mij helpen met mijn tas, alstublieft?",
+      "image": ""
+    },
+    {
+      "id": "i-ordered-a-halal-meal",
+      "emoji": "🥩",
+      "en": "I ordered a halal meal.",
+      "ur": "میں نے حلال کھانا بک کروایا تھا۔",
+      "nl": "Ik heb een halal maaltijd besteld.",
+      "image": ""
+    },
+    {
+      "id": "is-this-meal-halal",
+      "emoji": "❓",
+      "en": "Is this meal halal?",
+      "ur": "کیا یہ کھانا حلال ہے؟",
+      "nl": "Is deze maaltijd halal?",
+      "image": ""
+    },
+    {
+      "id": "chicken-please",
+      "emoji": "🐔",
+      "en": "Chicken, please.",
+      "ur": "چکن، مہربانی۔",
+      "nl": "Kip, alstublieft.",
+      "image": ""
+    },
+    {
+      "id": "can-i-have-some-water-please",
+      "emoji": "💧",
+      "en": "Can I have some water, please?",
+      "ur": "کیا مجھے تھوڑا پانی مل سکتا ہے؟",
+      "nl": "Mag ik wat water, alstublieft?",
+      "image": ""
+    },
+    {
+      "id": "tea-with-milk-please",
+      "emoji": "☕",
+      "en": "Tea with milk, please.",
+      "ur": "دودھ والی چائے، مہربانی۔",
+      "nl": "Thee met melk, alstublieft.",
+      "image": ""
+    },
+    {
+      "id": "no-alcohol-please",
+      "emoji": "🚫",
+      "en": "No alcohol, please.",
+      "ur": "شراب نہیں، مہربانی۔",
+      "nl": "Geen alcohol, alstublieft.",
+      "image": ""
+    },
+    {
+      "id": "can-i-have-a-blanket-please",
+      "emoji": "🛏️",
+      "en": "Can I have a blanket, please?",
+      "ur": "کیا مجھے ایک کمبل مل سکتا ہے؟",
+      "nl": "Mag ik een deken, alstublieft?",
+      "image": ""
+    },
+    {
+      "id": "i-am-cold",
+      "emoji": "🥶",
+      "en": "I am cold.",
+      "ur": "مجھے سردی لگ رہی ہے۔",
+      "nl": "Ik heb het koud.",
+      "image": ""
+    },
+    {
+      "id": "where-is-the-toilet",
+      "emoji": "🚻",
+      "en": "Where is the toilet?",
+      "ur": "ٹوائلٹ کہاں ہے؟",
+      "nl": "Waar is het toilet?",
+      "image": ""
+    },
+    {
+      "id": "excuse-me-can-i-go-out",
+      "emoji": "🙋",
+      "en": "Excuse me, can I go out, please?",
+      "ur": "معاف کیجیے، کیا میں باہر نکل {سکتا/سکتی} ہوں؟",
+      "nl": "Pardon, mag ik er even langs?",
+      "image": ""
+    },
+    {
+      "id": "i-feel-sick",
+      "emoji": "🤢",
+      "en": "I feel sick.",
+      "ur": "میری طبیعت خراب ہو رہی ہے۔",
+      "nl": "Ik voel me niet goed.",
+      "image": ""
+    },
+    {
+      "id": "i-have-a-headache",
+      "emoji": "🤕",
+      "en": "I have a headache.",
+      "ur": "میرے سر میں درد ہے۔",
+      "nl": "Ik heb hoofdpijn.",
+      "image": ""
+    },
+    {
+      "id": "i-need-my-medicine-it-is",
+      "emoji": "💊",
+      "en": "I need my medicine. It is in my bag.",
+      "ur": "مجھے اپنی دوائی چاہیے۔ وہ میرے بیگ میں ہے۔",
+      "nl": "Ik heb mijn medicijn nodig. Het zit in mijn tas.",
+      "image": ""
+    },
+    {
+      "id": "can-you-help-me-fill-in",
+      "emoji": "📝",
+      "en": "Can you help me fill in this form?",
+      "ur": "کیا آپ یہ فارم بھرنے میں میری مدد کر سکتے ہیں؟",
+      "nl": "Kunt u mij helpen dit formulier in te vullen?",
+      "image": ""
+    },
+    {
+      "id": "do-you-have-a-pen-please",
+      "emoji": "🖊️",
+      "en": "Do you have a pen, please?",
+      "ur": "کیا آپ کے پاس قلم ہے؟",
+      "nl": "Heeft u een pen, alstublieft?",
+      "image": ""
+    },
+    {
+      "id": "what-time-do-we-land",
+      "emoji": "⏰",
+      "en": "What time do we land?",
+      "ur": "ہم کتنے بجے اتریں گے؟",
+      "nl": "Hoe laat landen we?",
+      "image": ""
+    },
+    {
+      "id": "i-have-a-connecting-flight-to",
+      "emoji": "🔁",
+      "en": "I have a connecting flight to Amsterdam.",
+      "ur": "میری ایمسٹرڈیم کے لیے اگلی فلائٹ ہے۔",
+      "nl": "Ik heb een aansluitende vlucht naar Amsterdam.",
+      "image": ""
+    },
+    {
+      "id": "where-do-i-go-for-my",
+      "emoji": "❓",
+      "en": "Where do I go for my connecting flight?",
+      "ur": "اگلی فلائٹ کے لیے مجھے کہاں جانا ہے؟",
+      "nl": "Waar moet ik heen voor mijn overstap?",
+      "image": ""
+    },
+    {
+      "id": "my-screen-is-not-working",
+      "emoji": "🎧",
+      "en": "My screen is not working.",
+      "ur": "میری اسکرین کام نہیں کر رہی۔",
+      "nl": "Mijn scherm werkt niet.",
+      "image": ""
+    },
+    {
+      "id": "which-way-is-mecca-i-want",
+      "emoji": "🕌",
+      "en": "Which way is Mecca? I want to pray.",
+      "ur": "قبلہ کس طرف ہے؟ میں نماز پڑھنا {چاہتا/چاہتی} ہوں۔",
+      "nl": "Welke kant is Mekka op? Ik wil bidden.",
+      "image": ""
+    },
+    {
+      "id": "thank-you-for-your-help",
+      "emoji": "🙏",
+      "en": "Thank you for your help.",
+      "ur": "آپ کی مدد کا شکریہ۔",
+      "nl": "Dank u voor uw hulp.",
+      "image": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "chicken-or-beef",
+      "emoji": "🍽️",
+      "en": "Chicken or beef?",
+      "ur": "چکن یا گائے کا گوشت؟",
+      "nl": "Kip of rund?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Chicken, please.",
+          "ur": "چکن، مہربانی۔",
+          "nl": "Kip, alstublieft."
+        },
+        {
+          "en": "Is it halal?",
+          "ur": "کیا یہ حلال ہے؟",
+          "nl": "Is het halal?"
+        },
+        {
+          "en": "I have a halal meal.",
+          "ur": "میرا حلال کھانا بک ہے۔",
+          "nl": "Ik heb een halal maaltijd."
+        }
+      ]
+    },
+    {
+      "id": "what-would-you-like-to-drink",
+      "emoji": "🥤",
+      "en": "What would you like to drink?",
+      "ur": "آپ کیا پئیں گے؟",
+      "nl": "Wat wilt u drinken?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Water, please.",
+          "ur": "پانی، مہربانی۔",
+          "nl": "Water, alstublieft."
+        },
+        {
+          "en": "Orange juice, please.",
+          "ur": "اورنج جوس، مہربانی۔",
+          "nl": "Sinaasappelsap, alstublieft."
+        },
+        {
+          "en": "Tea with milk, please.",
+          "ur": "دودھ والی چائے، مہربانی۔",
+          "nl": "Thee met melk, alstublieft."
+        }
+      ]
+    },
+    {
+      "id": "tea-or-coffee",
+      "emoji": "☕",
+      "en": "Tea or coffee?",
+      "ur": "چائے یا کافی؟",
+      "nl": "Thee of koffie?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Tea, please.",
+          "ur": "چائے، مہربانی۔",
+          "nl": "Thee, alstublieft."
+        },
+        {
+          "en": "Nothing, thank you.",
+          "ur": "کچھ نہیں، شکریہ۔",
+          "nl": "Niets, dank u."
+        }
+      ]
+    },
+    {
+      "id": "please-fasten-your-seat-belt",
+      "emoji": "🪢",
+      "en": "Please fasten your seat belt.",
+      "ur": "برائے مہربانی اپنی سیٹ بیلٹ باندھ لیں۔",
+      "nl": "Doet u uw gordel om, alstublieft.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Okay.",
+          "ur": "ٹھیک ہے۔",
+          "nl": "Oké."
+        },
+        {
+          "en": "How do I do it?",
+          "ur": "یہ کیسے باندھتے ہیں؟",
+          "nl": "Hoe doe ik dat?"
+        }
+      ]
+    },
+    {
+      "id": "can-i-see-your-boarding-pass",
+      "emoji": "💺",
+      "en": "Can I see your boarding pass?",
+      "ur": "ذرا اپنا بورڈنگ پاس دکھائیں؟",
+      "nl": "Mag ik uw instapkaart zien?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, here it is.",
+          "ur": "جی ہاں، یہ رہا۔",
+          "nl": "Ja, hier is hij."
+        },
+        {
+          "en": "Is this my seat?",
+          "ur": "کیا یہ میری سیٹ ہے؟",
+          "nl": "Is dit mijn stoel?"
+        }
+      ]
+    },
+    {
+      "id": "please-put-your-bag-under-the",
+      "emoji": "🎒",
+      "en": "Please put your bag under the seat.",
+      "ur": "برائے مہربانی اپنا بیگ سیٹ کے نیچے رکھیں۔",
+      "nl": "Zet uw tas onder de stoel, alstublieft.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Okay.",
+          "ur": "ٹھیک ہے۔",
+          "nl": "Oké."
+        },
+        {
+          "en": "It does not fit. Can you help me?",
+          "ur": "یہ نہیں آ رہا۔ کیا آپ میری مدد کر سکتے ہیں؟",
+          "nl": "Hij past niet. Kunt u mij helpen?"
+        }
+      ]
+    },
+    {
+      "id": "are-you-feeling-okay",
+      "emoji": "🤢",
+      "en": "Are you feeling okay?",
+      "ur": "کیا آپ کی طبیعت ٹھیک ہے؟",
+      "nl": "Voelt u zich goed?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, thank you.",
+          "ur": "جی ہاں، شکریہ۔",
+          "nl": "Ja, dank u."
+        },
+        {
+          "en": "No, I feel sick.",
+          "ur": "نہیں، میری طبیعت خراب ہے۔",
+          "nl": "Nee, ik voel me niet goed."
+        },
+        {
+          "en": "I have a headache.",
+          "ur": "میرے سر میں درد ہے۔",
+          "nl": "Ik heb hoofdpijn."
+        }
+      ]
+    },
+    {
+      "id": "do-you-need-anything",
+      "emoji": "🙋",
+      "en": "Do you need anything?",
+      "ur": "کیا آپ کو کچھ چاہیے؟",
+      "nl": "Heeft u iets nodig?",
+      "image": "",
+      "answers": [
+        {
+          "en": "A blanket, please.",
+          "ur": "ایک کمبل، مہربانی۔",
+          "nl": "Een deken, alstublieft."
+        },
+        {
+          "en": "Some water, please.",
+          "ur": "تھوڑا پانی، مہربانی۔",
+          "nl": "Wat water, alstublieft."
+        },
+        {
+          "en": "No, thank you.",
+          "ur": "نہیں، شکریہ۔",
+          "nl": "Nee, dank u."
+        }
+      ]
+    },
+    {
+      "id": "can-you-open-the-window-shade",
+      "emoji": "🪟",
+      "en": "Can you open the window shade, please?",
+      "ur": "کیا آپ کھڑکی کا پردہ کھول سکتے ہیں؟",
+      "nl": "Kunt u het raamscherm openen, alstublieft?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, of course.",
+          "ur": "جی ہاں، ضرور۔",
+          "nl": "Ja, natuurlijk."
+        },
+        {
+          "en": "Okay.",
+          "ur": "ٹھیک ہے۔",
+          "nl": "Oké."
+        }
+      ]
+    },
+    {
+      "id": "do-you-need-a-landing-form",
+      "emoji": "📝",
+      "en": "Do you need a landing form?",
+      "ur": "کیا آپ کو آمد کا فارم چاہیے؟",
+      "nl": "Heeft u een landingsformulier nodig?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, please. Can you help me?",
+          "ur": "جی ہاں۔ کیا آپ میری مدد کر سکتے ہیں؟",
+          "nl": "Ja, graag. Kunt u mij helpen?"
+        },
+        {
+          "en": "No, thank you.",
+          "ur": "نہیں، شکریہ۔",
+          "nl": "Nee, dank u."
+        }
+      ]
+    },
+    {
+      "id": "where-is-your-final-destination",
+      "emoji": "🔁",
+      "en": "Where is your final destination?",
+      "ur": "آپ کی آخری منزل کہاں ہے؟",
+      "nl": "Wat is uw eindbestemming?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Amsterdam.",
+          "ur": "ایمسٹرڈیم۔",
+          "nl": "Amsterdam."
+        },
+        {
+          "en": "The Netherlands, Amsterdam.",
+          "ur": "نیدرلینڈز، ایمسٹرڈیم۔",
+          "nl": "Nederland, Amsterdam."
+        }
+      ]
+    }
+  ]
+}
