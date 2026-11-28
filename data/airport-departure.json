@@ -1,0 +1,689 @@
+{
+  "id": "airport-departure",
+  "emoji": "🛫",
+  "image": "",
+  "title": {
+    "en": "Airport in Pakistan (departure)",
+    "ur": "پاکستان کا ایئرپورٹ (روانگی)",
+    "nl": "Vliegveld in Pakistan (vertrek)"
+  },
+  "words": [
+    {
+      "id": "airport",
+      "emoji": "🛫",
+      "en": "airport",
+      "ur": "ایئرپورٹ، ہوائی اڈہ",
+      "nl": "vliegveld",
+      "image": ""
+    },
+    {
+      "id": "check-in",
+      "emoji": "🛄",
+      "en": "check-in",
+      "ur": "چیک اِن",
+      "nl": "inchecken",
+      "image": ""
+    },
+    {
+      "id": "suitcase",
+      "emoji": "🧳",
+      "en": "suitcase",
+      "ur": "سوٹ کیس، اٹیچی",
+      "nl": "koffer",
+      "image": ""
+    },
+    {
+      "id": "hand-luggage",
+      "emoji": "🎒",
+      "en": "hand luggage",
+      "ur": "ہاتھ کا سامان",
+      "nl": "handbagage",
+      "image": ""
+    },
+    {
+      "id": "baggage-luggage",
+      "emoji": "🧳",
+      "en": "baggage, luggage",
+      "ur": "سامان",
+      "nl": "bagage",
+      "image": ""
+    },
+    {
+      "id": "weight",
+      "emoji": "⚖️",
+      "en": "weight",
+      "ur": "وزن",
+      "nl": "gewicht",
+      "image": ""
+    },
+    {
+      "id": "ticket",
+      "emoji": "🎫",
+      "en": "ticket",
+      "ur": "ٹکٹ",
+      "nl": "ticket",
+      "image": ""
+    },
+    {
+      "id": "passport",
+      "emoji": "📘",
+      "en": "passport",
+      "ur": "پاسپورٹ",
+      "nl": "paspoort",
+      "image": ""
+    },
+    {
+      "id": "boarding-pass",
+      "emoji": "🎟️",
+      "en": "boarding pass",
+      "ur": "بورڈنگ پاس",
+      "nl": "instapkaart",
+      "image": ""
+    },
+    {
+      "id": "security-check",
+      "emoji": "🛡️",
+      "en": "security check",
+      "ur": "سیکیورٹی چیک",
+      "nl": "beveiliging",
+      "image": ""
+    },
+    {
+      "id": "gate",
+      "emoji": "🚪",
+      "en": "gate",
+      "ur": "گیٹ",
+      "nl": "gate",
+      "image": ""
+    },
+    {
+      "id": "boarding",
+      "emoji": "🚶",
+      "en": "boarding",
+      "ur": "جہاز میں سوار ہونا",
+      "nl": "instappen",
+      "image": ""
+    },
+    {
+      "id": "departure",
+      "emoji": "⏰",
+      "en": "departure",
+      "ur": "روانگی",
+      "nl": "vertrek",
+      "image": ""
+    },
+    {
+      "id": "arrival",
+      "emoji": "🛬",
+      "en": "arrival",
+      "ur": "آمد",
+      "nl": "aankomst",
+      "image": ""
+    },
+    {
+      "id": "delay",
+      "emoji": "⏳",
+      "en": "delay",
+      "ur": "تاخیر",
+      "nl": "vertraging",
+      "image": ""
+    },
+    {
+      "id": "cancelled",
+      "emoji": "🚫",
+      "en": "cancelled",
+      "ur": "منسوخ",
+      "nl": "geannuleerd",
+      "image": ""
+    },
+    {
+      "id": "transfer",
+      "emoji": "🔁",
+      "en": "transfer",
+      "ur": "ٹرانسفر، جہاز بدلنا",
+      "nl": "overstap",
+      "image": ""
+    },
+    {
+      "id": "seat",
+      "emoji": "💺",
+      "en": "seat",
+      "ur": "سیٹ",
+      "nl": "stoel",
+      "image": ""
+    },
+    {
+      "id": "window-seat",
+      "emoji": "🪟",
+      "en": "window seat",
+      "ur": "کھڑکی والی سیٹ",
+      "nl": "stoel bij het raam",
+      "image": ""
+    },
+    {
+      "id": "aisle-seat",
+      "emoji": "🚶‍➡️",
+      "en": "aisle seat",
+      "ur": "راستے والی سیٹ",
+      "nl": "stoel aan het gangpad",
+      "image": ""
+    },
+    {
+      "id": "screen-display",
+      "emoji": "🖥️",
+      "en": "screen, display",
+      "ur": "اسکرین",
+      "nl": "scherm",
+      "image": ""
+    },
+    {
+      "id": "announcement",
+      "emoji": "📢",
+      "en": "announcement",
+      "ur": "اعلان",
+      "nl": "omroepbericht",
+      "image": ""
+    },
+    {
+      "id": "liquids",
+      "emoji": "💧",
+      "en": "liquids",
+      "ur": "مائع چیزیں (پانی، تیل وغیرہ)",
+      "nl": "vloeistoffen",
+      "image": ""
+    },
+    {
+      "id": "jacket-coat",
+      "emoji": "🧥",
+      "en": "jacket, coat",
+      "ur": "جیکٹ، کوٹ",
+      "nl": "jas",
+      "image": ""
+    }
+  ],
+  "phrases": [
+    {
+      "id": "where-is-the-check-in-for",
+      "emoji": "❓",
+      "en": "Where is the check-in for Qatar Airways?",
+      "ur": "قطر ایئرویز کا چیک اِن کہاں ہے؟",
+      "nl": "Waar is de incheckbalie van Qatar Airways?",
+      "image": ""
+    },
+    {
+      "id": "i-am-flying-to-amsterdam",
+      "emoji": "✈️",
+      "en": "I am flying to Amsterdam.",
+      "ur": "میں ایمسٹرڈیم جا {رہا/رہی} ہوں۔",
+      "nl": "Ik vlieg naar Amsterdam.",
+      "image": ""
+    },
+    {
+      "id": "here-is-my-passport-and-ticket",
+      "emoji": "📘",
+      "en": "Here is my passport and ticket.",
+      "ur": "یہ میرا پاسپورٹ اور ٹکٹ ہے۔",
+      "nl": "Hier zijn mijn paspoort en ticket.",
+      "image": ""
+    },
+    {
+      "id": "i-have-one-suitcase",
+      "emoji": "🧳",
+      "en": "I have one suitcase.",
+      "ur": "میرے پاس ایک سوٹ کیس ہے۔",
+      "nl": "Ik heb één koffer.",
+      "image": ""
+    },
+    {
+      "id": "i-have-two-suitcases-and-one",
+      "emoji": "🧳",
+      "en": "I have two suitcases and one bag.",
+      "ur": "میرے پاس دو سوٹ کیس اور ایک بیگ ہے۔",
+      "nl": "Ik heb twee koffers en één tas.",
+      "image": ""
+    },
+    {
+      "id": "this-is-my-hand-luggage",
+      "emoji": "🎒",
+      "en": "This is my hand luggage.",
+      "ur": "یہ میرا ہاتھ کا سامان ہے۔",
+      "nl": "Dit is mijn handbagage.",
+      "image": ""
+    },
+    {
+      "id": "can-i-have-a-window-seat",
+      "emoji": "🪟",
+      "en": "Can I have a window seat, please?",
+      "ur": "کیا مجھے کھڑکی والی سیٹ مل سکتی ہے؟",
+      "nl": "Mag ik een stoel bij het raam, alstublieft?",
+      "image": ""
+    },
+    {
+      "id": "can-i-have-an-aisle-seat",
+      "emoji": "🚶‍➡️",
+      "en": "Can I have an aisle seat, please?",
+      "ur": "کیا مجھے راستے والی سیٹ مل سکتی ہے؟",
+      "nl": "Mag ik een stoel aan het gangpad, alstublieft?",
+      "image": ""
+    },
+    {
+      "id": "can-we-sit-together-please",
+      "emoji": "👪",
+      "en": "Can we sit together, please?",
+      "ur": "کیا ہم ساتھ بیٹھ سکتے ہیں؟",
+      "nl": "Kunnen we naast elkaar zitten, alstublieft?",
+      "image": ""
+    },
+    {
+      "id": "is-my-suitcase-too-heavy",
+      "emoji": "⚖️",
+      "en": "Is my suitcase too heavy?",
+      "ur": "کیا میرا سوٹ کیس زیادہ بھاری ہے؟",
+      "nl": "Is mijn koffer te zwaar?",
+      "image": ""
+    },
+    {
+      "id": "is-my-luggage-going-straight-to",
+      "emoji": "🔁",
+      "en": "Is my luggage going straight to Amsterdam?",
+      "ur": "کیا میرا سامان سیدھا ایمسٹرڈیم جائے گا؟",
+      "nl": "Gaat mijn bagage direct naar Amsterdam?",
+      "image": ""
+    },
+    {
+      "id": "which-gate-is-it",
+      "emoji": "🚪",
+      "en": "Which gate is it?",
+      "ur": "کون سا گیٹ ہے؟",
+      "nl": "Welke gate is het?",
+      "image": ""
+    },
+    {
+      "id": "where-is-gate-12",
+      "emoji": "🚪",
+      "en": "Where is gate 12?",
+      "ur": "گیٹ نمبر 12 کہاں ہے؟",
+      "nl": "Waar is gate 12?",
+      "image": ""
+    },
+    {
+      "id": "what-time-is-boarding",
+      "emoji": "⏰",
+      "en": "What time is boarding?",
+      "ur": "بورڈنگ کتنے بجے ہے؟",
+      "nl": "Hoe laat is het instappen?",
+      "image": ""
+    },
+    {
+      "id": "is-the-flight-delayed",
+      "emoji": "⏳",
+      "en": "Is the flight delayed?",
+      "ur": "کیا فلائٹ میں تاخیر ہے؟",
+      "nl": "Heeft de vlucht vertraging?",
+      "image": ""
+    },
+    {
+      "id": "is-this-the-line-for-amsterdam",
+      "emoji": "🙋",
+      "en": "Is this the line for Amsterdam?",
+      "ur": "کیا یہ ایمسٹرڈیم والی لائن ہے؟",
+      "nl": "Is dit de rij voor Amsterdam?",
+      "image": ""
+    },
+    {
+      "id": "i-need-a-wheelchair-please",
+      "emoji": "♿",
+      "en": "I need a wheelchair, please.",
+      "ur": "مجھے وہیل چیئر چاہیے۔",
+      "nl": "Ik heb een rolstoel nodig, alstublieft.",
+      "image": ""
+    },
+    {
+      "id": "i-need-help-please-this-is",
+      "emoji": "🙏",
+      "en": "I need help, please. This is my first flight.",
+      "ur": "مجھے مدد چاہیے۔ یہ میری پہلی فلائٹ ہے۔",
+      "nl": "Ik heb hulp nodig. Dit is mijn eerste vlucht.",
+      "image": ""
+    },
+    {
+      "id": "where-is-the-toilet",
+      "emoji": "🚻",
+      "en": "Where is the toilet?",
+      "ur": "ٹوائلٹ کہاں ہے؟",
+      "nl": "Waar is het toilet?",
+      "image": ""
+    },
+    {
+      "id": "where-is-the-prayer-room",
+      "emoji": "🕌",
+      "en": "Where is the prayer room?",
+      "ur": "نماز کی جگہ کہاں ہے؟",
+      "nl": "Waar is de gebedsruimte?",
+      "image": ""
+    },
+    {
+      "id": "can-i-take-this-water-with",
+      "emoji": "💧",
+      "en": "Can I take this water with me?",
+      "ur": "کیا میں یہ پانی ساتھ لے جا {سکتا/سکتی} ہوں؟",
+      "nl": "Mag ik dit water meenemen?",
+      "image": ""
+    },
+    {
+      "id": "do-i-need-to-take-off",
+      "emoji": "🧥",
+      "en": "Do I need to take off my jacket?",
+      "ur": "کیا مجھے جیکٹ اتارنی ہے؟",
+      "nl": "Moet ik mijn jas uitdoen?",
+      "image": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "where-are-you-going",
+      "emoji": "🗺️",
+      "en": "Where are you going?",
+      "ur": "آپ کہاں جا رہے ہیں؟",
+      "nl": "Waar gaat u naartoe?",
+      "image": "",
+      "answers": [
+        {
+          "en": "To Amsterdam.",
+          "ur": "ایمسٹرڈیم۔",
+          "nl": "Naar Amsterdam."
+        },
+        {
+          "en": "I am going to the Netherlands.",
+          "ur": "میں نیدرلینڈز جا {رہا/رہی} ہوں۔",
+          "nl": "Ik ga naar Nederland."
+        },
+        {
+          "en": "To Amsterdam, via Doha.",
+          "ur": "ایمسٹرڈیم، دوحہ کے راستے۔",
+          "nl": "Naar Amsterdam, via Doha."
+        }
+      ]
+    },
+    {
+      "id": "why-are-you-travelling",
+      "emoji": "✈️",
+      "en": "Why are you travelling?",
+      "ur": "آپ کیوں سفر کر رہے ہیں؟",
+      "nl": "Waarom reist u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "To visit my family.",
+          "ur": "اپنے گھر والوں سے ملنے کے لیے۔",
+          "nl": "Om mijn familie te bezoeken."
+        },
+        {
+          "en": "I am visiting my daughter.",
+          "ur": "میں اپنی بیٹی سے ملنے جا {رہا/رہی} ہوں۔",
+          "nl": "Ik ga op bezoek bij mijn dochter."
+        },
+        {
+          "en": "For a holiday.",
+          "ur": "چھٹیوں کے لیے۔",
+          "nl": "Voor vakantie."
+        }
+      ]
+    },
+    {
+      "id": "passport-and-ticket-please",
+      "emoji": "📘",
+      "en": "Passport and ticket, please.",
+      "ur": "پاسپورٹ اور ٹکٹ دیجیے۔",
+      "nl": "Paspoort en ticket, alstublieft.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Here you are.",
+          "ur": "یہ لیجیے۔",
+          "nl": "Alstublieft."
+        },
+        {
+          "en": "Here is my passport. The ticket is on my phone.",
+          "ur": "یہ میرا پاسپورٹ ہے۔ ٹکٹ میرے فون میں ہے۔",
+          "nl": "Hier is mijn paspoort. Het ticket staat op mijn telefoon."
+        }
+      ]
+    },
+    {
+      "id": "how-many-bags-are-you-checking",
+      "emoji": "🧳",
+      "en": "How many bags are you checking in?",
+      "ur": "آپ کتنے بیگ جمع کروا رہے ہیں؟",
+      "nl": "Hoeveel tassen checkt u in?",
+      "image": "",
+      "answers": [
+        {
+          "en": "One suitcase.",
+          "ur": "ایک سوٹ کیس۔",
+          "nl": "Eén koffer."
+        },
+        {
+          "en": "Two suitcases.",
+          "ur": "دو سوٹ کیس۔",
+          "nl": "Twee koffers."
+        }
+      ]
+    },
+    {
+      "id": "did-you-pack-your-bags-yourself",
+      "emoji": "🧳",
+      "en": "Did you pack your bags yourself?",
+      "ur": "کیا آپ نے اپنا سامان خود پیک کیا ہے؟",
+      "nl": "Heeft u uw tassen zelf ingepakt?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, I did.",
+          "ur": "جی ہاں، میں نے خود کیا۔",
+          "nl": "Ja, dat heb ik."
+        },
+        {
+          "en": "Yes, with my family.",
+          "ur": "جی ہاں، اپنے گھر والوں کے ساتھ۔",
+          "nl": "Ja, samen met mijn familie."
+        }
+      ]
+    },
+    {
+      "id": "is-anyone-asking-you-to-carry",
+      "emoji": "📦",
+      "en": "Is anyone asking you to carry something for them?",
+      "ur": "کیا کسی نے آپ کو اپنی کوئی چیز ساتھ لے جانے کو دی ہے؟",
+      "nl": "Heeft iemand u gevraagd iets voor hem mee te nemen?",
+      "image": "",
+      "answers": [
+        {
+          "en": "No.",
+          "ur": "نہیں۔",
+          "nl": "Nee."
+        },
+        {
+          "en": "No, only my own things.",
+          "ur": "نہیں، صرف میری اپنی چیزیں ہیں۔",
+          "nl": "Nee, alleen mijn eigen spullen."
+        }
+      ]
+    },
+    {
+      "id": "your-bag-is-too-heavy",
+      "emoji": "⚖️",
+      "en": "Your bag is too heavy.",
+      "ur": "آپ کا بیگ زیادہ بھاری ہے۔",
+      "nl": "Uw tas is te zwaar.",
+      "image": "",
+      "answers": [
+        {
+          "en": "How much do I need to pay?",
+          "ur": "مجھے کتنے پیسے دینے ہوں گے؟",
+          "nl": "Hoeveel moet ik betalen?"
+        },
+        {
+          "en": "Okay. I will take something out.",
+          "ur": "ٹھیک ہے۔ میں کچھ چیزیں نکال {لیتا/لیتی} ہوں۔",
+          "nl": "Oké. Ik haal er iets uit."
+        }
+      ]
+    },
+    {
+      "id": "window-or-aisle",
+      "emoji": "💺",
+      "en": "Window or aisle?",
+      "ur": "کھڑکی والی سیٹ یا راستے والی؟",
+      "nl": "Raam of gangpad?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Window, please.",
+          "ur": "کھڑکی والی، مہربانی۔",
+          "nl": "Raam, alstublieft."
+        },
+        {
+          "en": "Aisle, please.",
+          "ur": "راستے والی، مہربانی۔",
+          "nl": "Gangpad, alstublieft."
+        },
+        {
+          "en": "It doesn't matter.",
+          "ur": "کوئی فرق نہیں پڑتا۔",
+          "nl": "Maakt niet uit."
+        }
+      ]
+    },
+    {
+      "id": "do-you-have-a-connecting-flight",
+      "emoji": "🔁",
+      "en": "Do you have a connecting flight?",
+      "ur": "کیا آپ نے آگے دوسری فلائٹ لینی ہے؟",
+      "nl": "Heeft u een overstap?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, in Doha.",
+          "ur": "جی ہاں، دوحہ میں۔",
+          "nl": "Ja, in Doha."
+        },
+        {
+          "en": "No, it is a direct flight.",
+          "ur": "نہیں، یہ سیدھی فلائٹ ہے۔",
+          "nl": "Nee, het is een directe vlucht."
+        }
+      ]
+    },
+    {
+      "id": "do-you-have-a-laptop-or",
+      "emoji": "💻",
+      "en": "Do you have a laptop or liquids in your bag?",
+      "ur": "کیا آپ کے بیگ میں لیپ ٹاپ یا مائع چیزیں ہیں؟",
+      "nl": "Heeft u een laptop of vloeistoffen in uw tas?",
+      "image": "",
+      "answers": [
+        {
+          "en": "No.",
+          "ur": "نہیں۔",
+          "nl": "Nee."
+        },
+        {
+          "en": "Yes, a laptop.",
+          "ur": "جی ہاں، ایک لیپ ٹاپ۔",
+          "nl": "Ja, een laptop."
+        },
+        {
+          "en": "Only a small bottle of water.",
+          "ur": "صرف پانی کی ایک چھوٹی بوتل۔",
+          "nl": "Alleen een klein flesje water."
+        }
+      ]
+    },
+    {
+      "id": "please-take-off-your-jacket-and",
+      "emoji": "🧥",
+      "en": "Please take off your jacket and belt.",
+      "ur": "برائے مہربانی اپنی جیکٹ اور بیلٹ اتاریں۔",
+      "nl": "Doet u uw jas en riem uit, alstublieft.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Okay.",
+          "ur": "ٹھیک ہے۔",
+          "nl": "Oké."
+        },
+        {
+          "en": "My shoes too?",
+          "ur": "جوتے بھی؟",
+          "nl": "Mijn schoenen ook?"
+        }
+      ]
+    },
+    {
+      "id": "can-i-see-your-boarding-pass",
+      "emoji": "🎟️",
+      "en": "Can I see your boarding pass?",
+      "ur": "کیا میں آپ کا بورڈنگ پاس دیکھ سکتا ہوں؟",
+      "nl": "Mag ik uw instapkaart zien?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, here it is.",
+          "ur": "جی ہاں، یہ رہا۔",
+          "nl": "Ja, hier is hij."
+        },
+        {
+          "en": "One moment, it is in my bag.",
+          "ur": "ایک منٹ، یہ میرے بیگ میں ہے۔",
+          "nl": "Een moment, hij zit in mijn tas."
+        }
+      ]
+    },
+    {
+      "id": "can-you-lift-your-bag-onto",
+      "emoji": "💪",
+      "en": "Can you lift your bag onto the belt?",
+      "ur": "کیا آپ اپنا بیگ بیلٹ پر رکھ سکتے ہیں؟",
+      "nl": "Kunt u uw tas op de band zetten?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes.",
+          "ur": "جی ہاں۔",
+          "nl": "Ja."
+        },
+        {
+          "en": "It is heavy. Can you help me, please?",
+          "ur": "یہ بھاری ہے۔ کیا آپ میری مدد کر سکتے ہیں؟",
+          "nl": "Hij is zwaar. Kunt u mij helpen?"
+        }
+      ]
+    },
+    {
+      "id": "your-flight-is-delayed",
+      "emoji": "📢",
+      "en": "Your flight is delayed.",
+      "ur": "آپ کی فلائٹ میں تاخیر ہے۔",
+      "nl": "Uw vlucht heeft vertraging.",
+      "image": "",
+      "answers": [
+        {
+          "en": "How long is the delay?",
+          "ur": "کتنی دیر کی تاخیر ہے؟",
+          "nl": "Hoe lang is de vertraging?"
+        },
+        {
+          "en": "What time will we leave?",
+          "ur": "ہم کتنے بجے روانہ ہوں گے؟",
+          "nl": "Hoe laat vertrekken we?"
+        },
+        {
+          "en": "Will I miss my connecting flight?",
+          "ur": "کیا میری اگلی فلائٹ نکل جائے گی؟",
+          "nl": "Mis ik mijn overstap?"
+        }
+      ]
+    }
+  ]
+}
