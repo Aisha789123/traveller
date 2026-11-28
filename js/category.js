@@ -1,0 +1,105 @@
+// Topic page with three tabs: words, things I can say, what they ask me.
+const CategoryPage = {
+  render(params) {
+    const category = Data.getCategory(params.get('id'));
+    if (!category) {
+      Router.render(emptyMessage('pageNotFound'));
+      return;
+    }
+    const section = Data.sections.includes(params.get('section')) ? params.get('section') : 'words';
+    const items = category[section];
+
+    Router.setTitle(category.title.en);
+    Router.render(`
+      <section class="category-header">
+        ${itemPicture(category, 'category-header-emoji')}
+        <div>
+          <h2 class="category-header-english">${escapeHtml(category.title.en)}</h2>
+          <p class="category-header-urdu" lang="ur" dir="rtl">${escapeHtml(category.title.ur)}</p>
+          ${dutchText(category.title.nl)}
+        </div>
+      </section>
+      <div class="section-tabs" role="tablist">
+        ${Data.sections.map((sectionName) => this.sectionTab(category, sectionName, section)).join('')}
+      </div>
+      ${this.practiceButtons(category, section, items)}
+      ${this.personalSection(category, section)}
+      <div class="item-list">
+        ${items.length ? this.itemList(category, items) : emptyMessage()}
+      </div>
+    `);
+  },
+
+  sectionTab(category, sectionName, activeSection) {
+    const isActive = sectionName === activeSection;
+    return `
+      <a class="section-tab ${isActive ? 'is-active' : ''}" role="tab" aria-selected="${isActive}"
+        href="${routeLink('category', { id: category.id, section: sectionName })}">
+        ${label(sectionName)}
+        <span class="section-count">${category[sectionName].length}</span>
+      </a>`;
+  },
+
+  practiceButtons(category, section, items) {
+    if (!items.length) return '';
+    const source = { category: category.id, section };
+    const buttons = [
+      linkButton(routeLink('learn', source), `📖 ${label('learn')}`, 'button-primary'),
+      linkButton(routeLink('quiz', { ...source, mode: 'listen' }), `👂 ${label('listenAndChoose')}`),
+      linkButton(routeLink('quiz', { ...source, mode: 'read' }), `👀 ${label('readAndChoose')}`),
+      linkButton(routeLink('quiz', { ...source, mode: 'reverse' }), `🔁 ${label('urduToEnglish')}`)
+    ];
+    if (section === 'questions') {
+      buttons.push(linkButton(routeLink('quiz', { ...source, mode: 'answer' }), `💬 ${label('answerTheQuestion')}`));
+    }
+    return `<div class="practice-buttons">${buttons.join('')}</div>`;
+  },
+
+  // Personal sentences from "My story" are added by the profile module.
+  personalSection() {
+    return '';
+  },
+
+  itemList(category, items) {
+    let currentGroup = null;
+    return items.map((item) => {
+      let groupHeading = '';
+      if (item.group && item.group !== currentGroup && category.groups) {
+        currentGroup = item.group;
+        const group = category.groups[item.group];
+        groupHeading = `<h3 class="group-title">${escapeHtml(group.en)} <span lang="ur" dir="rtl">${escapeHtml(group.ur)}</span></h3>`;
+      }
+      return groupHeading + this.itemCard(item);
+    }).join('');
+  },
+
+  itemCard(item) {
+    return `
+      <article class="item-card">
+        <div class="item-card-top">
+          ${itemPicture(item, 'item-emoji')}
+          <div class="item-card-text">${phraseBlock(item)}</div>
+          ${difficultButton(item.key)}
+        </div>
+        ${item.section === 'questions' ? answerList(item) : ''}
+      </article>`;
+  }
+};
+
+function difficultButton(itemKey) {
+  const isDifficult = Progress.isDifficult(itemKey);
+  return `<button type="button" class="difficult-button ${isDifficult ? 'is-difficult' : ''}"
+    data-action="toggle-difficult" data-key="${escapeHtml(itemKey)}"
+    aria-pressed="${isDifficult}" aria-label="Mark as difficult">${isDifficult ? '⭐' : '☆'}</button>`;
+}
+
+function answerList(questionItem) {
+  const answers = questionItem.answers || [];
+  return `
+    <div class="answer-list">
+      <p class="answer-list-title">${label('exampleAnswers')}</p>
+      ${answers.map((answer) => phraseBlock(answer, 'answer-block')).join('')}
+    </div>`;
+}
+
+Router.register('category', (params) => CategoryPage.render(params));
