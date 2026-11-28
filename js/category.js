@@ -7,7 +7,8 @@ const CategoryPage = {
       return;
     }
     const section = Data.sections.includes(params.get('section')) ? params.get('section') : 'words';
-    const items = category[section];
+    const group = category.groups && category.groups[params.get('group')] ? params.get('group') : '';
+    const items = category[section].filter((item) => !group || item.group === group);
 
     Router.setTitle(category.title.en);
     Router.render(`
@@ -22,7 +23,8 @@ const CategoryPage = {
       <div class="section-tabs" role="tablist">
         ${Data.sections.map((sectionName) => this.sectionTab(category, sectionName, section)).join('')}
       </div>
-      ${this.practiceButtons(category, section, items)}
+      ${this.groupFilter(category, section, group)}
+      ${this.practiceButtons(category, section, group, items)}
       ${this.personalSection(category, section)}
       <div class="item-list">
         ${items.length ? this.itemList(category, items) : emptyMessage()}
@@ -40,9 +42,21 @@ const CategoryPage = {
       </a>`;
   },
 
-  practiceButtons(category, section, items) {
+  // Long word lists (like numbers and months) can be filtered by group.
+  groupFilter(category, section, activeGroup) {
+    if (!category.groups || section !== 'words') return '';
+    const groupLinks = [['', LABELS.all], ...Object.entries(category.groups)].map(([groupId, groupLabel]) => {
+      const href = routeLink('category', groupId ? { id: category.id, section, group: groupId } : { id: category.id, section });
+      return `<a class="group-chip ${groupId === activeGroup ? 'is-active' : ''}" href="${href}">` +
+        `${escapeHtml(groupLabel.en)} <span lang="ur" dir="rtl">${escapeHtml(groupLabel.ur)}</span></a>`;
+    });
+    return `<div class="group-chips">${groupLinks.join('')}</div>`;
+  },
+
+  practiceButtons(category, section, group, items) {
     if (!items.length) return '';
     const source = { category: category.id, section };
+    if (group) source.group = group;
     const buttons = [
       linkButton(routeLink('learn', source), `📖 ${label('learn')}`, 'button-primary'),
       linkButton(routeLink('quiz', { ...source, mode: 'listen' }), `👂 ${label('listenAndChoose')}`),

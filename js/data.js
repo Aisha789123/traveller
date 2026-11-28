@@ -51,6 +51,17 @@ const Data = {
       .filter((item) => !group || item.group === group);
   },
 
+  // The link parameters that describe which items a page uses.
+  sourceKeys: ['category', 'section', 'group', 'difficult'],
+
+  getSourceParams(params) {
+    const source = {};
+    this.sourceKeys.forEach((key) => {
+      if (params.get(key)) source[key] = params.get(key);
+    });
+    return source;
+  },
+
   // Items for a practice page, based on the link parameters:
   // ?category=…&section=… or ?difficult=1.
   getItemsFromParams(params) {

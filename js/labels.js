@@ -9,6 +9,8 @@ const LABELS = {
   back: { en: 'Back', ur: 'پیچھے' },
   next: { en: 'Next', ur: 'آگے' },
   finish: { en: 'Finish', ur: 'ختم' },
+  cards: { en: 'cards', ur: 'کارڈز' },
+  all: { en: 'All', ur: 'سب' },
   categories: { en: 'Topics', ur: 'موضوعات' },
   words: { en: 'Words', ur: 'الفاظ' },
   phrases: { en: 'Things I can say / ask', ur: 'کہنے اور پوچھنے کی باتیں' },
