@@ -35,4 +35,11 @@ async function startApp() {
   Router.start();
 }
 
+// Offline support. The app works without it, so errors are ignored.
+function registerOfflineSupport() {
+  if (!('serviceWorker' in navigator)) return;
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+
 startApp();
+registerOfflineSupport();
