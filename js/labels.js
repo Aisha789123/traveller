@@ -27,6 +27,17 @@ const LABELS = {
   answerTheQuestion: { en: 'Answer the question', ur: 'سوال کا جواب دیں' },
   interviewSimulation: { en: 'Airport interview', ur: 'ایئرپورٹ انٹرویو' },
   practiseDifficult: { en: 'Practise difficult', ur: 'مشکل کارڈز کی مشق' },
+  mixedPractice: { en: 'Mixed practice', ur: 'ملی جلی مشق' },
+  byTopic: { en: 'Practise by topic', ur: 'موضوع کے حساب سے مشق' },
+  interviewIntroShort: {
+    en: 'Practise the questions at passport control.',
+    ur: 'پاسپورٹ کنٹرول کے سوالوں کی مشق کریں۔'
+  },
+  interviewIntro: {
+    en: 'You have just landed at Schiphol Airport. The officer at passport control asks you some questions. Listen and choose the best answer.',
+    ur: 'آپ ابھی اسخیپول ایئرپورٹ پر اترے ہیں۔ پاسپورٹ کنٹرول پر افسر آپ سے کچھ سوال پوچھے گا۔ غور سے سنیں اور بہترین جواب چنیں۔'
+  },
+  correctAnswers: { en: 'Questions and good answers', ur: 'سوال اور اچھے جواب' },
   markDifficult: { en: 'Difficult', ur: 'مشکل' },
   correct: { en: 'Correct!', ur: 'درست!' },
   wrong: { en: 'Not correct', ur: 'غلط' },
