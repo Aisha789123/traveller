@@ -1,0 +1,657 @@
+{
+  "id": "health-emergency",
+  "emoji": "🚑",
+  "image": "",
+  "title": {
+    "en": "Health & emergency",
+    "ur": "صحت اور ہنگامی حالات",
+    "nl": "Gezondheid en noodgevallen"
+  },
+  "words": [
+    {
+      "id": "112-emergency-number",
+      "emoji": "🆘",
+      "en": "112 (emergency number)",
+      "ur": "112 (ایمرجنسی نمبر)",
+      "nl": "112 (alarmnummer)",
+      "image": ""
+    },
+    {
+      "id": "help",
+      "emoji": "🆘",
+      "en": "help",
+      "ur": "مدد",
+      "nl": "hulp",
+      "image": ""
+    },
+    {
+      "id": "ambulance",
+      "emoji": "🚑",
+      "en": "ambulance",
+      "ur": "ایمبولینس",
+      "nl": "ambulance",
+      "image": ""
+    },
+    {
+      "id": "doctor",
+      "emoji": "👨‍⚕️",
+      "en": "doctor",
+      "ur": "ڈاکٹر",
+      "nl": "dokter, huisarts",
+      "image": ""
+    },
+    {
+      "id": "hospital",
+      "emoji": "🏥",
+      "en": "hospital",
+      "ur": "ہسپتال",
+      "nl": "ziekenhuis",
+      "image": ""
+    },
+    {
+      "id": "pharmacy",
+      "emoji": "💊",
+      "en": "pharmacy",
+      "ur": "فارمیسی، دوائیوں کی دکان",
+      "nl": "apotheek",
+      "image": ""
+    },
+    {
+      "id": "medicine",
+      "emoji": "💊",
+      "en": "medicine",
+      "ur": "دوائی",
+      "nl": "medicijn",
+      "image": ""
+    },
+    {
+      "id": "prescription",
+      "emoji": "📄",
+      "en": "prescription",
+      "ur": "ڈاکٹر کا نسخہ",
+      "nl": "recept",
+      "image": ""
+    },
+    {
+      "id": "pain",
+      "emoji": "🤕",
+      "en": "pain",
+      "ur": "درد",
+      "nl": "pijn",
+      "image": ""
+    },
+    {
+      "id": "fever",
+      "emoji": "🤒",
+      "en": "fever",
+      "ur": "بخار",
+      "nl": "koorts",
+      "image": ""
+    },
+    {
+      "id": "cold-flu",
+      "emoji": "🤧",
+      "en": "cold, flu",
+      "ur": "زکام، نزلہ",
+      "nl": "verkoudheid, griep",
+      "image": ""
+    },
+    {
+      "id": "sick-ill",
+      "emoji": "🤢",
+      "en": "sick, ill",
+      "ur": "بیمار",
+      "nl": "ziek",
+      "image": ""
+    },
+    {
+      "id": "blood",
+      "emoji": "🩸",
+      "en": "blood",
+      "ur": "خون",
+      "nl": "bloed",
+      "image": ""
+    },
+    {
+      "id": "heart",
+      "emoji": "🫀",
+      "en": "heart",
+      "ur": "دل",
+      "nl": "hart",
+      "image": ""
+    },
+    {
+      "id": "diabetes",
+      "emoji": "🍬",
+      "en": "diabetes",
+      "ur": "شوگر، ذیابیطس",
+      "nl": "suikerziekte, diabetes",
+      "image": ""
+    },
+    {
+      "id": "blood-pressure",
+      "emoji": "🩺",
+      "en": "blood pressure",
+      "ur": "بلڈ پریشر",
+      "nl": "bloeddruk",
+      "image": ""
+    },
+    {
+      "id": "allergy",
+      "emoji": "⚠️",
+      "en": "allergy",
+      "ur": "الرجی",
+      "nl": "allergie",
+      "image": ""
+    },
+    {
+      "id": "police",
+      "emoji": "👮",
+      "en": "police",
+      "ur": "پولیس",
+      "nl": "politie",
+      "image": ""
+    },
+    {
+      "id": "fire",
+      "emoji": "🔥",
+      "en": "fire",
+      "ur": "آگ",
+      "nl": "brand",
+      "image": ""
+    },
+    {
+      "id": "thief-stolen",
+      "emoji": "🦹",
+      "en": "thief, stolen",
+      "ur": "چور، چوری ہو گیا",
+      "nl": "dief, gestolen",
+      "image": ""
+    },
+    {
+      "id": "pakistani-embassy",
+      "emoji": "🏛️",
+      "en": "Pakistani embassy",
+      "ur": "پاکستانی سفارت خانہ",
+      "nl": "Pakistaanse ambassade",
+      "image": ""
+    },
+    {
+      "id": "insurance",
+      "emoji": "🛡️",
+      "en": "insurance",
+      "ur": "انشورنس",
+      "nl": "verzekering",
+      "image": ""
+    },
+    {
+      "id": "dizzy",
+      "emoji": "😵",
+      "en": "dizzy",
+      "ur": "چکر آنا",
+      "nl": "duizelig",
+      "image": ""
+    }
+  ],
+  "phrases": [
+    {
+      "id": "please-help-me",
+      "emoji": "🆘",
+      "en": "Please help me!",
+      "ur": "برائے مہربانی میری مدد کریں!",
+      "nl": "Help mij alstublieft!",
+      "image": ""
+    },
+    {
+      "id": "call-112-please",
+      "emoji": "📞",
+      "en": "Call 112, please!",
+      "ur": "برائے مہربانی 112 پر فون کریں!",
+      "nl": "Bel 112, alstublieft!",
+      "image": ""
+    },
+    {
+      "id": "call-an-ambulance",
+      "emoji": "🚑",
+      "en": "Call an ambulance!",
+      "ur": "ایمبولینس بلائیں!",
+      "nl": "Bel een ambulance!",
+      "image": ""
+    },
+    {
+      "id": "call-the-police",
+      "emoji": "👮",
+      "en": "Call the police!",
+      "ur": "پولیس کو بلائیں!",
+      "nl": "Bel de politie!",
+      "image": ""
+    },
+    {
+      "id": "i-feel-sick",
+      "emoji": "🤢",
+      "en": "I feel sick.",
+      "ur": "میری طبیعت خراب ہے۔",
+      "nl": "Ik voel me ziek.",
+      "image": ""
+    },
+    {
+      "id": "i-need-a-doctor",
+      "emoji": "👨‍⚕️",
+      "en": "I need a doctor.",
+      "ur": "مجھے ڈاکٹر کی ضرورت ہے۔",
+      "nl": "Ik heb een dokter nodig.",
+      "image": ""
+    },
+    {
+      "id": "it-hurts-here",
+      "emoji": "🤕",
+      "en": "It hurts here.",
+      "ur": "یہاں درد ہو رہا ہے۔",
+      "nl": "Het doet hier pijn.",
+      "image": ""
+    },
+    {
+      "id": "i-have-a-headache",
+      "emoji": "🤕",
+      "en": "I have a headache.",
+      "ur": "میرے سر میں درد ہے۔",
+      "nl": "Ik heb hoofdpijn.",
+      "image": ""
+    },
+    {
+      "id": "i-have-a-stomach-ache",
+      "emoji": "😖",
+      "en": "I have a stomach ache.",
+      "ur": "میرے پیٹ میں درد ہے۔",
+      "nl": "Ik heb buikpijn.",
+      "image": ""
+    },
+    {
+      "id": "i-have-chest-pain",
+      "emoji": "🫀",
+      "en": "I have chest pain.",
+      "ur": "میرے سینے میں درد ہے۔",
+      "nl": "Ik heb pijn op de borst.",
+      "image": ""
+    },
+    {
+      "id": "i-have-a-fever",
+      "emoji": "🤒",
+      "en": "I have a fever.",
+      "ur": "مجھے بخار ہے۔",
+      "nl": "Ik heb koorts.",
+      "image": ""
+    },
+    {
+      "id": "i-have-diabetes",
+      "emoji": "🍬",
+      "en": "I have diabetes.",
+      "ur": "مجھے شوگر ہے۔",
+      "nl": "Ik heb diabetes.",
+      "image": ""
+    },
+    {
+      "id": "i-have-high-blood-pressure",
+      "emoji": "🩺",
+      "en": "I have high blood pressure.",
+      "ur": "میرا بلڈ پریشر ہائی رہتا ہے۔",
+      "nl": "Ik heb een hoge bloeddruk.",
+      "image": ""
+    },
+    {
+      "id": "i-am-allergic-to-penicillin",
+      "emoji": "⚠️",
+      "en": "I am allergic to penicillin.",
+      "ur": "مجھے پینسلین سے الرجی ہے۔",
+      "nl": "Ik ben allergisch voor penicilline.",
+      "image": ""
+    },
+    {
+      "id": "i-take-this-medicine-every-day",
+      "emoji": "💊",
+      "en": "I take this medicine every day.",
+      "ur": "میں یہ دوائی روزانہ {لیتا/لیتی} ہوں۔",
+      "nl": "Ik neem dit medicijn elke dag.",
+      "image": ""
+    },
+    {
+      "id": "where-is-a-pharmacy",
+      "emoji": "💊",
+      "en": "Where is a pharmacy?",
+      "ur": "فارمیسی کہاں ہے؟",
+      "nl": "Waar is een apotheek?",
+      "image": ""
+    },
+    {
+      "id": "i-am-lost",
+      "emoji": "😵",
+      "en": "I am lost.",
+      "ur": "میں راستہ بھول {گیا/گئی} ہوں۔",
+      "nl": "Ik ben verdwaald.",
+      "image": ""
+    },
+    {
+      "id": "i-lost-my-passport",
+      "emoji": "📘",
+      "en": "I lost my passport.",
+      "ur": "میرا پاسپورٹ گم ہو گیا ہے۔",
+      "nl": "Ik ben mijn paspoort kwijt.",
+      "image": ""
+    },
+    {
+      "id": "my-bag-was-stolen",
+      "emoji": "🦹",
+      "en": "My bag was stolen.",
+      "ur": "میرا بیگ چوری ہو گیا ہے۔",
+      "nl": "Mijn tas is gestolen.",
+      "image": ""
+    },
+    {
+      "id": "please-call-the-pakistani-embassy",
+      "emoji": "🏛️",
+      "en": "Please call the Pakistani embassy.",
+      "ur": "برائے مہربانی پاکستانی سفارت خانے کو فون کریں۔",
+      "nl": "Belt u de Pakistaanse ambassade, alstublieft.",
+      "image": ""
+    },
+    {
+      "id": "where-is-the-pakistani-embassy",
+      "emoji": "🏛️",
+      "en": "Where is the Pakistani embassy?",
+      "ur": "پاکستانی سفارت خانہ کہاں ہے؟",
+      "nl": "Waar is de Pakistaanse ambassade?",
+      "image": ""
+    },
+    {
+      "id": "please-call-my-son-this-is",
+      "emoji": "📞",
+      "en": "Please call my son. This is his number.",
+      "ur": "برائے مہربانی میرے بیٹے کو فون کریں۔ یہ اس کا نمبر ہے۔",
+      "nl": "Belt u mijn zoon, alstublieft. Dit is zijn nummer.",
+      "image": ""
+    },
+    {
+      "id": "i-need-an-urdu-interpreter",
+      "emoji": "🗣️",
+      "en": "I need an Urdu interpreter.",
+      "ur": "مجھے اردو ترجمان کی ضرورت ہے۔",
+      "nl": "Ik heb een tolk Urdu nodig.",
+      "image": ""
+    },
+    {
+      "id": "i-have-travel-insurance",
+      "emoji": "🛡️",
+      "en": "I have travel insurance.",
+      "ur": "میرے پاس سفری انشورنس ہے۔",
+      "nl": "Ik heb een reisverzekering.",
+      "image": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "what-is-the-emergency-112",
+      "emoji": "🆘",
+      "en": "What is the emergency? (112)",
+      "ur": "کیا ایمرجنسی ہے؟ (112)",
+      "nl": "Wat is er aan de hand? (112)",
+      "image": "",
+      "answers": [
+        {
+          "en": "Ambulance, please!",
+          "ur": "ایمبولینس، جلدی!",
+          "nl": "Ambulance, alstublieft!"
+        },
+        {
+          "en": "Police, please!",
+          "ur": "پولیس، جلدی!",
+          "nl": "Politie, alstublieft!"
+        },
+        {
+          "en": "My husband is very sick.",
+          "ur": "میرے شوہر کی طبیعت بہت خراب ہے۔",
+          "nl": "Mijn man is erg ziek."
+        }
+      ]
+    },
+    {
+      "id": "where-are-you",
+      "emoji": "📍",
+      "en": "Where are you?",
+      "ur": "آپ کہاں ہیں؟",
+      "nl": "Waar bent u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "I am at this address.",
+          "ur": "میں اس پتے پر ہوں۔",
+          "nl": "Ik ben op dit adres."
+        },
+        {
+          "en": "I don't know. Near the train station.",
+          "ur": "مجھے نہیں معلوم۔ ریلوے اسٹیشن کے قریب۔",
+          "nl": "Ik weet het niet. Bij het station."
+        }
+      ]
+    },
+    {
+      "id": "where-does-it-hurt",
+      "emoji": "🤕",
+      "en": "Where does it hurt?",
+      "ur": "کہاں درد ہو رہا ہے؟",
+      "nl": "Waar doet het pijn?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Here.",
+          "ur": "یہاں۔",
+          "nl": "Hier."
+        },
+        {
+          "en": "My stomach.",
+          "ur": "میرے پیٹ میں۔",
+          "nl": "Mijn buik."
+        },
+        {
+          "en": "My chest.",
+          "ur": "میرے سینے میں۔",
+          "nl": "Mijn borst."
+        }
+      ]
+    },
+    {
+      "id": "how-long-have-you-had-this",
+      "emoji": "⏱️",
+      "en": "How long have you had this?",
+      "ur": "یہ کب سے ہے؟",
+      "nl": "Hoe lang heeft u dit al?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Since yesterday.",
+          "ur": "کل سے۔",
+          "nl": "Sinds gisteren."
+        },
+        {
+          "en": "For three days.",
+          "ur": "تین دن سے۔",
+          "nl": "Drie dagen."
+        },
+        {
+          "en": "Since this morning.",
+          "ur": "آج صبح سے۔",
+          "nl": "Sinds vanochtend."
+        }
+      ]
+    },
+    {
+      "id": "do-you-take-any-medicine",
+      "emoji": "💊",
+      "en": "Do you take any medicine?",
+      "ur": "کیا آپ کوئی دوائی لیتے ہیں؟",
+      "nl": "Gebruikt u medicijnen?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, for diabetes.",
+          "ur": "جی ہاں، شوگر کی۔",
+          "nl": "Ja, voor diabetes."
+        },
+        {
+          "en": "Yes, this one.",
+          "ur": "جی ہاں، یہ والی۔",
+          "nl": "Ja, deze."
+        },
+        {
+          "en": "No.",
+          "ur": "نہیں۔",
+          "nl": "Nee."
+        }
+      ]
+    },
+    {
+      "id": "are-you-allergic-to-anything",
+      "emoji": "⚠️",
+      "en": "Are you allergic to anything?",
+      "ur": "کیا آپ کو کسی چیز سے الرجی ہے؟",
+      "nl": "Bent u ergens allergisch voor?",
+      "image": "",
+      "answers": [
+        {
+          "en": "No.",
+          "ur": "نہیں۔",
+          "nl": "Nee."
+        },
+        {
+          "en": "Yes, to penicillin.",
+          "ur": "جی ہاں، پینسلین سے۔",
+          "nl": "Ja, voor penicilline."
+        }
+      ]
+    },
+    {
+      "id": "do-you-have-a-fever",
+      "emoji": "🤒",
+      "en": "Do you have a fever?",
+      "ur": "کیا آپ کو بخار ہے؟",
+      "nl": "Heeft u koorts?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, I think so.",
+          "ur": "جی ہاں، شاید۔",
+          "nl": "Ja, ik denk het wel."
+        },
+        {
+          "en": "No.",
+          "ur": "نہیں۔",
+          "nl": "Nee."
+        }
+      ]
+    },
+    {
+      "id": "do-you-have-insurance",
+      "emoji": "🛡️",
+      "en": "Do you have insurance?",
+      "ur": "کیا آپ کے پاس انشورنس ہے؟",
+      "nl": "Bent u verzekerd?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, travel insurance. Here it is.",
+          "ur": "جی ہاں، سفری انشورنس۔ یہ رہی۔",
+          "nl": "Ja, een reisverzekering. Hier is hij."
+        },
+        {
+          "en": "Yes, it is on my phone.",
+          "ur": "جی ہاں، میرے فون میں ہے۔",
+          "nl": "Ja, die staat op mijn telefoon."
+        }
+      ]
+    },
+    {
+      "id": "what-is-your-date-of-birth",
+      "emoji": "📅",
+      "en": "What is your date of birth?",
+      "ur": "آپ کی تاریخ پیدائش کیا ہے؟",
+      "nl": "Wat is uw geboortedatum?",
+      "image": "",
+      "answers": [
+        {
+          "en": "12 March 1965.",
+          "ur": "12 مارچ 1965۔",
+          "nl": "12 maart 1965."
+        },
+        {
+          "en": "It is in my passport.",
+          "ur": "یہ میرے پاسپورٹ میں ہے۔",
+          "nl": "Het staat in mijn paspoort."
+        }
+      ]
+    },
+    {
+      "id": "what-happened",
+      "emoji": "👮",
+      "en": "What happened?",
+      "ur": "کیا ہوا؟",
+      "nl": "Wat is er gebeurd?",
+      "image": "",
+      "answers": [
+        {
+          "en": "My bag was stolen.",
+          "ur": "میرا بیگ چوری ہو گیا۔",
+          "nl": "Mijn tas is gestolen."
+        },
+        {
+          "en": "I lost my passport.",
+          "ur": "میرا پاسپورٹ گم ہو گیا۔",
+          "nl": "Ik ben mijn paspoort kwijt."
+        },
+        {
+          "en": "I fell down.",
+          "ur": "میں گر {گیا/گئی}۔",
+          "nl": "Ik ben gevallen."
+        }
+      ]
+    },
+    {
+      "id": "what-was-in-your-bag",
+      "emoji": "🦹",
+      "en": "What was in your bag?",
+      "ur": "آپ کے بیگ میں کیا تھا؟",
+      "nl": "Wat zat er in uw tas?",
+      "image": "",
+      "answers": [
+        {
+          "en": "My passport and money.",
+          "ur": "میرا پاسپورٹ اور پیسے۔",
+          "nl": "Mijn paspoort en geld."
+        },
+        {
+          "en": "My phone and my bank card.",
+          "ur": "میرا فون اور بینک کارڈ۔",
+          "nl": "Mijn telefoon en mijn bankpas."
+        }
+      ]
+    },
+    {
+      "id": "take-this-medicine-three-times-a",
+      "emoji": "👨‍⚕️",
+      "en": "Take this medicine three times a day.",
+      "ur": "یہ دوائی دن میں تین بار لیں۔",
+      "nl": "Neem dit medicijn drie keer per dag.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Three times a day. Okay, thank you.",
+          "ur": "دن میں تین بار۔ ٹھیک ہے، شکریہ۔",
+          "nl": "Drie keer per dag. Oké, dank u."
+        },
+        {
+          "en": "Before or after food?",
+          "ur": "کھانے سے پہلے یا بعد میں؟",
+          "nl": "Voor of na het eten?"
+        }
+      ]
+    }
+  ]
+}
