@@ -30,10 +30,10 @@ function dateString(date) {
 }
 
 // Some Urdu sentences differ for men and women. They are written as
-// {male form|female form} and resolved with the gender from "My story".
+// {male form/female form} and resolved with the gender from "My story".
 function resolveUrdu(text) {
   const gender = Store.get('profile', {}).gender;
-  return String(text).replace(/\{([^|}]*)\|([^}]*)\}/g, (match, maleForm, femaleForm) => {
+  return String(text).replace(/\{([^/}]*)\/([^}]*)\}/g, (match, maleForm, femaleForm) => {
     if (gender === 'male') return maleForm;
     if (gender === 'female') return femaleForm;
     return `${maleForm} / ${femaleForm}`;

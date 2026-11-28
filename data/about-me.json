@@ -1,0 +1,770 @@
+{
+  "id": "about-me",
+  "emoji": "🙋",
+  "image": "",
+  "title": {
+    "en": "About me",
+    "ur": "میرے بارے میں",
+    "nl": "Over mij"
+  },
+  "words": [
+    {
+      "id": "name",
+      "emoji": "📛",
+      "en": "name",
+      "ur": "نام",
+      "nl": "naam",
+      "image": ""
+    },
+    {
+      "id": "age",
+      "emoji": "🎂",
+      "en": "age",
+      "ur": "عمر",
+      "nl": "leeftijd",
+      "image": ""
+    },
+    {
+      "id": "country",
+      "emoji": "🌍",
+      "en": "country",
+      "ur": "ملک",
+      "nl": "land",
+      "image": ""
+    },
+    {
+      "id": "pakistan",
+      "emoji": "🇵🇰",
+      "en": "Pakistan",
+      "ur": "پاکستان",
+      "nl": "Pakistan",
+      "image": ""
+    },
+    {
+      "id": "the-netherlands",
+      "emoji": "🇳🇱",
+      "en": "the Netherlands",
+      "ur": "نیدرلینڈز (ہالینڈ)",
+      "nl": "Nederland",
+      "image": ""
+    },
+    {
+      "id": "city",
+      "emoji": "🏙️",
+      "en": "city",
+      "ur": "شہر",
+      "nl": "stad",
+      "image": ""
+    },
+    {
+      "id": "village",
+      "emoji": "🏡",
+      "en": "village",
+      "ur": "گاؤں",
+      "nl": "dorp",
+      "image": ""
+    },
+    {
+      "id": "family",
+      "emoji": "👨‍👩‍👧‍👦",
+      "en": "family",
+      "ur": "خاندان، گھر والے",
+      "nl": "familie",
+      "image": ""
+    },
+    {
+      "id": "husband",
+      "emoji": "👨",
+      "en": "husband",
+      "ur": "شوہر",
+      "nl": "man (echtgenoot)",
+      "image": ""
+    },
+    {
+      "id": "wife",
+      "emoji": "👩",
+      "en": "wife",
+      "ur": "بیوی",
+      "nl": "vrouw (echtgenote)",
+      "image": ""
+    },
+    {
+      "id": "son",
+      "emoji": "👦",
+      "en": "son",
+      "ur": "بیٹا",
+      "nl": "zoon",
+      "image": ""
+    },
+    {
+      "id": "daughter",
+      "emoji": "👧",
+      "en": "daughter",
+      "ur": "بیٹی",
+      "nl": "dochter",
+      "image": ""
+    },
+    {
+      "id": "brother",
+      "emoji": "🧔",
+      "en": "brother",
+      "ur": "بھائی",
+      "nl": "broer",
+      "image": ""
+    },
+    {
+      "id": "sister",
+      "emoji": "👩‍🦱",
+      "en": "sister",
+      "ur": "بہن",
+      "nl": "zus",
+      "image": ""
+    },
+    {
+      "id": "mother",
+      "emoji": "👵",
+      "en": "mother",
+      "ur": "ماں، امی",
+      "nl": "moeder",
+      "image": ""
+    },
+    {
+      "id": "father",
+      "emoji": "👴",
+      "en": "father",
+      "ur": "والد، ابو",
+      "nl": "vader",
+      "image": ""
+    },
+    {
+      "id": "cousin",
+      "emoji": "🧑‍🤝‍🧑",
+      "en": "cousin",
+      "ur": "کزن",
+      "nl": "neef / nicht",
+      "image": ""
+    },
+    {
+      "id": "uncle",
+      "emoji": "🧓",
+      "en": "uncle",
+      "ur": "چچا، ماموں، تایا",
+      "nl": "oom",
+      "image": ""
+    },
+    {
+      "id": "aunt",
+      "emoji": "👩‍🦳",
+      "en": "aunt",
+      "ur": "خالہ، پھوپھی، چچی",
+      "nl": "tante",
+      "image": ""
+    },
+    {
+      "id": "grandchildren",
+      "emoji": "👶",
+      "en": "grandchildren",
+      "ur": "پوتے پوتیاں، نواسے نواسیاں",
+      "nl": "kleinkinderen",
+      "image": ""
+    },
+    {
+      "id": "friend",
+      "emoji": "🤝",
+      "en": "friend",
+      "ur": "دوست",
+      "nl": "vriend / vriendin",
+      "image": ""
+    },
+    {
+      "id": "married",
+      "emoji": "💍",
+      "en": "married",
+      "ur": "شادی شدہ",
+      "nl": "getrouwd",
+      "image": ""
+    },
+    {
+      "id": "children",
+      "emoji": "🧒",
+      "en": "children",
+      "ur": "بچے",
+      "nl": "kinderen",
+      "image": ""
+    },
+    {
+      "id": "job-work",
+      "emoji": "💼",
+      "en": "job, work",
+      "ur": "نوکری، کام",
+      "nl": "baan, werk",
+      "image": ""
+    },
+    {
+      "id": "student",
+      "emoji": "🎓",
+      "en": "student",
+      "ur": "طالب علم",
+      "nl": "student",
+      "image": ""
+    },
+    {
+      "id": "retired",
+      "emoji": "🏖️",
+      "en": "retired",
+      "ur": "ریٹائرڈ",
+      "nl": "met pensioen",
+      "image": ""
+    },
+    {
+      "id": "housewife",
+      "emoji": "🏠",
+      "en": "housewife",
+      "ur": "گھریلو خاتون",
+      "nl": "huisvrouw",
+      "image": ""
+    },
+    {
+      "id": "language",
+      "emoji": "🗣️",
+      "en": "language",
+      "ur": "زبان",
+      "nl": "taal",
+      "image": ""
+    }
+  ],
+  "phrases": [
+    {
+      "id": "my-name-is-ali",
+      "emoji": "📛",
+      "en": "My name is Ali.",
+      "ur": "میرا نام علی ہے۔",
+      "nl": "Mijn naam is Ali.",
+      "image": ""
+    },
+    {
+      "id": "my-name-is-fatima",
+      "emoji": "📛",
+      "en": "My name is Fatima.",
+      "ur": "میرا نام فاطمہ ہے۔",
+      "nl": "Mijn naam is Fatima.",
+      "image": ""
+    },
+    {
+      "id": "i-am-45-years-old",
+      "emoji": "🎂",
+      "en": "I am 45 years old.",
+      "ur": "میری عمر 45 سال ہے۔",
+      "nl": "Ik ben 45 jaar oud.",
+      "image": ""
+    },
+    {
+      "id": "i-am-from-pakistan",
+      "emoji": "🇵🇰",
+      "en": "I am from Pakistan.",
+      "ur": "میں پاکستان سے ہوں۔",
+      "nl": "Ik kom uit Pakistan.",
+      "image": ""
+    },
+    {
+      "id": "i-am-from-lahore",
+      "emoji": "🏙️",
+      "en": "I am from Lahore.",
+      "ur": "میں لاہور سے ہوں۔",
+      "nl": "Ik kom uit Lahore.",
+      "image": ""
+    },
+    {
+      "id": "i-live-in-karachi",
+      "emoji": "🏠",
+      "en": "I live in Karachi.",
+      "ur": "میں کراچی میں {رہتا/رہتی} ہوں۔",
+      "nl": "Ik woon in Karachi.",
+      "image": ""
+    },
+    {
+      "id": "i-am-a-teacher",
+      "emoji": "👩‍🏫",
+      "en": "I am a teacher.",
+      "ur": "میں ٹیچر ہوں۔",
+      "nl": "Ik ben leraar.",
+      "image": ""
+    },
+    {
+      "id": "i-work-in-a-shop",
+      "emoji": "🏪",
+      "en": "I work in a shop.",
+      "ur": "میں ایک دکان میں کام {کرتا/کرتی} ہوں۔",
+      "nl": "Ik werk in een winkel.",
+      "image": ""
+    },
+    {
+      "id": "i-am-a-housewife",
+      "emoji": "🏠",
+      "en": "I am a housewife.",
+      "ur": "میں گھریلو خاتون ہوں۔",
+      "nl": "Ik ben huisvrouw.",
+      "image": ""
+    },
+    {
+      "id": "i-am-retired",
+      "emoji": "🏖️",
+      "en": "I am retired.",
+      "ur": "میں ریٹائرڈ ہوں۔",
+      "nl": "Ik ben met pensioen.",
+      "image": ""
+    },
+    {
+      "id": "i-am-a-student",
+      "emoji": "🎓",
+      "en": "I am a student.",
+      "ur": "میں {طالب علم/طالبہ} ہوں۔",
+      "nl": "Ik ben student.",
+      "image": ""
+    },
+    {
+      "id": "i-am-married",
+      "emoji": "💍",
+      "en": "I am married.",
+      "ur": "میں شادی شدہ ہوں۔",
+      "nl": "Ik ben getrouwd.",
+      "image": ""
+    },
+    {
+      "id": "i-have-three-children",
+      "emoji": "🧒",
+      "en": "I have three children.",
+      "ur": "میرے تین بچے ہیں۔",
+      "nl": "Ik heb drie kinderen.",
+      "image": ""
+    },
+    {
+      "id": "i-have-two-sons-and-one",
+      "emoji": "👦",
+      "en": "I have two sons and one daughter.",
+      "ur": "میرے دو بیٹے اور ایک بیٹی ہے۔",
+      "nl": "Ik heb twee zonen en een dochter.",
+      "image": ""
+    },
+    {
+      "id": "this-is-my-husband",
+      "emoji": "👨",
+      "en": "This is my husband.",
+      "ur": "یہ میرے شوہر ہیں۔",
+      "nl": "Dit is mijn man.",
+      "image": ""
+    },
+    {
+      "id": "this-is-my-wife",
+      "emoji": "👩",
+      "en": "This is my wife.",
+      "ur": "یہ میری بیوی ہیں۔",
+      "nl": "Dit is mijn vrouw.",
+      "image": ""
+    },
+    {
+      "id": "i-speak-urdu-and-punjabi",
+      "emoji": "🗣️",
+      "en": "I speak Urdu and Punjabi.",
+      "ur": "میں اردو اور پنجابی {بولتا/بولتی} ہوں۔",
+      "nl": "Ik spreek Urdu en Punjabi.",
+      "image": ""
+    },
+    {
+      "id": "i-speak-a-little-english",
+      "emoji": "🗣️",
+      "en": "I speak a little English.",
+      "ur": "میں تھوڑی سی انگریزی {بولتا/بولتی} ہوں۔",
+      "nl": "Ik spreek een beetje Engels.",
+      "image": ""
+    },
+    {
+      "id": "i-am-visiting-my-family",
+      "emoji": "👨‍👩‍👧‍👦",
+      "en": "I am visiting my family.",
+      "ur": "میں اپنے گھر والوں سے ملنے {آیا/آئی} ہوں۔",
+      "nl": "Ik bezoek mijn familie.",
+      "image": ""
+    },
+    {
+      "id": "my-sister-lives-in-amsterdam",
+      "emoji": "👩‍🦱",
+      "en": "My sister lives in Amsterdam.",
+      "ur": "میری بہن ایمسٹرڈیم میں رہتی ہے۔",
+      "nl": "Mijn zus woont in Amsterdam.",
+      "image": ""
+    },
+    {
+      "id": "my-son-lives-in-the-netherlands",
+      "emoji": "👦",
+      "en": "My son lives in the Netherlands.",
+      "ur": "میرا بیٹا نیدرلینڈز میں رہتا ہے۔",
+      "nl": "Mijn zoon woont in Nederland.",
+      "image": ""
+    },
+    {
+      "id": "this-is-my-first-time-in",
+      "emoji": "✈️",
+      "en": "This is my first time in Europe.",
+      "ur": "میں پہلی بار یورپ {آیا/آئی} ہوں۔",
+      "nl": "Dit is mijn eerste keer in Europa.",
+      "image": ""
+    },
+    {
+      "id": "i-am-here-on-holiday",
+      "emoji": "🌷",
+      "en": "I am here on holiday.",
+      "ur": "میں یہاں چھٹیوں پر {آیا/آئی} ہوں۔",
+      "nl": "Ik ben hier op vakantie.",
+      "image": ""
+    },
+    {
+      "id": "i-am-here-for-three-weeks",
+      "emoji": "📅",
+      "en": "I am here for three weeks.",
+      "ur": "میں یہاں تین ہفتوں کے لیے ہوں۔",
+      "nl": "Ik ben hier voor drie weken.",
+      "image": ""
+    },
+    {
+      "id": "nice-to-meet-you",
+      "emoji": "😊",
+      "en": "Nice to meet you.",
+      "ur": "آپ سے مل کر خوشی ہوئی۔",
+      "nl": "Leuk u te ontmoeten.",
+      "image": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "what-is-your-name",
+      "emoji": "📛",
+      "en": "What is your name?",
+      "ur": "آپ کا نام کیا ہے؟",
+      "nl": "Wat is uw naam?",
+      "image": "",
+      "answers": [
+        {
+          "en": "My name is Ali.",
+          "ur": "میرا نام علی ہے۔",
+          "nl": "Mijn naam is Ali."
+        },
+        {
+          "en": "My name is Ayesha Khan.",
+          "ur": "میرا نام عائشہ خان ہے۔",
+          "nl": "Mijn naam is Ayesha Khan."
+        },
+        {
+          "en": "I am Bilal.",
+          "ur": "میں بلال ہوں۔",
+          "nl": "Ik ben Bilal."
+        }
+      ]
+    },
+    {
+      "id": "how-old-are-you",
+      "emoji": "🎂",
+      "en": "How old are you?",
+      "ur": "آپ کی عمر کتنی ہے؟",
+      "nl": "Hoe oud bent u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "I am 45 years old.",
+          "ur": "میری عمر 45 سال ہے۔",
+          "nl": "Ik ben 45 jaar oud."
+        },
+        {
+          "en": "I am 62.",
+          "ur": "میں 62 سال {کا/کی} ہوں۔",
+          "nl": "Ik ben 62."
+        },
+        {
+          "en": "I am 30 years old.",
+          "ur": "میری عمر 30 سال ہے۔",
+          "nl": "Ik ben 30 jaar oud."
+        }
+      ]
+    },
+    {
+      "id": "where-are-you-from",
+      "emoji": "🌍",
+      "en": "Where are you from?",
+      "ur": "آپ کہاں سے ہیں؟",
+      "nl": "Waar komt u vandaan?",
+      "image": "",
+      "answers": [
+        {
+          "en": "I am from Pakistan.",
+          "ur": "میں پاکستان سے ہوں۔",
+          "nl": "Ik kom uit Pakistan."
+        },
+        {
+          "en": "I am from Lahore, in Pakistan.",
+          "ur": "میں پاکستان کے شہر لاہور سے ہوں۔",
+          "nl": "Ik kom uit Lahore, in Pakistan."
+        },
+        {
+          "en": "Pakistan.",
+          "ur": "پاکستان۔",
+          "nl": "Pakistan."
+        }
+      ]
+    },
+    {
+      "id": "which-city-are-you-from",
+      "emoji": "🏙️",
+      "en": "Which city are you from?",
+      "ur": "آپ کس شہر سے ہیں؟",
+      "nl": "Uit welke stad komt u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "I am from Karachi.",
+          "ur": "میں کراچی سے ہوں۔",
+          "nl": "Ik kom uit Karachi."
+        },
+        {
+          "en": "Rawalpindi, near Islamabad.",
+          "ur": "راولپنڈی سے، اسلام آباد کے قریب۔",
+          "nl": "Rawalpindi, bij Islamabad."
+        },
+        {
+          "en": "I am from a village near Multan.",
+          "ur": "میں ملتان کے قریب ایک گاؤں سے ہوں۔",
+          "nl": "Ik kom uit een dorp bij Multan."
+        }
+      ]
+    },
+    {
+      "id": "where-do-you-live",
+      "emoji": "🏠",
+      "en": "Where do you live?",
+      "ur": "آپ کہاں رہتے ہیں؟",
+      "nl": "Waar woont u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "I live in Lahore.",
+          "ur": "میں لاہور میں {رہتا/رہتی} ہوں۔",
+          "nl": "Ik woon in Lahore."
+        },
+        {
+          "en": "I live in Faisalabad, in Pakistan.",
+          "ur": "میں پاکستان میں، فیصل آباد میں {رہتا/رہتی} ہوں۔",
+          "nl": "Ik woon in Faisalabad, in Pakistan."
+        }
+      ]
+    },
+    {
+      "id": "what-do-you-do",
+      "emoji": "💼",
+      "en": "What do you do?",
+      "ur": "آپ کیا کام کرتے ہیں؟",
+      "nl": "Wat doet u voor werk?",
+      "image": "",
+      "answers": [
+        {
+          "en": "I am a teacher.",
+          "ur": "میں ٹیچر ہوں۔",
+          "nl": "Ik ben leraar."
+        },
+        {
+          "en": "I work in a shop.",
+          "ur": "میں ایک دکان میں کام {کرتا/کرتی} ہوں۔",
+          "nl": "Ik werk in een winkel."
+        },
+        {
+          "en": "I am retired.",
+          "ur": "میں ریٹائرڈ ہوں۔",
+          "nl": "Ik ben met pensioen."
+        }
+      ]
+    },
+    {
+      "id": "are-you-married",
+      "emoji": "💍",
+      "en": "Are you married?",
+      "ur": "کیا آپ شادی شدہ ہیں؟",
+      "nl": "Bent u getrouwd?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, I am married.",
+          "ur": "جی ہاں، میں شادی شدہ ہوں۔",
+          "nl": "Ja, ik ben getrouwd."
+        },
+        {
+          "en": "No, I am not married.",
+          "ur": "نہیں، میری شادی نہیں ہوئی۔",
+          "nl": "Nee, ik ben niet getrouwd."
+        }
+      ]
+    },
+    {
+      "id": "do-you-have-children",
+      "emoji": "🧒",
+      "en": "Do you have children?",
+      "ur": "کیا آپ کے بچے ہیں؟",
+      "nl": "Heeft u kinderen?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, I have two children.",
+          "ur": "جی ہاں، میرے دو بچے ہیں۔",
+          "nl": "Ja, ik heb twee kinderen."
+        },
+        {
+          "en": "Yes, three sons.",
+          "ur": "جی ہاں، تین بیٹے۔",
+          "nl": "Ja, drie zonen."
+        },
+        {
+          "en": "No, I don't have children.",
+          "ur": "نہیں، میرے بچے نہیں ہیں۔",
+          "nl": "Nee, ik heb geen kinderen."
+        }
+      ]
+    },
+    {
+      "id": "what-languages-do-you-speak",
+      "emoji": "🗣️",
+      "en": "What languages do you speak?",
+      "ur": "آپ کون سی زبانیں بولتے ہیں؟",
+      "nl": "Welke talen spreekt u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "I speak Urdu and Punjabi.",
+          "ur": "میں اردو اور پنجابی {بولتا/بولتی} ہوں۔",
+          "nl": "Ik spreek Urdu en Punjabi."
+        },
+        {
+          "en": "Urdu, and a little English.",
+          "ur": "اردو، اور تھوڑی سی انگریزی۔",
+          "nl": "Urdu, en een beetje Engels."
+        }
+      ]
+    },
+    {
+      "id": "is-this-your-first-time-in",
+      "emoji": "✈️",
+      "en": "Is this your first time in Europe?",
+      "ur": "کیا آپ پہلی بار یورپ آئے ہیں؟",
+      "nl": "Is dit uw eerste keer in Europa?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, it is my first time.",
+          "ur": "جی ہاں، پہلی بار۔",
+          "nl": "Ja, het is mijn eerste keer."
+        },
+        {
+          "en": "No, I came here in 2019.",
+          "ur": "نہیں، میں 2019 میں بھی یہاں {آیا تھا/آئی تھی}۔",
+          "nl": "Nee, ik ben hier in 2019 ook geweest."
+        }
+      ]
+    },
+    {
+      "id": "why-are-you-here",
+      "emoji": "🌷",
+      "en": "Why are you here?",
+      "ur": "آپ یہاں کیوں آئے ہیں؟",
+      "nl": "Waarom bent u hier?",
+      "image": "",
+      "answers": [
+        {
+          "en": "I am visiting my family.",
+          "ur": "میں اپنے گھر والوں سے ملنے {آیا/آئی} ہوں۔",
+          "nl": "Ik bezoek mijn familie."
+        },
+        {
+          "en": "I am on holiday.",
+          "ur": "میں چھٹیوں پر ہوں۔",
+          "nl": "Ik ben op vakantie."
+        }
+      ]
+    },
+    {
+      "id": "who-are-you-visiting",
+      "emoji": "👨‍👩‍👧",
+      "en": "Who are you visiting?",
+      "ur": "آپ کس سے ملنے آئے ہیں؟",
+      "nl": "Bij wie gaat u op bezoek?",
+      "image": "",
+      "answers": [
+        {
+          "en": "My sister.",
+          "ur": "اپنی بہن سے۔",
+          "nl": "Mijn zus."
+        },
+        {
+          "en": "I am visiting my son and his family.",
+          "ur": "میں اپنے بیٹے اور اس کے گھر والوں سے ملنے {آیا/آئی} ہوں۔",
+          "nl": "Ik bezoek mijn zoon en zijn gezin."
+        }
+      ]
+    },
+    {
+      "id": "how-long-are-you-staying",
+      "emoji": "📅",
+      "en": "How long are you staying?",
+      "ur": "آپ کتنے دن رہیں گے؟",
+      "nl": "Hoe lang blijft u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Three weeks.",
+          "ur": "تین ہفتے۔",
+          "nl": "Drie weken."
+        },
+        {
+          "en": "For one month.",
+          "ur": "ایک مہینے کے لیے۔",
+          "nl": "Een maand."
+        }
+      ]
+    },
+    {
+      "id": "where-are-you-staying",
+      "emoji": "🏡",
+      "en": "Where are you staying?",
+      "ur": "آپ کہاں ٹھہرے ہوئے ہیں؟",
+      "nl": "Waar verblijft u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "With my sister, in Utrecht.",
+          "ur": "اپنی بہن کے پاس، یوٹریکٹ میں۔",
+          "nl": "Bij mijn zus, in Utrecht."
+        },
+        {
+          "en": "At my son's house.",
+          "ur": "اپنے بیٹے کے گھر۔",
+          "nl": "In het huis van mijn zoon."
+        }
+      ]
+    },
+    {
+      "id": "do-you-like-the-netherlands",
+      "emoji": "😊",
+      "en": "Do you like the Netherlands?",
+      "ur": "کیا آپ کو نیدرلینڈز اچھا لگا؟",
+      "nl": "Vindt u Nederland leuk?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, very much! It is beautiful.",
+          "ur": "جی ہاں، بہت! بہت خوبصورت ہے۔",
+          "nl": "Ja, heel erg! Het is mooi."
+        },
+        {
+          "en": "Yes, but it is very cold.",
+          "ur": "جی ہاں، لیکن بہت سردی ہے۔",
+          "nl": "Ja, maar het is erg koud."
+        }
+      ]
+    }
+  ]
+}
