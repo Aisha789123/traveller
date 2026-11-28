@@ -37,6 +37,15 @@ const SettingsPage = {
         </div>
       </section>
       <section class="page-section settings-list">
+        <div class="setting-row setting-row-stacked">
+          <span class="setting-label">${label('changePlan')}</span>
+          <div class="button-row">
+            ${Plan.lengths.map((length) => `
+              <button type="button" class="button ${Plan.getLength() === length ? 'button-primary' : ''}" data-plan-length="${length}">
+                📅 ${label(`days${length}`)}
+              </button>`).join('')}
+          </div>
+        </div>
         ${linkButton('#/my-story', `👤 ${label('myStory')}`)}
         <button type="button" class="button button-danger" id="reset-button">🗑️ ${label('resetProgress')}</button>
       </section>
@@ -71,6 +80,12 @@ const SettingsPage = {
     if (voiceSelect) {
       voiceSelect.addEventListener('change', (event) => Settings.set('voiceName', event.target.value));
     }
+    document.querySelectorAll('[data-plan-length]').forEach((button) => {
+      button.addEventListener('click', () => {
+        Plan.setLength(Number(button.dataset.planLength));
+        this.render();
+      });
+    });
     document.getElementById('reset-button').addEventListener('click', () => {
       if (window.confirm(labelText('resetConfirm'))) {
         Progress.resetAll();

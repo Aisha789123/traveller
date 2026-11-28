@@ -193,6 +193,7 @@ const QuizPage = {
 
   showResult() {
     Progress.recordActivity();
+    Plan.completeStepFromParams(this.params);
     const total = this.questions.length;
     const score = total - this.mistakes.length;
     const source = Data.getSourceParams(this.params);
@@ -206,6 +207,7 @@ const QuizPage = {
           </div>
         </section>` : ''}
       <div class="button-stack page-section">
+        ${Plan.backToDayButton(this.params)}
         <button type="button" class="button button-primary" id="quiz-again">🔁 ${label('tryAgain')}</button>
         ${linkButton(routeLink('learn', source), `📖 ${label('learn')}`)}
       </div>

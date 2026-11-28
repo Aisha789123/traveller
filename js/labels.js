@@ -62,6 +62,15 @@ const LABELS = {
   streak: { en: 'Streak', ur: 'لگاتار دن' },
   continueLesson: { en: 'Continue', ur: 'جاری رکھیں' },
   review: { en: 'Review', ur: 'دہرائی' },
+  reviewEarlierDays: { en: 'Review earlier days', ur: 'پچھلے دنوں کی دہرائی' },
+  reviewListening: { en: 'Review: listening', ur: 'دہرائی: سننا' },
+  backToDay: { en: 'Back to today\'s lesson', ur: 'آج کے سبق پر واپس' },
+  dayComplete: { en: 'This day is complete. Well done!', ur: 'یہ دن مکمل ہو گیا۔ شاباش!' },
+  todayTopics: { en: 'In this lesson', ur: 'اس سبق میں' },
+  planExplanation: {
+    en: 'Every day a short lesson of 15–20 minutes. The last days are review and interview practice.',
+    ur: 'ہر روز 15 سے 20 منٹ کا چھوٹا سا سبق۔ آخری دنوں میں دہرائی اور انٹرویو کی مشق۔'
+  },
   noItems: { en: 'Nothing here yet.', ur: 'ابھی یہاں کچھ نہیں ہے۔' },
   noDifficult: {
     en: 'No difficult cards yet. Tap ⭐ on a card to add it here.',

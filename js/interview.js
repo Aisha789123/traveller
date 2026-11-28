@@ -138,6 +138,7 @@ const InterviewPage = {
 
   showResult() {
     Progress.recordActivity();
+    Plan.completeStepFromParams(this.params);
     const score = this.results.filter((result) => result.isCorrect).length;
     const welcome = Data.getItem(`immigration/${this.lastQuestionId}`);
 
@@ -154,6 +155,7 @@ const InterviewPage = {
         </div>
       </section>
       <div class="button-stack page-section">
+        ${Plan.backToDayButton(this.params)}
         <button type="button" class="button button-accent" id="interview-again">🔁 ${label('tryAgain')}</button>
         ${linkButton(routeLink('category', { id: 'immigration', section: 'questions' }), `🛂 ${escapeHtml(Data.getCategory('immigration').title.en)}`)}
       </div>

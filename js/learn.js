@@ -91,6 +91,7 @@ const LearnPage = {
 
   showFinished() {
     Progress.recordActivity();
+    Plan.completeStepFromParams(this.params);
     const source = Data.getSourceParams(this.params);
     Router.render(`
       <section class="result-card">
@@ -98,6 +99,7 @@ const LearnPage = {
         <h2 class="result-title">${label('done')}</h2>
         <p class="result-text">${this.items.length} ${label('cards')}</p>
         <div class="button-stack">
+          ${Plan.backToDayButton(this.params)}
           ${linkButton(routeLink('quiz', { ...source, mode: 'read' }), `👀 ${label('readAndChoose')}`, 'button-primary')}
           ${linkButton(routeLink('quiz', { ...source, mode: 'listen' }), `👂 ${label('listenAndChoose')}`)}
           <button type="button" class="button" id="learn-again">🔁 ${label('tryAgain')}</button>
