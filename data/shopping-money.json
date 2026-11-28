@@ -1,0 +1,619 @@
+{
+  "id": "shopping-money",
+  "emoji": "🛍️",
+  "image": "",
+  "title": {
+    "en": "Shopping & money",
+    "ur": "خریداری اور پیسے",
+    "nl": "Winkelen en geld"
+  },
+  "words": [
+    {
+      "id": "shop",
+      "emoji": "🏪",
+      "en": "shop",
+      "ur": "دکان",
+      "nl": "winkel",
+      "image": ""
+    },
+    {
+      "id": "supermarket",
+      "emoji": "🛒",
+      "en": "supermarket",
+      "ur": "سپر مارکیٹ",
+      "nl": "supermarkt",
+      "image": ""
+    },
+    {
+      "id": "market",
+      "emoji": "🏬",
+      "en": "market",
+      "ur": "بازار",
+      "nl": "markt",
+      "image": ""
+    },
+    {
+      "id": "euro",
+      "emoji": "💶",
+      "en": "euro",
+      "ur": "یورو",
+      "nl": "euro",
+      "image": ""
+    },
+    {
+      "id": "cent-coins",
+      "emoji": "🪙",
+      "en": "cent, coins",
+      "ur": "سینٹ، سکے",
+      "nl": "cent, munten",
+      "image": ""
+    },
+    {
+      "id": "cash",
+      "emoji": "💵",
+      "en": "cash",
+      "ur": "نقد",
+      "nl": "contant",
+      "image": ""
+    },
+    {
+      "id": "card",
+      "emoji": "💳",
+      "en": "card",
+      "ur": "کارڈ",
+      "nl": "pinpas, kaart",
+      "image": ""
+    },
+    {
+      "id": "cash-machine-atm",
+      "emoji": "🏧",
+      "en": "cash machine (ATM)",
+      "ur": "اے ٹی ایم",
+      "nl": "geldautomaat (pinautomaat)",
+      "image": ""
+    },
+    {
+      "id": "price",
+      "emoji": "🏷️",
+      "en": "price",
+      "ur": "قیمت",
+      "nl": "prijs",
+      "image": ""
+    },
+    {
+      "id": "expensive",
+      "emoji": "💸",
+      "en": "expensive",
+      "ur": "مہنگا",
+      "nl": "duur",
+      "image": ""
+    },
+    {
+      "id": "cheap",
+      "emoji": "👛",
+      "en": "cheap",
+      "ur": "سستا",
+      "nl": "goedkoop",
+      "image": ""
+    },
+    {
+      "id": "sale-discount",
+      "emoji": "🔖",
+      "en": "sale, discount",
+      "ur": "سیل، رعایت",
+      "nl": "uitverkoop, korting",
+      "image": ""
+    },
+    {
+      "id": "receipt",
+      "emoji": "🧾",
+      "en": "receipt",
+      "ur": "رسید",
+      "nl": "bon, kassabon",
+      "image": ""
+    },
+    {
+      "id": "bag",
+      "emoji": "🛍️",
+      "en": "bag",
+      "ur": "تھیلا",
+      "nl": "tas",
+      "image": ""
+    },
+    {
+      "id": "size",
+      "emoji": "📏",
+      "en": "size",
+      "ur": "سائز",
+      "nl": "maat",
+      "image": ""
+    },
+    {
+      "id": "big-large",
+      "emoji": "🔼",
+      "en": "big, large",
+      "ur": "بڑا",
+      "nl": "groot",
+      "image": ""
+    },
+    {
+      "id": "small",
+      "emoji": "🔽",
+      "en": "small",
+      "ur": "چھوٹا",
+      "nl": "klein",
+      "image": ""
+    },
+    {
+      "id": "clothes",
+      "emoji": "👕",
+      "en": "clothes",
+      "ur": "کپڑے",
+      "nl": "kleren",
+      "image": ""
+    },
+    {
+      "id": "coat",
+      "emoji": "🧥",
+      "en": "coat",
+      "ur": "کوٹ",
+      "nl": "jas",
+      "image": ""
+    },
+    {
+      "id": "shoes",
+      "emoji": "👟",
+      "en": "shoes",
+      "ur": "جوتے",
+      "nl": "schoenen",
+      "image": ""
+    },
+    {
+      "id": "fitting-room",
+      "emoji": "🚪",
+      "en": "fitting room",
+      "ur": "کپڑے پہن کر دیکھنے کا کمرہ",
+      "nl": "paskamer",
+      "image": ""
+    },
+    {
+      "id": "money-exchange",
+      "emoji": "💱",
+      "en": "money exchange",
+      "ur": "پیسے بدلنے کی جگہ",
+      "nl": "geldwissel",
+      "image": ""
+    },
+    {
+      "id": "open-closed",
+      "emoji": "🕘",
+      "en": "open / closed",
+      "ur": "کھلا / بند",
+      "nl": "open / gesloten",
+      "image": ""
+    },
+    {
+      "id": "change-money-back",
+      "emoji": "🧮",
+      "en": "change (money back)",
+      "ur": "بقایا پیسے",
+      "nl": "wisselgeld",
+      "image": ""
+    }
+  ],
+  "phrases": [
+    {
+      "id": "how-much-is-this",
+      "emoji": "💶",
+      "en": "How much is this?",
+      "ur": "یہ کتنے کا ہے؟",
+      "nl": "Hoeveel kost dit?",
+      "image": ""
+    },
+    {
+      "id": "that-is-too-expensive",
+      "emoji": "💸",
+      "en": "That is too expensive.",
+      "ur": "یہ بہت مہنگا ہے۔",
+      "nl": "Dat is te duur.",
+      "image": ""
+    },
+    {
+      "id": "can-i-try-this-on",
+      "emoji": "👕",
+      "en": "Can I try this on?",
+      "ur": "کیا میں یہ پہن کر دیکھ {سکتا/سکتی} ہوں؟",
+      "nl": "Mag ik dit passen?",
+      "image": ""
+    },
+    {
+      "id": "do-you-have-a-bigger-size",
+      "emoji": "📏",
+      "en": "Do you have a bigger size?",
+      "ur": "کیا آپ کے پاس بڑا سائز ہے؟",
+      "nl": "Heeft u een grotere maat?",
+      "image": ""
+    },
+    {
+      "id": "do-you-have-a-smaller-size",
+      "emoji": "📏",
+      "en": "Do you have a smaller size?",
+      "ur": "کیا آپ کے پاس چھوٹا سائز ہے؟",
+      "nl": "Heeft u een kleinere maat?",
+      "image": ""
+    },
+    {
+      "id": "do-you-have-this-in-another",
+      "emoji": "🎨",
+      "en": "Do you have this in another colour?",
+      "ur": "کیا یہ کسی اور رنگ میں ہے؟",
+      "nl": "Heeft u dit in een andere kleur?",
+      "image": ""
+    },
+    {
+      "id": "i-am-just-looking-thank-you",
+      "emoji": "👀",
+      "en": "I am just looking, thank you.",
+      "ur": "میں صرف دیکھ {رہا/رہی} ہوں، شکریہ۔",
+      "nl": "Ik kijk alleen even, dank u.",
+      "image": ""
+    },
+    {
+      "id": "i-will-take-this-one",
+      "emoji": "🛍️",
+      "en": "I will take this one.",
+      "ur": "میں یہ {لوں گا/لوں گی}۔",
+      "nl": "Ik neem deze.",
+      "image": ""
+    },
+    {
+      "id": "where-can-i-find-rice",
+      "emoji": "❓",
+      "en": "Where can I find rice?",
+      "ur": "چاول کہاں ملیں گے؟",
+      "nl": "Waar kan ik rijst vinden?",
+      "image": ""
+    },
+    {
+      "id": "where-is-the-milk",
+      "emoji": "❓",
+      "en": "Where is the milk?",
+      "ur": "دودھ کہاں ہے؟",
+      "nl": "Waar is de melk?",
+      "image": ""
+    },
+    {
+      "id": "do-you-sell-halal-meat",
+      "emoji": "🥩",
+      "en": "Do you sell halal meat?",
+      "ur": "کیا آپ حلال گوشت بیچتے ہیں؟",
+      "nl": "Verkoopt u halal vlees?",
+      "image": ""
+    },
+    {
+      "id": "can-i-pay-by-card",
+      "emoji": "💳",
+      "en": "Can I pay by card?",
+      "ur": "کیا میں کارڈ سے ادائیگی کر {سکتا/سکتی} ہوں؟",
+      "nl": "Kan ik met de kaart betalen?",
+      "image": ""
+    },
+    {
+      "id": "can-i-pay-in-cash",
+      "emoji": "💵",
+      "en": "Can I pay in cash?",
+      "ur": "کیا میں نقد ادائیگی کر {سکتا/سکتی} ہوں؟",
+      "nl": "Kan ik contant betalen?",
+      "image": ""
+    },
+    {
+      "id": "can-i-have-a-receipt-please",
+      "emoji": "🧾",
+      "en": "Can I have a receipt, please?",
+      "ur": "کیا مجھے رسید مل سکتی ہے؟",
+      "nl": "Mag ik een bon, alstublieft?",
+      "image": ""
+    },
+    {
+      "id": "can-i-have-a-bag-please",
+      "emoji": "🛍️",
+      "en": "Can I have a bag, please?",
+      "ur": "کیا مجھے ایک تھیلا مل سکتا ہے؟",
+      "nl": "Mag ik een tas, alstublieft?",
+      "image": ""
+    },
+    {
+      "id": "where-is-a-cash-machine",
+      "emoji": "🏧",
+      "en": "Where is a cash machine?",
+      "ur": "اے ٹی ایم کہاں ہے؟",
+      "nl": "Waar is een geldautomaat?",
+      "image": ""
+    },
+    {
+      "id": "where-can-i-change-money",
+      "emoji": "💱",
+      "en": "Where can I change money?",
+      "ur": "پیسے کہاں بدل سکتے ہیں؟",
+      "nl": "Waar kan ik geld wisselen?",
+      "image": ""
+    },
+    {
+      "id": "can-i-return-this",
+      "emoji": "🔄",
+      "en": "Can I return this?",
+      "ur": "کیا میں یہ واپس کر {سکتا/سکتی} ہوں؟",
+      "nl": "Kan ik dit terugbrengen?",
+      "image": ""
+    },
+    {
+      "id": "what-time-do-you-close",
+      "emoji": "🕘",
+      "en": "What time do you close?",
+      "ur": "آپ کتنے بجے بند کرتے ہیں؟",
+      "nl": "Hoe laat gaat u dicht?",
+      "image": ""
+    },
+    {
+      "id": "is-this-on-sale",
+      "emoji": "🔖",
+      "en": "Is this on sale?",
+      "ur": "کیا اس پر رعایت ہے؟",
+      "nl": "Is dit in de aanbieding?",
+      "image": ""
+    },
+    {
+      "id": "it-is-a-gift",
+      "emoji": "🎁",
+      "en": "It is a gift.",
+      "ur": "یہ تحفہ ہے۔",
+      "nl": "Het is een cadeau.",
+      "image": ""
+    },
+    {
+      "id": "can-you-write-down-the-price",
+      "emoji": "✍️",
+      "en": "Can you write down the price?",
+      "ur": "کیا آپ قیمت لکھ کر دکھا سکتے ہیں؟",
+      "nl": "Kunt u de prijs opschrijven?",
+      "image": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "can-i-help-you",
+      "emoji": "🙋",
+      "en": "Can I help you?",
+      "ur": "کیا میں آپ کی مدد کر سکتا ہوں؟",
+      "nl": "Kan ik u helpen?",
+      "image": "",
+      "answers": [
+        {
+          "en": "I am just looking, thank you.",
+          "ur": "میں صرف دیکھ {رہا/رہی} ہوں، شکریہ۔",
+          "nl": "Ik kijk alleen even, dank u."
+        },
+        {
+          "en": "Yes, please. I am looking for a coat.",
+          "ur": "جی ہاں۔ مجھے ایک کوٹ چاہیے۔",
+          "nl": "Ja, graag. Ik zoek een jas."
+        },
+        {
+          "en": "Yes. Where is the rice?",
+          "ur": "جی ہاں۔ چاول کہاں ہیں؟",
+          "nl": "Ja. Waar is de rijst?"
+        }
+      ]
+    },
+    {
+      "id": "what-size-are-you",
+      "emoji": "📏",
+      "en": "What size are you?",
+      "ur": "آپ کا سائز کیا ہے؟",
+      "nl": "Welke maat heeft u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Medium, I think.",
+          "ur": "میرا خیال ہے میڈیم۔",
+          "nl": "Medium, denk ik."
+        },
+        {
+          "en": "Large, please.",
+          "ur": "لارج، مہربانی۔",
+          "nl": "Large, alstublieft."
+        },
+        {
+          "en": "I don't know. Can I try it on?",
+          "ur": "مجھے نہیں معلوم۔ کیا میں پہن کر دیکھ {سکتا/سکتی} ہوں؟",
+          "nl": "Ik weet het niet. Mag ik het passen?"
+        }
+      ]
+    },
+    {
+      "id": "does-it-fit",
+      "emoji": "👕",
+      "en": "Does it fit?",
+      "ur": "کیا یہ پورا آیا؟",
+      "nl": "Past het?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, it fits well.",
+          "ur": "جی ہاں، ٹھیک پورا ہے۔",
+          "nl": "Ja, het past goed."
+        },
+        {
+          "en": "No, it is too small.",
+          "ur": "نہیں، یہ بہت چھوٹا ہے۔",
+          "nl": "Nee, het is te klein."
+        },
+        {
+          "en": "No, it is too big.",
+          "ur": "نہیں، یہ بہت بڑا ہے۔",
+          "nl": "Nee, het is te groot."
+        }
+      ]
+    },
+    {
+      "id": "do-you-need-a-bag",
+      "emoji": "🛍️",
+      "en": "Do you need a bag?",
+      "ur": "کیا آپ کو تھیلا چاہیے؟",
+      "nl": "Heeft u een tas nodig?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, please.",
+          "ur": "جی ہاں، مہربانی۔",
+          "nl": "Ja, graag."
+        },
+        {
+          "en": "No, thank you. I have a bag.",
+          "ur": "نہیں، شکریہ۔ میرے پاس تھیلا ہے۔",
+          "nl": "Nee, dank u. Ik heb een tas."
+        }
+      ]
+    },
+    {
+      "id": "card-or-cash",
+      "emoji": "💳",
+      "en": "Card or cash?",
+      "ur": "کارڈ یا نقد؟",
+      "nl": "Pinnen of contant?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Card, please.",
+          "ur": "کارڈ، مہربانی۔",
+          "nl": "Pinnen, alstublieft."
+        },
+        {
+          "en": "Cash.",
+          "ur": "نقد۔",
+          "nl": "Contant."
+        }
+      ]
+    },
+    {
+      "id": "do-you-want-the-receipt",
+      "emoji": "🧾",
+      "en": "Do you want the receipt?",
+      "ur": "کیا آپ کو رسید چاہیے؟",
+      "nl": "Wilt u de bon?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, please.",
+          "ur": "جی ہاں، مہربانی۔",
+          "nl": "Ja, graag."
+        },
+        {
+          "en": "No, thank you.",
+          "ur": "نہیں، شکریہ۔",
+          "nl": "Nee, dank u."
+        }
+      ]
+    },
+    {
+      "id": "do-you-have-a-store-card",
+      "emoji": "🎫",
+      "en": "Do you have a store card?",
+      "ur": "کیا آپ کے پاس ہماری دکان کا کارڈ ہے؟",
+      "nl": "Heeft u een klantenkaart?",
+      "image": "",
+      "answers": [
+        {
+          "en": "No, I don't.",
+          "ur": "نہیں، میرے پاس نہیں ہے۔",
+          "nl": "Nee, die heb ik niet."
+        },
+        {
+          "en": "What is that?",
+          "ur": "یہ کیا ہوتا ہے؟",
+          "nl": "Wat is dat?"
+        }
+      ]
+    },
+    {
+      "id": "that-is-12-euros-50-please",
+      "emoji": "💶",
+      "en": "That is 12 euros 50, please.",
+      "ur": "ساڑھے بارہ یورو ہو گئے۔",
+      "nl": "Dat is 12 euro 50, alstublieft.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Here you are.",
+          "ur": "یہ لیجیے۔",
+          "nl": "Alstublieft."
+        },
+        {
+          "en": "Sorry, how much? Can you write it down?",
+          "ur": "معاف کیجیے، کتنے؟ کیا آپ لکھ کر دکھا سکتے ہیں؟",
+          "nl": "Sorry, hoeveel? Kunt u het opschrijven?"
+        }
+      ]
+    },
+    {
+      "id": "please-enter-your-pin",
+      "emoji": "🔢",
+      "en": "Please enter your PIN.",
+      "ur": "برائے مہربانی اپنا پن کوڈ درج کریں۔",
+      "nl": "Toets uw pincode in, alstublieft.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Okay.",
+          "ur": "ٹھیک ہے۔",
+          "nl": "Oké."
+        },
+        {
+          "en": "It is not working.",
+          "ur": "یہ کام نہیں کر رہا۔",
+          "nl": "Het werkt niet."
+        }
+      ]
+    },
+    {
+      "id": "you-can-pay-with-contactless",
+      "emoji": "📲",
+      "en": "You can pay with contactless.",
+      "ur": "آپ کارڈ چھو کر ادائیگی کر سکتے ہیں۔",
+      "nl": "U kunt contactloos betalen.",
+      "image": "",
+      "answers": [
+        {
+          "en": "Okay, thank you.",
+          "ur": "ٹھیک ہے، شکریہ۔",
+          "nl": "Oké, dank u."
+        },
+        {
+          "en": "How? Can you show me?",
+          "ur": "کیسے؟ کیا آپ دکھا سکتے ہیں؟",
+          "nl": "Hoe? Kunt u het laten zien?"
+        }
+      ]
+    },
+    {
+      "id": "anything-else",
+      "emoji": "➕",
+      "en": "Anything else?",
+      "ur": "کچھ اور؟",
+      "nl": "Verder nog iets?",
+      "image": "",
+      "answers": [
+        {
+          "en": "No, that's all, thank you.",
+          "ur": "نہیں، بس یہی، شکریہ۔",
+          "nl": "Nee, dat is alles, dank u."
+        },
+        {
+          "en": "Yes, this one too.",
+          "ur": "جی ہاں، یہ بھی۔",
+          "nl": "Ja, deze ook."
+        }
+      ]
+    }
+  ]
+}
