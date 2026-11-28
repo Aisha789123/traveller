@@ -1,0 +1,1180 @@
+{
+  "id": "basics",
+  "emoji": "👋",
+  "image": "",
+  "title": {
+    "en": "Basics & polite words",
+    "ur": "بنیادی اور شائستہ الفاظ",
+    "nl": "Basis en beleefde woorden"
+  },
+  "groups": {
+    "polite": {
+      "en": "Polite words",
+      "ur": "شائستہ الفاظ"
+    },
+    "numbers": {
+      "en": "Numbers",
+      "ur": "گنتی"
+    },
+    "days": {
+      "en": "Days",
+      "ur": "دن"
+    },
+    "months": {
+      "en": "Months",
+      "ur": "مہینے"
+    },
+    "time": {
+      "en": "Time",
+      "ur": "وقت"
+    }
+  },
+  "words": [
+    {
+      "id": "hello",
+      "emoji": "👋",
+      "en": "hello",
+      "ur": "ہیلو، السلام علیکم",
+      "nl": "hallo",
+      "image": "",
+      "group": "polite"
+    },
+    {
+      "id": "hi",
+      "emoji": "👋",
+      "en": "hi",
+      "ur": "ہائے، سلام",
+      "nl": "hoi",
+      "image": "",
+      "group": "polite"
+    },
+    {
+      "id": "goodbye",
+      "emoji": "🙋",
+      "en": "goodbye",
+      "ur": "خدا حافظ، اللہ حافظ",
+      "nl": "tot ziens",
+      "image": "",
+      "group": "polite"
+    },
+    {
+      "id": "please",
+      "emoji": "🙏",
+      "en": "please",
+      "ur": "برائے مہربانی",
+      "nl": "alstublieft",
+      "image": "",
+      "group": "polite"
+    },
+    {
+      "id": "thank-you",
+      "emoji": "🤗",
+      "en": "thank you",
+      "ur": "شکریہ",
+      "nl": "dank u wel",
+      "image": "",
+      "group": "polite"
+    },
+    {
+      "id": "sorry",
+      "emoji": "😔",
+      "en": "sorry",
+      "ur": "معاف کیجیے، معذرت",
+      "nl": "sorry",
+      "image": "",
+      "group": "polite"
+    },
+    {
+      "id": "excuse-me",
+      "emoji": "🙋",
+      "en": "excuse me",
+      "ur": "سنیے، معاف کیجیے",
+      "nl": "pardon",
+      "image": "",
+      "group": "polite"
+    },
+    {
+      "id": "yes",
+      "emoji": "✅",
+      "en": "yes",
+      "ur": "جی ہاں",
+      "nl": "ja",
+      "image": "",
+      "group": "polite"
+    },
+    {
+      "id": "no",
+      "emoji": "❌",
+      "en": "no",
+      "ur": "نہیں",
+      "nl": "nee",
+      "image": "",
+      "group": "polite"
+    },
+    {
+      "id": "okay",
+      "emoji": "👌",
+      "en": "okay",
+      "ur": "ٹھیک ہے",
+      "nl": "oké",
+      "image": "",
+      "group": "polite"
+    },
+    {
+      "id": "good-morning",
+      "emoji": "🌅",
+      "en": "good morning",
+      "ur": "صبح بخیر",
+      "nl": "goedemorgen",
+      "image": "",
+      "group": "polite"
+    },
+    {
+      "id": "good-afternoon",
+      "emoji": "☀️",
+      "en": "good afternoon",
+      "ur": "سہ پہر بخیر",
+      "nl": "goedemiddag",
+      "image": "",
+      "group": "polite"
+    },
+    {
+      "id": "good-evening",
+      "emoji": "🌇",
+      "en": "good evening",
+      "ur": "شام بخیر",
+      "nl": "goedenavond",
+      "image": "",
+      "group": "polite"
+    },
+    {
+      "id": "good-night",
+      "emoji": "🌙",
+      "en": "good night",
+      "ur": "شب بخیر",
+      "nl": "goedenacht",
+      "image": "",
+      "group": "polite"
+    },
+    {
+      "id": "welcome",
+      "emoji": "🤝",
+      "en": "welcome",
+      "ur": "خوش آمدید",
+      "nl": "welkom",
+      "image": "",
+      "group": "polite"
+    },
+    {
+      "id": "youre-welcome",
+      "emoji": "🙂",
+      "en": "You're welcome.",
+      "ur": "کوئی بات نہیں۔",
+      "nl": "Graag gedaan.",
+      "image": "",
+      "group": "polite"
+    },
+    {
+      "id": "zero",
+      "emoji": "0️⃣",
+      "en": "zero",
+      "ur": "صفر (0)",
+      "nl": "nul",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "one",
+      "emoji": "1️⃣",
+      "en": "one",
+      "ur": "ایک (1)",
+      "nl": "een",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "two",
+      "emoji": "2️⃣",
+      "en": "two",
+      "ur": "دو (2)",
+      "nl": "twee",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "three",
+      "emoji": "3️⃣",
+      "en": "three",
+      "ur": "تین (3)",
+      "nl": "drie",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "four",
+      "emoji": "4️⃣",
+      "en": "four",
+      "ur": "چار (4)",
+      "nl": "vier",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "five",
+      "emoji": "5️⃣",
+      "en": "five",
+      "ur": "پانچ (5)",
+      "nl": "vijf",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "six",
+      "emoji": "6️⃣",
+      "en": "six",
+      "ur": "چھ (6)",
+      "nl": "zes",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "seven",
+      "emoji": "7️⃣",
+      "en": "seven",
+      "ur": "سات (7)",
+      "nl": "zeven",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "eight",
+      "emoji": "8️⃣",
+      "en": "eight",
+      "ur": "آٹھ (8)",
+      "nl": "acht",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "nine",
+      "emoji": "9️⃣",
+      "en": "nine",
+      "ur": "نو (9)",
+      "nl": "negen",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "ten",
+      "emoji": "🔟",
+      "en": "ten",
+      "ur": "دس (10)",
+      "nl": "tien",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "eleven",
+      "emoji": "🔢",
+      "en": "eleven",
+      "ur": "گیارہ (11)",
+      "nl": "elf",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "twelve",
+      "emoji": "🔢",
+      "en": "twelve",
+      "ur": "بارہ (12)",
+      "nl": "twaalf",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "thirteen",
+      "emoji": "🔢",
+      "en": "thirteen",
+      "ur": "تیرہ (13)",
+      "nl": "dertien",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "fourteen",
+      "emoji": "🔢",
+      "en": "fourteen",
+      "ur": "چودہ (14)",
+      "nl": "veertien",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "fifteen",
+      "emoji": "🔢",
+      "en": "fifteen",
+      "ur": "پندرہ (15)",
+      "nl": "vijftien",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "sixteen",
+      "emoji": "🔢",
+      "en": "sixteen",
+      "ur": "سولہ (16)",
+      "nl": "zestien",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "seventeen",
+      "emoji": "🔢",
+      "en": "seventeen",
+      "ur": "سترہ (17)",
+      "nl": "zeventien",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "eighteen",
+      "emoji": "🔢",
+      "en": "eighteen",
+      "ur": "اٹھارہ (18)",
+      "nl": "achttien",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "nineteen",
+      "emoji": "🔢",
+      "en": "nineteen",
+      "ur": "انیس (19)",
+      "nl": "negentien",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "twenty",
+      "emoji": "🔢",
+      "en": "twenty",
+      "ur": "بیس (20)",
+      "nl": "twintig",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "twenty-one",
+      "emoji": "🔢",
+      "en": "twenty-one",
+      "ur": "اکیس (21)",
+      "nl": "eenentwintig",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "thirty",
+      "emoji": "🔢",
+      "en": "thirty",
+      "ur": "تیس (30)",
+      "nl": "dertig",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "forty",
+      "emoji": "🔢",
+      "en": "forty",
+      "ur": "چالیس (40)",
+      "nl": "veertig",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "fifty",
+      "emoji": "🔢",
+      "en": "fifty",
+      "ur": "پچاس (50)",
+      "nl": "vijftig",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "sixty",
+      "emoji": "🔢",
+      "en": "sixty",
+      "ur": "ساٹھ (60)",
+      "nl": "zestig",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "seventy",
+      "emoji": "🔢",
+      "en": "seventy",
+      "ur": "ستر (70)",
+      "nl": "zeventig",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "eighty",
+      "emoji": "🔢",
+      "en": "eighty",
+      "ur": "اسی (80)",
+      "nl": "tachtig",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "ninety",
+      "emoji": "🔢",
+      "en": "ninety",
+      "ur": "نوے (90)",
+      "nl": "negentig",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "one-hundred",
+      "emoji": "💯",
+      "en": "one hundred",
+      "ur": "سو (100)",
+      "nl": "honderd",
+      "image": "",
+      "group": "numbers"
+    },
+    {
+      "id": "monday",
+      "emoji": "📅",
+      "en": "Monday",
+      "ur": "پیر",
+      "nl": "maandag",
+      "image": "",
+      "group": "days"
+    },
+    {
+      "id": "tuesday",
+      "emoji": "📅",
+      "en": "Tuesday",
+      "ur": "منگل",
+      "nl": "dinsdag",
+      "image": "",
+      "group": "days"
+    },
+    {
+      "id": "wednesday",
+      "emoji": "📅",
+      "en": "Wednesday",
+      "ur": "بدھ",
+      "nl": "woensdag",
+      "image": "",
+      "group": "days"
+    },
+    {
+      "id": "thursday",
+      "emoji": "📅",
+      "en": "Thursday",
+      "ur": "جمعرات",
+      "nl": "donderdag",
+      "image": "",
+      "group": "days"
+    },
+    {
+      "id": "friday",
+      "emoji": "📅",
+      "en": "Friday",
+      "ur": "جمعہ",
+      "nl": "vrijdag",
+      "image": "",
+      "group": "days"
+    },
+    {
+      "id": "saturday",
+      "emoji": "📅",
+      "en": "Saturday",
+      "ur": "ہفتہ",
+      "nl": "zaterdag",
+      "image": "",
+      "group": "days"
+    },
+    {
+      "id": "sunday",
+      "emoji": "📅",
+      "en": "Sunday",
+      "ur": "اتوار",
+      "nl": "zondag",
+      "image": "",
+      "group": "days"
+    },
+    {
+      "id": "january",
+      "emoji": "❄️",
+      "en": "January",
+      "ur": "جنوری",
+      "nl": "januari",
+      "image": "",
+      "group": "months"
+    },
+    {
+      "id": "february",
+      "emoji": "❄️",
+      "en": "February",
+      "ur": "فروری",
+      "nl": "februari",
+      "image": "",
+      "group": "months"
+    },
+    {
+      "id": "march",
+      "emoji": "🌱",
+      "en": "March",
+      "ur": "مارچ",
+      "nl": "maart",
+      "image": "",
+      "group": "months"
+    },
+    {
+      "id": "april",
+      "emoji": "🌷",
+      "en": "April",
+      "ur": "اپریل",
+      "nl": "april",
+      "image": "",
+      "group": "months"
+    },
+    {
+      "id": "may",
+      "emoji": "🌸",
+      "en": "May",
+      "ur": "مئی",
+      "nl": "mei",
+      "image": "",
+      "group": "months"
+    },
+    {
+      "id": "june",
+      "emoji": "☀️",
+      "en": "June",
+      "ur": "جون",
+      "nl": "juni",
+      "image": "",
+      "group": "months"
+    },
+    {
+      "id": "july",
+      "emoji": "🏖️",
+      "en": "July",
+      "ur": "جولائی",
+      "nl": "juli",
+      "image": "",
+      "group": "months"
+    },
+    {
+      "id": "august",
+      "emoji": "🌻",
+      "en": "August",
+      "ur": "اگست",
+      "nl": "augustus",
+      "image": "",
+      "group": "months"
+    },
+    {
+      "id": "september",
+      "emoji": "🍂",
+      "en": "September",
+      "ur": "ستمبر",
+      "nl": "september",
+      "image": "",
+      "group": "months"
+    },
+    {
+      "id": "october",
+      "emoji": "🍁",
+      "en": "October",
+      "ur": "اکتوبر",
+      "nl": "oktober",
+      "image": "",
+      "group": "months"
+    },
+    {
+      "id": "november",
+      "emoji": "🌧️",
+      "en": "November",
+      "ur": "نومبر",
+      "nl": "november",
+      "image": "",
+      "group": "months"
+    },
+    {
+      "id": "december",
+      "emoji": "⛄",
+      "en": "December",
+      "ur": "دسمبر",
+      "nl": "december",
+      "image": "",
+      "group": "months"
+    },
+    {
+      "id": "today",
+      "emoji": "📆",
+      "en": "today",
+      "ur": "آج",
+      "nl": "vandaag",
+      "image": "",
+      "group": "time"
+    },
+    {
+      "id": "tomorrow",
+      "emoji": "➡️",
+      "en": "tomorrow",
+      "ur": "آنے والا کل",
+      "nl": "morgen",
+      "image": "",
+      "group": "time"
+    },
+    {
+      "id": "yesterday",
+      "emoji": "⬅️",
+      "en": "yesterday",
+      "ur": "گزرا ہوا کل",
+      "nl": "gisteren",
+      "image": "",
+      "group": "time"
+    },
+    {
+      "id": "now",
+      "emoji": "⏱️",
+      "en": "now",
+      "ur": "ابھی",
+      "nl": "nu",
+      "image": "",
+      "group": "time"
+    },
+    {
+      "id": "later",
+      "emoji": "⏳",
+      "en": "later",
+      "ur": "بعد میں",
+      "nl": "later",
+      "image": "",
+      "group": "time"
+    },
+    {
+      "id": "morning",
+      "emoji": "🌅",
+      "en": "morning",
+      "ur": "صبح",
+      "nl": "ochtend",
+      "image": "",
+      "group": "time"
+    },
+    {
+      "id": "afternoon",
+      "emoji": "🌞",
+      "en": "afternoon",
+      "ur": "دوپہر، سہ پہر",
+      "nl": "middag",
+      "image": "",
+      "group": "time"
+    },
+    {
+      "id": "evening",
+      "emoji": "🌆",
+      "en": "evening",
+      "ur": "شام",
+      "nl": "avond",
+      "image": "",
+      "group": "time"
+    },
+    {
+      "id": "night",
+      "emoji": "🌙",
+      "en": "night",
+      "ur": "رات",
+      "nl": "nacht",
+      "image": "",
+      "group": "time"
+    },
+    {
+      "id": "hour",
+      "emoji": "🕐",
+      "en": "hour",
+      "ur": "گھنٹہ",
+      "nl": "uur",
+      "image": "",
+      "group": "time"
+    },
+    {
+      "id": "minute",
+      "emoji": "⏲️",
+      "en": "minute",
+      "ur": "منٹ",
+      "nl": "minuut",
+      "image": "",
+      "group": "time"
+    },
+    {
+      "id": "week",
+      "emoji": "🗓️",
+      "en": "week",
+      "ur": "ہفتہ (سات دن)",
+      "nl": "week",
+      "image": "",
+      "group": "time"
+    },
+    {
+      "id": "month",
+      "emoji": "🗓️",
+      "en": "month",
+      "ur": "مہینہ",
+      "nl": "maand",
+      "image": "",
+      "group": "time"
+    },
+    {
+      "id": "year",
+      "emoji": "📅",
+      "en": "year",
+      "ur": "سال",
+      "nl": "jaar",
+      "image": "",
+      "group": "time"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "i-dont-understand",
+      "emoji": "🤷",
+      "en": "I don't understand.",
+      "ur": "مجھے سمجھ نہیں آئی۔",
+      "nl": "Ik begrijp het niet.",
+      "image": ""
+    },
+    {
+      "id": "can-you-repeat-that-please",
+      "emoji": "🔁",
+      "en": "Can you repeat that, please?",
+      "ur": "کیا آپ دوبارہ کہہ سکتے ہیں؟",
+      "nl": "Kunt u dat herhalen, alstublieft?",
+      "image": ""
+    },
+    {
+      "id": "please-speak-slowly",
+      "emoji": "🐢",
+      "en": "Please speak slowly.",
+      "ur": "برائے مہربانی آہستہ بولیں۔",
+      "nl": "Wilt u langzaam praten, alstublieft?",
+      "image": ""
+    },
+    {
+      "id": "do-you-speak-urdu",
+      "emoji": "🗣️",
+      "en": "Do you speak Urdu?",
+      "ur": "کیا آپ اردو بولتے ہیں؟",
+      "nl": "Spreekt u Urdu?",
+      "image": ""
+    },
+    {
+      "id": "do-you-speak-hindi",
+      "emoji": "🗣️",
+      "en": "Do you speak Hindi?",
+      "ur": "کیا آپ ہندی بولتے ہیں؟",
+      "nl": "Spreekt u Hindi?",
+      "image": ""
+    },
+    {
+      "id": "i-speak-a-little-english",
+      "emoji": "🗣️",
+      "en": "I speak a little English.",
+      "ur": "میں تھوڑی سی انگریزی {بولتا/بولتی} ہوں۔",
+      "nl": "Ik spreek een beetje Engels.",
+      "image": ""
+    },
+    {
+      "id": "sorry-my-english-is-not-good",
+      "emoji": "😔",
+      "en": "Sorry, my English is not good.",
+      "ur": "معاف کیجیے، میری انگریزی اچھی نہیں ہے۔",
+      "nl": "Sorry, mijn Engels is niet goed.",
+      "image": ""
+    },
+    {
+      "id": "what-does-this-mean",
+      "emoji": "❓",
+      "en": "What does this mean?",
+      "ur": "اس کا کیا مطلب ہے؟",
+      "nl": "Wat betekent dit?",
+      "image": ""
+    },
+    {
+      "id": "can-you-write-it-down-please",
+      "emoji": "✍️",
+      "en": "Can you write it down, please?",
+      "ur": "کیا آپ یہ لکھ کر دے سکتے ہیں؟",
+      "nl": "Kunt u het opschrijven, alstublieft?",
+      "image": ""
+    },
+    {
+      "id": "please-show-me",
+      "emoji": "👉",
+      "en": "Please show me.",
+      "ur": "برائے مہربانی مجھے دکھائیں۔",
+      "nl": "Kunt u het mij laten zien?",
+      "image": ""
+    },
+    {
+      "id": "can-you-help-me-please",
+      "emoji": "🆘",
+      "en": "Can you help me, please?",
+      "ur": "کیا آپ میری مدد کر سکتے ہیں؟",
+      "nl": "Kunt u mij helpen, alstublieft?",
+      "image": ""
+    },
+    {
+      "id": "thank-you-very-much",
+      "emoji": "🤗",
+      "en": "Thank you very much.",
+      "ur": "بہت بہت شکریہ۔",
+      "nl": "Dank u wel.",
+      "image": ""
+    },
+    {
+      "id": "yes-please",
+      "emoji": "🙂",
+      "en": "Yes, please.",
+      "ur": "جی ہاں، مہربانی۔",
+      "nl": "Ja, graag.",
+      "image": ""
+    },
+    {
+      "id": "no-thank-you",
+      "emoji": "🙅",
+      "en": "No, thank you.",
+      "ur": "نہیں، شکریہ۔",
+      "nl": "Nee, dank u.",
+      "image": ""
+    },
+    {
+      "id": "okay-i-understand",
+      "emoji": "👌",
+      "en": "Okay, I understand.",
+      "ur": "ٹھیک ہے، میں سمجھ {گیا/گئی}۔",
+      "nl": "Oké, ik begrijp het.",
+      "image": ""
+    },
+    {
+      "id": "i-dont-know",
+      "emoji": "🤔",
+      "en": "I don't know.",
+      "ur": "مجھے نہیں معلوم۔",
+      "nl": "Ik weet het niet.",
+      "image": ""
+    },
+    {
+      "id": "one-moment-please",
+      "emoji": "⏳",
+      "en": "One moment, please.",
+      "ur": "ایک منٹ، برائے مہربانی۔",
+      "nl": "Een moment, alstublieft.",
+      "image": ""
+    },
+    {
+      "id": "what-time-is-it",
+      "emoji": "🕒",
+      "en": "What time is it?",
+      "ur": "کیا وقت ہوا ہے؟",
+      "nl": "Hoe laat is het?",
+      "image": ""
+    },
+    {
+      "id": "it-is-three-oclock",
+      "emoji": "🕒",
+      "en": "It is three o'clock.",
+      "ur": "تین بجے ہیں۔",
+      "nl": "Het is drie uur.",
+      "image": ""
+    },
+    {
+      "id": "it-is-half-past-nine",
+      "emoji": "🕤",
+      "en": "It is half past nine.",
+      "ur": "ساڑھے نو بجے ہیں۔",
+      "nl": "Het is half tien.",
+      "image": ""
+    },
+    {
+      "id": "what-day-is-it-today",
+      "emoji": "📅",
+      "en": "What day is it today?",
+      "ur": "آج کون سا دن ہے؟",
+      "nl": "Welke dag is het vandaag?",
+      "image": ""
+    },
+    {
+      "id": "today-is-monday",
+      "emoji": "📅",
+      "en": "Today is Monday.",
+      "ur": "آج پیر ہے۔",
+      "nl": "Vandaag is het maandag.",
+      "image": ""
+    },
+    {
+      "id": "how-are-you",
+      "emoji": "😊",
+      "en": "How are you?",
+      "ur": "آپ کیسے ہیں؟",
+      "nl": "Hoe gaat het met u?",
+      "image": ""
+    },
+    {
+      "id": "i-am-fine-thank-you",
+      "emoji": "😊",
+      "en": "I am fine, thank you.",
+      "ur": "میں ٹھیک ہوں، شکریہ۔",
+      "nl": "Het gaat goed, dank u.",
+      "image": ""
+    },
+    {
+      "id": "have-a-nice-day",
+      "emoji": "🌞",
+      "en": "Have a nice day!",
+      "ur": "آپ کا دن اچھا گزرے!",
+      "nl": "Een fijne dag!",
+      "image": ""
+    },
+    {
+      "id": "excuse-me-where-is-the-toilet",
+      "emoji": "🙋",
+      "en": "Excuse me, where is the toilet?",
+      "ur": "سنیے، ٹوائلٹ کہاں ہے؟",
+      "nl": "Pardon, waar is het toilet?",
+      "image": ""
+    },
+    {
+      "id": "sorry-i-am-late",
+      "emoji": "😔",
+      "en": "Sorry, I am late.",
+      "ur": "معاف کیجیے، مجھے دیر ہو گئی۔",
+      "nl": "Sorry, ik ben te laat.",
+      "image": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "can-i-help-you",
+      "emoji": "🙋",
+      "en": "Can I help you?",
+      "ur": "کیا میں آپ کی مدد کر سکتا ہوں؟",
+      "nl": "Kan ik u helpen?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, please.",
+          "ur": "جی ہاں، مہربانی۔",
+          "nl": "Ja, graag."
+        },
+        {
+          "en": "No, thank you.",
+          "ur": "نہیں، شکریہ۔",
+          "nl": "Nee, dank u."
+        },
+        {
+          "en": "Yes. Where is the exit, please?",
+          "ur": "جی ہاں۔ باہر نکلنے کا راستہ کہاں ہے؟",
+          "nl": "Ja. Waar is de uitgang, alstublieft?"
+        }
+      ]
+    },
+    {
+      "id": "do-you-understand",
+      "emoji": "🤔",
+      "en": "Do you understand?",
+      "ur": "کیا آپ کو سمجھ آئی؟",
+      "nl": "Begrijpt u het?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, I understand.",
+          "ur": "جی ہاں، میں سمجھ {گیا/گئی}۔",
+          "nl": "Ja, ik begrijp het."
+        },
+        {
+          "en": "No, sorry. Please speak slowly.",
+          "ur": "نہیں، معاف کیجیے۔ برائے مہربانی آہستہ بولیں۔",
+          "nl": "Nee, sorry. Wilt u langzaam praten?"
+        },
+        {
+          "en": "A little. Can you repeat that?",
+          "ur": "تھوڑا سا۔ کیا آپ دوبارہ کہہ سکتے ہیں؟",
+          "nl": "Een beetje. Kunt u dat herhalen?"
+        }
+      ]
+    },
+    {
+      "id": "do-you-speak-english",
+      "emoji": "🗣️",
+      "en": "Do you speak English?",
+      "ur": "کیا آپ انگریزی بولتے ہیں؟",
+      "nl": "Spreekt u Engels?",
+      "image": "",
+      "answers": [
+        {
+          "en": "A little.",
+          "ur": "تھوڑی سی۔",
+          "nl": "Een beetje."
+        },
+        {
+          "en": "Only a little. I speak Urdu.",
+          "ur": "بس تھوڑی سی۔ میں اردو {بولتا/بولتی} ہوں۔",
+          "nl": "Een klein beetje. Ik spreek Urdu."
+        }
+      ]
+    },
+    {
+      "id": "do-you-speak-dutch",
+      "emoji": "🇳🇱",
+      "en": "Do you speak Dutch?",
+      "ur": "کیا آپ ڈچ بولتے ہیں؟",
+      "nl": "Spreekt u Nederlands?",
+      "image": "",
+      "answers": [
+        {
+          "en": "No, sorry. I don't speak Dutch.",
+          "ur": "نہیں، معاف کیجیے۔ میں ڈچ نہیں {بولتا/بولتی}۔",
+          "nl": "Nee, sorry. Ik spreek geen Nederlands."
+        },
+        {
+          "en": "No. A little English.",
+          "ur": "نہیں۔ تھوڑی سی انگریزی۔",
+          "nl": "Nee. Een beetje Engels."
+        }
+      ]
+    },
+    {
+      "id": "how-are-you-2",
+      "emoji": "😊",
+      "en": "How are you?",
+      "ur": "آپ کیسے ہیں؟",
+      "nl": "Hoe gaat het met u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "I am fine, thank you. And you?",
+          "ur": "میں ٹھیک ہوں، شکریہ۔ آپ کیسے ہیں؟",
+          "nl": "Goed, dank u. En met u?"
+        },
+        {
+          "en": "Very good, thank you.",
+          "ur": "بہت اچھا، شکریہ۔",
+          "nl": "Heel goed, dank u."
+        },
+        {
+          "en": "I am a little tired.",
+          "ur": "میں تھوڑا {تھکا ہوا/تھکی ہوئی} ہوں۔",
+          "nl": "Ik ben een beetje moe."
+        }
+      ]
+    },
+    {
+      "id": "do-you-need-help",
+      "emoji": "🆘",
+      "en": "Do you need help?",
+      "ur": "کیا آپ کو مدد چاہیے؟",
+      "nl": "Heeft u hulp nodig?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, please.",
+          "ur": "جی ہاں، مہربانی۔",
+          "nl": "Ja, graag."
+        },
+        {
+          "en": "No, thank you. I am okay.",
+          "ur": "نہیں، شکریہ۔ میں ٹھیک ہوں۔",
+          "nl": "Nee, dank u. Het gaat goed."
+        }
+      ]
+    },
+    {
+      "id": "are-you-okay",
+      "emoji": "👌",
+      "en": "Are you okay?",
+      "ur": "کیا آپ ٹھیک ہیں؟",
+      "nl": "Gaat het goed met u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, I am okay, thank you.",
+          "ur": "جی ہاں، میں ٹھیک ہوں، شکریہ۔",
+          "nl": "Ja, het gaat goed, dank u."
+        },
+        {
+          "en": "No. I need help, please.",
+          "ur": "نہیں۔ مجھے مدد چاہیے۔",
+          "nl": "Nee. Ik heb hulp nodig, alstublieft."
+        }
+      ]
+    },
+    {
+      "id": "anything-else",
+      "emoji": "➕",
+      "en": "Anything else?",
+      "ur": "کچھ اور؟",
+      "nl": "Verder nog iets?",
+      "image": "",
+      "answers": [
+        {
+          "en": "No, that's all. Thank you.",
+          "ur": "نہیں، بس اتنا ہی۔ شکریہ۔",
+          "nl": "Nee, dat is alles. Dank u."
+        },
+        {
+          "en": "Yes, one more thing, please.",
+          "ur": "جی ہاں، ایک چیز اور۔",
+          "nl": "Ja, nog één ding, alstublieft."
+        }
+      ]
+    },
+    {
+      "id": "sorry-2",
+      "emoji": "😕",
+      "en": "Sorry?",
+      "ur": "جی؟ (انہیں آپ کی بات سمجھ نہیں آئی)",
+      "nl": "Sorry? / Pardon?",
+      "image": "",
+      "answers": [
+        {
+          "en": "I said: where is the toilet?",
+          "ur": "میں نے کہا: ٹوائلٹ کہاں ہے؟",
+          "nl": "Ik zei: waar is het toilet?"
+        },
+        {
+          "en": "Toilet. Where is the toilet?",
+          "ur": "ٹوائلٹ۔ ٹوائلٹ کہاں ہے؟",
+          "nl": "Toilet. Waar is het toilet?"
+        }
+      ]
+    },
+    {
+      "id": "do-you-know-what-time-it",
+      "emoji": "🕒",
+      "en": "Do you know what time it is?",
+      "ur": "کیا آپ کو معلوم ہے کیا وقت ہوا ہے؟",
+      "nl": "Weet u hoe laat het is?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, it is ten o'clock.",
+          "ur": "جی ہاں، دس بجے ہیں۔",
+          "nl": "Ja, het is tien uur."
+        },
+        {
+          "en": "Sorry, I don't know.",
+          "ur": "معاف کیجیے، مجھے نہیں معلوم۔",
+          "nl": "Sorry, ik weet het niet."
+        }
+      ]
+    }
+  ]
+}
