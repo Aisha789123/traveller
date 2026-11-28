@@ -1,0 +1,660 @@
+{
+  "id": "food-restaurant",
+  "emoji": "🍽️",
+  "image": "",
+  "title": {
+    "en": "Food & restaurant",
+    "ur": "کھانا اور ریستوران",
+    "nl": "Eten en restaurant"
+  },
+  "words": [
+    {
+      "id": "restaurant",
+      "emoji": "🍽️",
+      "en": "restaurant",
+      "ur": "ریستوران",
+      "nl": "restaurant",
+      "image": ""
+    },
+    {
+      "id": "menu",
+      "emoji": "📜",
+      "en": "menu",
+      "ur": "مینیو، کھانوں کی فہرست",
+      "nl": "menukaart",
+      "image": ""
+    },
+    {
+      "id": "halal",
+      "emoji": "🥩",
+      "en": "halal",
+      "ur": "حلال",
+      "nl": "halal",
+      "image": ""
+    },
+    {
+      "id": "pork",
+      "emoji": "🐖",
+      "en": "pork",
+      "ur": "سور کا گوشت",
+      "nl": "varkensvlees",
+      "image": ""
+    },
+    {
+      "id": "alcohol",
+      "emoji": "🍷",
+      "en": "alcohol",
+      "ur": "شراب",
+      "nl": "alcohol",
+      "image": ""
+    },
+    {
+      "id": "vegetarian",
+      "emoji": "🥗",
+      "en": "vegetarian",
+      "ur": "سبزی خور (گوشت کے بغیر)",
+      "nl": "vegetarisch",
+      "image": ""
+    },
+    {
+      "id": "chicken",
+      "emoji": "🐔",
+      "en": "chicken",
+      "ur": "مرغی، چکن",
+      "nl": "kip",
+      "image": ""
+    },
+    {
+      "id": "beef",
+      "emoji": "🐄",
+      "en": "beef",
+      "ur": "گائے کا گوشت",
+      "nl": "rundvlees",
+      "image": ""
+    },
+    {
+      "id": "lamb",
+      "emoji": "🐑",
+      "en": "lamb",
+      "ur": "بکرے کا گوشت",
+      "nl": "lamsvlees",
+      "image": ""
+    },
+    {
+      "id": "fish",
+      "emoji": "🐟",
+      "en": "fish",
+      "ur": "مچھلی",
+      "nl": "vis",
+      "image": ""
+    },
+    {
+      "id": "rice",
+      "emoji": "🍚",
+      "en": "rice",
+      "ur": "چاول",
+      "nl": "rijst",
+      "image": ""
+    },
+    {
+      "id": "bread",
+      "emoji": "🍞",
+      "en": "bread",
+      "ur": "روٹی، ڈبل روٹی",
+      "nl": "brood",
+      "image": ""
+    },
+    {
+      "id": "egg",
+      "emoji": "🥚",
+      "en": "egg",
+      "ur": "انڈا",
+      "nl": "ei",
+      "image": ""
+    },
+    {
+      "id": "milk",
+      "emoji": "🥛",
+      "en": "milk",
+      "ur": "دودھ",
+      "nl": "melk",
+      "image": ""
+    },
+    {
+      "id": "water",
+      "emoji": "💧",
+      "en": "water",
+      "ur": "پانی",
+      "nl": "water",
+      "image": ""
+    },
+    {
+      "id": "tea",
+      "emoji": "☕",
+      "en": "tea",
+      "ur": "چائے",
+      "nl": "thee",
+      "image": ""
+    },
+    {
+      "id": "spicy",
+      "emoji": "🌶️",
+      "en": "spicy",
+      "ur": "مرچ والا، تیز",
+      "nl": "pittig",
+      "image": ""
+    },
+    {
+      "id": "salt",
+      "emoji": "🧂",
+      "en": "salt",
+      "ur": "نمک",
+      "nl": "zout",
+      "image": ""
+    },
+    {
+      "id": "dessert",
+      "emoji": "🍰",
+      "en": "dessert",
+      "ur": "میٹھا",
+      "nl": "toetje, dessert",
+      "image": ""
+    },
+    {
+      "id": "the-bill",
+      "emoji": "🧾",
+      "en": "the bill",
+      "ur": "بل",
+      "nl": "de rekening",
+      "image": ""
+    },
+    {
+      "id": "tip",
+      "emoji": "💁",
+      "en": "tip",
+      "ur": "ٹپ، بخشش",
+      "nl": "fooi",
+      "image": ""
+    },
+    {
+      "id": "takeaway",
+      "emoji": "🥡",
+      "en": "takeaway",
+      "ur": "ساتھ لے جانے کے لیے",
+      "nl": "meenemen",
+      "image": ""
+    },
+    {
+      "id": "chips-fries",
+      "emoji": "🍟",
+      "en": "chips, fries",
+      "ur": "فرنچ فرائز",
+      "nl": "patat, friet",
+      "image": ""
+    },
+    {
+      "id": "nuts",
+      "emoji": "🥜",
+      "en": "nuts",
+      "ur": "میوے، گری دار",
+      "nl": "noten",
+      "image": ""
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a-table-for-two-please",
+      "emoji": "👥",
+      "en": "A table for two, please.",
+      "ur": "دو لوگوں کے لیے میز، مہربانی۔",
+      "nl": "Een tafel voor twee, alstublieft.",
+      "image": ""
+    },
+    {
+      "id": "can-i-see-the-menu-please",
+      "emoji": "📜",
+      "en": "Can I see the menu, please?",
+      "ur": "کیا میں مینیو دیکھ {سکتا/سکتی} ہوں؟",
+      "nl": "Mag ik de menukaart, alstublieft?",
+      "image": ""
+    },
+    {
+      "id": "is-this-halal",
+      "emoji": "🥩",
+      "en": "Is this halal?",
+      "ur": "کیا یہ حلال ہے؟",
+      "nl": "Is dit halal?",
+      "image": ""
+    },
+    {
+      "id": "i-dont-eat-pork",
+      "emoji": "🐖",
+      "en": "I don't eat pork.",
+      "ur": "میں سور کا گوشت نہیں {کھاتا/کھاتی}۔",
+      "nl": "Ik eet geen varkensvlees.",
+      "image": ""
+    },
+    {
+      "id": "i-dont-drink-alcohol",
+      "emoji": "🍷",
+      "en": "I don't drink alcohol.",
+      "ur": "میں شراب نہیں {پیتا/پیتی}۔",
+      "nl": "Ik drink geen alcohol.",
+      "image": ""
+    },
+    {
+      "id": "is-there-pork-or-alcohol-in",
+      "emoji": "❓",
+      "en": "Is there pork or alcohol in this?",
+      "ur": "کیا اس میں سور کا گوشت یا شراب ہے؟",
+      "nl": "Zit hier varkensvlees of alcohol in?",
+      "image": ""
+    },
+    {
+      "id": "do-you-have-vegetarian-food",
+      "emoji": "🥗",
+      "en": "Do you have vegetarian food?",
+      "ur": "کیا آپ کے پاس سبزی والا کھانا ہے؟",
+      "nl": "Heeft u vegetarisch eten?",
+      "image": ""
+    },
+    {
+      "id": "i-eat-fish-but-no-meat",
+      "emoji": "🐟",
+      "en": "I eat fish, but no meat.",
+      "ur": "میں مچھلی {کھاتا/کھاتی} ہوں، گوشت نہیں۔",
+      "nl": "Ik eet vis, maar geen vlees.",
+      "image": ""
+    },
+    {
+      "id": "i-would-like-this-please",
+      "emoji": "🍽️",
+      "en": "I would like this, please.",
+      "ur": "مجھے یہ چاہیے، مہربانی۔",
+      "nl": "Ik wil dit graag.",
+      "image": ""
+    },
+    {
+      "id": "chicken-with-rice-please",
+      "emoji": "🐔",
+      "en": "Chicken with rice, please.",
+      "ur": "چکن اور چاول، مہربانی۔",
+      "nl": "Kip met rijst, alstublieft.",
+      "image": ""
+    },
+    {
+      "id": "is-it-spicy",
+      "emoji": "🌶️",
+      "en": "Is it spicy?",
+      "ur": "کیا یہ مرچ والا ہے؟",
+      "nl": "Is het pittig?",
+      "image": ""
+    },
+    {
+      "id": "not-spicy-please",
+      "emoji": "🌶️",
+      "en": "Not spicy, please.",
+      "ur": "مرچیں کم، مہربانی۔",
+      "nl": "Niet pittig, alstublieft.",
+      "image": ""
+    },
+    {
+      "id": "spicy-please",
+      "emoji": "🌶️",
+      "en": "Spicy, please!",
+      "ur": "تیز مرچ والا، مہربانی!",
+      "nl": "Pittig, alstublieft!",
+      "image": ""
+    },
+    {
+      "id": "a-glass-of-water-please",
+      "emoji": "💧",
+      "en": "A glass of water, please.",
+      "ur": "ایک گلاس پانی، مہربانی۔",
+      "nl": "Een glas water, alstublieft.",
+      "image": ""
+    },
+    {
+      "id": "tea-with-milk-please",
+      "emoji": "☕",
+      "en": "Tea with milk, please.",
+      "ur": "دودھ والی چائے، مہربانی۔",
+      "nl": "Thee met melk, alstublieft.",
+      "image": ""
+    },
+    {
+      "id": "i-am-allergic-to-nuts",
+      "emoji": "🥜",
+      "en": "I am allergic to nuts.",
+      "ur": "مجھے میووں سے الرجی ہے۔",
+      "nl": "Ik ben allergisch voor noten.",
+      "image": ""
+    },
+    {
+      "id": "it-is-very-tasty",
+      "emoji": "😋",
+      "en": "It is very tasty.",
+      "ur": "یہ بہت مزیدار ہے۔",
+      "nl": "Het is erg lekker.",
+      "image": ""
+    },
+    {
+      "id": "the-bill-please",
+      "emoji": "🧾",
+      "en": "The bill, please.",
+      "ur": "بل لے آئیں، مہربانی۔",
+      "nl": "De rekening, alstublieft.",
+      "image": ""
+    },
+    {
+      "id": "can-i-pay-by-card",
+      "emoji": "💳",
+      "en": "Can I pay by card?",
+      "ur": "کیا میں کارڈ سے ادائیگی کر {سکتا/سکتی} ہوں؟",
+      "nl": "Kan ik met de kaart betalen?",
+      "image": ""
+    },
+    {
+      "id": "can-i-pay-in-cash",
+      "emoji": "💶",
+      "en": "Can I pay in cash?",
+      "ur": "کیا میں نقد ادائیگی کر {سکتا/سکتی} ہوں؟",
+      "nl": "Kan ik contant betalen?",
+      "image": ""
+    },
+    {
+      "id": "to-take-away-please",
+      "emoji": "🥡",
+      "en": "To take away, please.",
+      "ur": "ساتھ لے جانے کے لیے، مہربانی۔",
+      "nl": "Om mee te nemen, alstublieft.",
+      "image": ""
+    },
+    {
+      "id": "where-is-the-toilet",
+      "emoji": "🚻",
+      "en": "Where is the toilet?",
+      "ur": "ٹوائلٹ کہاں ہے؟",
+      "nl": "Waar is het toilet?",
+      "image": ""
+    },
+    {
+      "id": "thank-you-it-was-delicious",
+      "emoji": "🙏",
+      "en": "Thank you, it was delicious.",
+      "ur": "شکریہ، کھانا بہت مزیدار تھا۔",
+      "nl": "Dank u, het was heerlijk.",
+      "image": ""
+    },
+    {
+      "id": "is-there-a-halal-restaurant-near",
+      "emoji": "❓",
+      "en": "Is there a halal restaurant near here?",
+      "ur": "کیا یہاں قریب کوئی حلال ریستوران ہے؟",
+      "nl": "Is er een halal restaurant in de buurt?",
+      "image": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "how-many-people",
+      "emoji": "👥",
+      "en": "How many people?",
+      "ur": "کتنے لوگ ہیں؟",
+      "nl": "Met hoeveel personen?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Two, please.",
+          "ur": "دو، مہربانی۔",
+          "nl": "Twee, alstublieft."
+        },
+        {
+          "en": "Just me.",
+          "ur": "صرف میں۔",
+          "nl": "Alleen ik."
+        },
+        {
+          "en": "Four people.",
+          "ur": "چار لوگ۔",
+          "nl": "Vier personen."
+        }
+      ]
+    },
+    {
+      "id": "do-you-have-a-reservation",
+      "emoji": "📋",
+      "en": "Do you have a reservation?",
+      "ur": "کیا آپ نے میز بک کروائی ہے؟",
+      "nl": "Heeft u gereserveerd?",
+      "image": "",
+      "answers": [
+        {
+          "en": "No, we don't.",
+          "ur": "نہیں، ہم نے نہیں کروائی۔",
+          "nl": "Nee, dat hebben we niet."
+        },
+        {
+          "en": "Yes, for four people. Name: Khan.",
+          "ur": "جی ہاں، چار لوگوں کے لیے۔ نام: خان۔",
+          "nl": "Ja, voor vier personen. Naam: Khan."
+        }
+      ]
+    },
+    {
+      "id": "what-would-you-like-to-eat",
+      "emoji": "🍽️",
+      "en": "What would you like to eat?",
+      "ur": "آپ کیا کھانا پسند کریں گے؟",
+      "nl": "Wat wilt u eten?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Chicken with rice, please.",
+          "ur": "چکن اور چاول، مہربانی۔",
+          "nl": "Kip met rijst, alstublieft."
+        },
+        {
+          "en": "This one, please. Is it halal?",
+          "ur": "یہ والا، مہربانی۔ کیا یہ حلال ہے؟",
+          "nl": "Deze, alstublieft. Is het halal?"
+        },
+        {
+          "en": "Fish and chips, please.",
+          "ur": "مچھلی اور فرائز، مہربانی۔",
+          "nl": "Vis met friet, alstublieft."
+        }
+      ]
+    },
+    {
+      "id": "what-would-you-like-to-drink",
+      "emoji": "🥤",
+      "en": "What would you like to drink?",
+      "ur": "آپ کیا پئیں گے؟",
+      "nl": "Wat wilt u drinken?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Water, please.",
+          "ur": "پانی، مہربانی۔",
+          "nl": "Water, alstublieft."
+        },
+        {
+          "en": "An orange juice, please.",
+          "ur": "ایک اورنج جوس، مہربانی۔",
+          "nl": "Een sinaasappelsap, alstublieft."
+        },
+        {
+          "en": "Tea, please. No alcohol.",
+          "ur": "چائے، مہربانی۔ شراب نہیں۔",
+          "nl": "Thee, alstublieft. Geen alcohol."
+        }
+      ]
+    },
+    {
+      "id": "are-you-ready-to-order",
+      "emoji": "⏳",
+      "en": "Are you ready to order?",
+      "ur": "کیا آپ آرڈر دینے کے لیے تیار ہیں؟",
+      "nl": "Bent u klaar om te bestellen?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, please.",
+          "ur": "جی ہاں۔",
+          "nl": "Ja, graag."
+        },
+        {
+          "en": "One more minute, please.",
+          "ur": "ایک منٹ اور، مہربانی۔",
+          "nl": "Nog een minuutje, alstublieft."
+        }
+      ]
+    },
+    {
+      "id": "do-you-want-it-spicy",
+      "emoji": "🌶️",
+      "en": "Do you want it spicy?",
+      "ur": "کیا آپ کو تیز مرچ والا چاہیے؟",
+      "nl": "Wilt u het pittig?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, very spicy!",
+          "ur": "جی ہاں، بہت تیز!",
+          "nl": "Ja, heel pittig!"
+        },
+        {
+          "en": "A little spicy, please.",
+          "ur": "تھوڑا سا تیز، مہربانی۔",
+          "nl": "Een beetje pittig, alstublieft."
+        },
+        {
+          "en": "No, not spicy.",
+          "ur": "نہیں، تیز نہیں۔",
+          "nl": "Nee, niet pittig."
+        }
+      ]
+    },
+    {
+      "id": "do-you-have-any-allergies",
+      "emoji": "⚠️",
+      "en": "Do you have any allergies?",
+      "ur": "کیا آپ کو کسی چیز سے الرجی ہے؟",
+      "nl": "Heeft u allergieën?",
+      "image": "",
+      "answers": [
+        {
+          "en": "No.",
+          "ur": "نہیں۔",
+          "nl": "Nee."
+        },
+        {
+          "en": "Yes, I am allergic to nuts.",
+          "ur": "جی ہاں، مجھے میووں سے الرجی ہے۔",
+          "nl": "Ja, ik ben allergisch voor noten."
+        }
+      ]
+    },
+    {
+      "id": "is-everything-okay",
+      "emoji": "😋",
+      "en": "Is everything okay?",
+      "ur": "کیا سب ٹھیک ہے؟",
+      "nl": "Is alles goed?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, it is very good, thank you.",
+          "ur": "جی ہاں، بہت اچھا ہے، شکریہ۔",
+          "nl": "Ja, het is heel goed, dank u."
+        },
+        {
+          "en": "Can I have some more water, please?",
+          "ur": "کیا مجھے تھوڑا اور پانی مل سکتا ہے؟",
+          "nl": "Mag ik nog wat water, alstublieft?"
+        }
+      ]
+    },
+    {
+      "id": "would-you-like-a-dessert",
+      "emoji": "🍰",
+      "en": "Would you like a dessert?",
+      "ur": "کیا آپ میٹھا لیں گے؟",
+      "nl": "Wilt u een toetje?",
+      "image": "",
+      "answers": [
+        {
+          "en": "No, thank you. I am full.",
+          "ur": "نہیں، شکریہ۔ میرا پیٹ بھر گیا ہے۔",
+          "nl": "Nee, dank u. Ik zit vol."
+        },
+        {
+          "en": "Yes, please. What do you have?",
+          "ur": "جی ہاں۔ آپ کے پاس کیا ہے؟",
+          "nl": "Ja, graag. Wat heeft u?"
+        }
+      ]
+    },
+    {
+      "id": "to-eat-here-or-take-away",
+      "emoji": "🥡",
+      "en": "To eat here or take away?",
+      "ur": "یہاں کھائیں گے یا ساتھ لے جائیں گے؟",
+      "nl": "Hier opeten of meenemen?",
+      "image": "",
+      "answers": [
+        {
+          "en": "To eat here.",
+          "ur": "یہاں کھائیں گے۔",
+          "nl": "Hier opeten."
+        },
+        {
+          "en": "Take away, please.",
+          "ur": "ساتھ لے جائیں گے، مہربانی۔",
+          "nl": "Meenemen, alstublieft."
+        }
+      ]
+    },
+    {
+      "id": "card-or-cash",
+      "emoji": "💳",
+      "en": "Card or cash?",
+      "ur": "کارڈ یا نقد؟",
+      "nl": "Pin of contant?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Card, please.",
+          "ur": "کارڈ، مہربانی۔",
+          "nl": "Pin, alstublieft."
+        },
+        {
+          "en": "Cash.",
+          "ur": "نقد۔",
+          "nl": "Contant."
+        }
+      ]
+    },
+    {
+      "id": "do-you-want-the-receipt",
+      "emoji": "🧾",
+      "en": "Do you want the receipt?",
+      "ur": "کیا آپ کو رسید چاہیے؟",
+      "nl": "Wilt u de bon?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, please.",
+          "ur": "جی ہاں، مہربانی۔",
+          "nl": "Ja, graag."
+        },
+        {
+          "en": "No, thank you.",
+          "ur": "نہیں، شکریہ۔",
+          "nl": "Nee, dank u."
+        }
+      ]
+    }
+  ]
+}
