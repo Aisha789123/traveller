@@ -1,0 +1,621 @@
+{
+  "id": "small-talk",
+  "emoji": "💬",
+  "image": "",
+  "title": {
+    "en": "Small talk & meeting people",
+    "ur": "لوگوں سے ملنا اور گپ شپ",
+    "nl": "Kletsen en mensen ontmoeten"
+  },
+  "words": [
+    {
+      "id": "weather",
+      "emoji": "🌦️",
+      "en": "weather",
+      "ur": "موسم",
+      "nl": "weer",
+      "image": ""
+    },
+    {
+      "id": "sunny",
+      "emoji": "☀️",
+      "en": "sunny",
+      "ur": "دھوپ",
+      "nl": "zonnig",
+      "image": ""
+    },
+    {
+      "id": "rain",
+      "emoji": "🌧️",
+      "en": "rain",
+      "ur": "بارش",
+      "nl": "regen",
+      "image": ""
+    },
+    {
+      "id": "wind",
+      "emoji": "💨",
+      "en": "wind",
+      "ur": "ہوا",
+      "nl": "wind",
+      "image": ""
+    },
+    {
+      "id": "cold",
+      "emoji": "🥶",
+      "en": "cold",
+      "ur": "ٹھنڈا، سردی",
+      "nl": "koud",
+      "image": ""
+    },
+    {
+      "id": "hot-warm",
+      "emoji": "🥵",
+      "en": "hot, warm",
+      "ur": "گرم",
+      "nl": "warm",
+      "image": ""
+    },
+    {
+      "id": "cloudy",
+      "emoji": "☁️",
+      "en": "cloudy",
+      "ur": "بادل",
+      "nl": "bewolkt",
+      "image": ""
+    },
+    {
+      "id": "snow",
+      "emoji": "❄️",
+      "en": "snow",
+      "ur": "برف",
+      "nl": "sneeuw",
+      "image": ""
+    },
+    {
+      "id": "beautiful",
+      "emoji": "😍",
+      "en": "beautiful",
+      "ur": "خوبصورت",
+      "nl": "mooi",
+      "image": ""
+    },
+    {
+      "id": "delicious",
+      "emoji": "😋",
+      "en": "delicious",
+      "ur": "مزیدار",
+      "nl": "lekker",
+      "image": ""
+    },
+    {
+      "id": "nice-kind",
+      "emoji": "😊",
+      "en": "nice, kind",
+      "ur": "اچھا، مہربان",
+      "nl": "aardig",
+      "image": ""
+    },
+    {
+      "id": "very-good",
+      "emoji": "👍",
+      "en": "very good",
+      "ur": "بہت اچھا",
+      "nl": "heel goed",
+      "image": ""
+    },
+    {
+      "id": "neighbour",
+      "emoji": "🏠",
+      "en": "neighbour",
+      "ur": "پڑوسی",
+      "nl": "buurman / buurvrouw",
+      "image": ""
+    },
+    {
+      "id": "to-meet",
+      "emoji": "👋",
+      "en": "to meet",
+      "ur": "ملنا",
+      "nl": "ontmoeten",
+      "image": ""
+    },
+    {
+      "id": "tulip",
+      "emoji": "🌷",
+      "en": "tulip",
+      "ur": "ٹیولپ کا پھول",
+      "nl": "tulp",
+      "image": ""
+    },
+    {
+      "id": "bicycle",
+      "emoji": "🚲",
+      "en": "bicycle",
+      "ur": "سائیکل",
+      "nl": "fiets",
+      "image": ""
+    },
+    {
+      "id": "canal",
+      "emoji": "🌊",
+      "en": "canal",
+      "ur": "نہر",
+      "nl": "gracht",
+      "image": ""
+    },
+    {
+      "id": "park",
+      "emoji": "🏞️",
+      "en": "park",
+      "ur": "پارک",
+      "nl": "park",
+      "image": ""
+    },
+    {
+      "id": "photo",
+      "emoji": "📸",
+      "en": "photo",
+      "ur": "تصویر",
+      "nl": "foto",
+      "image": ""
+    },
+    {
+      "id": "grateful",
+      "emoji": "🙏",
+      "en": "grateful",
+      "ur": "شکر گزار",
+      "nl": "dankbaar",
+      "image": ""
+    },
+    {
+      "id": "party-celebration",
+      "emoji": "🎉",
+      "en": "party, celebration",
+      "ur": "دعوت، تقریب",
+      "nl": "feest",
+      "image": ""
+    }
+  ],
+  "phrases": [
+    {
+      "id": "nice-to-meet-you",
+      "emoji": "😊",
+      "en": "Nice to meet you.",
+      "ur": "آپ سے مل کر خوشی ہوئی۔",
+      "nl": "Leuk u te ontmoeten.",
+      "image": ""
+    },
+    {
+      "id": "my-name-is-ayesha-and-you",
+      "emoji": "📛",
+      "en": "My name is Ayesha. And you?",
+      "ur": "میرا نام عائشہ ہے۔ اور آپ کا؟",
+      "nl": "Mijn naam is Ayesha. En u?",
+      "image": ""
+    },
+    {
+      "id": "the-weather-is-nice-today",
+      "emoji": "☀️",
+      "en": "The weather is nice today.",
+      "ur": "آج موسم اچھا ہے۔",
+      "nl": "Het is mooi weer vandaag.",
+      "image": ""
+    },
+    {
+      "id": "it-is-very-cold-here",
+      "emoji": "🥶",
+      "en": "It is very cold here!",
+      "ur": "یہاں بہت سردی ہے!",
+      "nl": "Het is hier erg koud!",
+      "image": ""
+    },
+    {
+      "id": "it-is-raining-again",
+      "emoji": "🌧️",
+      "en": "It is raining again.",
+      "ur": "پھر سے بارش ہو رہی ہے۔",
+      "nl": "Het regent weer.",
+      "image": ""
+    },
+    {
+      "id": "in-pakistan-it-is-very-hot",
+      "emoji": "🥵",
+      "en": "In Pakistan it is very hot now.",
+      "ur": "پاکستان میں اس وقت بہت گرمی ہے۔",
+      "nl": "In Pakistan is het nu erg warm.",
+      "image": ""
+    },
+    {
+      "id": "the-netherlands-is-very-beautiful",
+      "emoji": "😍",
+      "en": "The Netherlands is very beautiful.",
+      "ur": "نیدرلینڈز بہت خوبصورت ہے۔",
+      "nl": "Nederland is erg mooi.",
+      "image": ""
+    },
+    {
+      "id": "your-house-is-very-nice",
+      "emoji": "🏠",
+      "en": "Your house is very nice.",
+      "ur": "آپ کا گھر بہت اچھا ہے۔",
+      "nl": "Uw huis is heel mooi.",
+      "image": ""
+    },
+    {
+      "id": "the-food-was-delicious",
+      "emoji": "😋",
+      "en": "The food was delicious.",
+      "ur": "کھانا بہت مزیدار تھا۔",
+      "nl": "Het eten was heerlijk.",
+      "image": ""
+    },
+    {
+      "id": "thank-you-for-everything",
+      "emoji": "🙏",
+      "en": "Thank you for everything.",
+      "ur": "ہر چیز کا شکریہ۔",
+      "nl": "Bedankt voor alles.",
+      "image": ""
+    },
+    {
+      "id": "you-are-very-kind",
+      "emoji": "🤗",
+      "en": "You are very kind.",
+      "ur": "آپ بہت مہربان ہیں۔",
+      "nl": "U bent heel aardig.",
+      "image": ""
+    },
+    {
+      "id": "your-children-are-lovely",
+      "emoji": "🧒",
+      "en": "Your children are lovely.",
+      "ur": "آپ کے بچے بہت پیارے ہیں۔",
+      "nl": "Uw kinderen zijn heel lief.",
+      "image": ""
+    },
+    {
+      "id": "i-am-from-pakistan",
+      "emoji": "🇵🇰",
+      "en": "I am from Pakistan.",
+      "ur": "میں پاکستان سے ہوں۔",
+      "nl": "Ik kom uit Pakistan.",
+      "image": ""
+    },
+    {
+      "id": "i-am-visiting-my-sister-she",
+      "emoji": "👩‍🦱",
+      "en": "I am visiting my sister. She lives here.",
+      "ur": "میں اپنی بہن سے ملنے {آیا/آئی} ہوں۔ وہ یہاں رہتی ہے۔",
+      "nl": "Ik ben op bezoek bij mijn zus. Zij woont hier.",
+      "image": ""
+    },
+    {
+      "id": "my-english-is-not-very-good",
+      "emoji": "🗣️",
+      "en": "My English is not very good.",
+      "ur": "میری انگریزی زیادہ اچھی نہیں ہے۔",
+      "nl": "Mijn Engels is niet zo goed.",
+      "image": ""
+    },
+    {
+      "id": "i-like-it-here",
+      "emoji": "😊",
+      "en": "I like it here.",
+      "ur": "مجھے یہاں اچھا لگ رہا ہے۔",
+      "nl": "Ik vind het hier leuk.",
+      "image": ""
+    },
+    {
+      "id": "i-want-to-see-the-tulips",
+      "emoji": "🌷",
+      "en": "I want to see the tulips.",
+      "ur": "میں ٹیولپ دیکھنا {چاہتا/چاہتی} ہوں۔",
+      "nl": "Ik wil de tulpen zien.",
+      "image": ""
+    },
+    {
+      "id": "can-i-take-a-photo",
+      "emoji": "📸",
+      "en": "Can I take a photo?",
+      "ur": "کیا میں تصویر لے {سکتا/سکتی} ہوں؟",
+      "nl": "Mag ik een foto maken?",
+      "image": ""
+    },
+    {
+      "id": "have-a-nice-day",
+      "emoji": "🌞",
+      "en": "Have a nice day!",
+      "ur": "آپ کا دن اچھا گزرے!",
+      "nl": "Fijne dag!",
+      "image": ""
+    },
+    {
+      "id": "have-a-nice-evening",
+      "emoji": "🌙",
+      "en": "Have a nice evening!",
+      "ur": "آپ کی شام اچھی گزرے!",
+      "nl": "Fijne avond!",
+      "image": ""
+    },
+    {
+      "id": "see-you-later",
+      "emoji": "👋",
+      "en": "See you later.",
+      "ur": "پھر ملیں گے۔",
+      "nl": "Tot later.",
+      "image": ""
+    },
+    {
+      "id": "see-you-tomorrow",
+      "emoji": "👋",
+      "en": "See you tomorrow.",
+      "ur": "کل ملیں گے۔",
+      "nl": "Tot morgen.",
+      "image": ""
+    },
+    {
+      "id": "congratulations",
+      "emoji": "🎉",
+      "en": "Congratulations!",
+      "ur": "مبارک ہو!",
+      "nl": "Gefeliciteerd!",
+      "image": ""
+    },
+    {
+      "id": "happy-eid",
+      "emoji": "🥳",
+      "en": "Happy Eid!",
+      "ur": "عید مبارک!",
+      "nl": "Fijn Suikerfeest! / Eid Mubarak!",
+      "image": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "how-are-you",
+      "emoji": "😊",
+      "en": "How are you?",
+      "ur": "آپ کیسے ہیں؟",
+      "nl": "Hoe gaat het?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Fine, thank you. And you?",
+          "ur": "ٹھیک ہوں، شکریہ۔ آپ کیسے ہیں؟",
+          "nl": "Goed, dank u. En met u?"
+        },
+        {
+          "en": "Very well, thank you.",
+          "ur": "بہت اچھا، شکریہ۔",
+          "nl": "Heel goed, dank u."
+        }
+      ]
+    },
+    {
+      "id": "what-is-your-name",
+      "emoji": "📛",
+      "en": "What is your name?",
+      "ur": "آپ کا نام کیا ہے؟",
+      "nl": "Hoe heet u?",
+      "image": "",
+      "answers": [
+        {
+          "en": "My name is Ali.",
+          "ur": "میرا نام علی ہے۔",
+          "nl": "Ik heet Ali."
+        },
+        {
+          "en": "I am Fatima.",
+          "ur": "میں فاطمہ ہوں۔",
+          "nl": "Ik ben Fatima."
+        }
+      ]
+    },
+    {
+      "id": "where-are-you-from",
+      "emoji": "🌍",
+      "en": "Where are you from?",
+      "ur": "آپ کہاں سے ہیں؟",
+      "nl": "Waar komt u vandaan?",
+      "image": "",
+      "answers": [
+        {
+          "en": "I am from Pakistan, from Lahore.",
+          "ur": "میں پاکستان سے ہوں، لاہور سے۔",
+          "nl": "Ik kom uit Pakistan, uit Lahore."
+        },
+        {
+          "en": "From Pakistan.",
+          "ur": "پاکستان سے۔",
+          "nl": "Uit Pakistan."
+        }
+      ]
+    },
+    {
+      "id": "do-you-like-the-netherlands",
+      "emoji": "😍",
+      "en": "Do you like the Netherlands?",
+      "ur": "کیا آپ کو نیدرلینڈز پسند آیا؟",
+      "nl": "Vindt u Nederland leuk?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, very much. It is beautiful.",
+          "ur": "جی ہاں، بہت۔ بہت خوبصورت ہے۔",
+          "nl": "Ja, heel erg. Het is mooi."
+        },
+        {
+          "en": "Yes, but it is cold!",
+          "ur": "جی ہاں، لیکن سردی بہت ہے!",
+          "nl": "Ja, maar het is koud!"
+        }
+      ]
+    },
+    {
+      "id": "how-long-are-you-here-for",
+      "emoji": "📅",
+      "en": "How long are you here for?",
+      "ur": "آپ یہاں کتنے دن کے لیے ہیں؟",
+      "nl": "Hoe lang bent u hier?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Three weeks.",
+          "ur": "تین ہفتے۔",
+          "nl": "Drie weken."
+        },
+        {
+          "en": "Until the end of the month.",
+          "ur": "مہینے کے آخر تک۔",
+          "nl": "Tot het einde van de maand."
+        }
+      ]
+    },
+    {
+      "id": "have-you-seen-amsterdam",
+      "emoji": "🏙️",
+      "en": "Have you seen Amsterdam?",
+      "ur": "کیا آپ نے ایمسٹرڈیم دیکھا؟",
+      "nl": "Heeft u Amsterdam al gezien?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, it is beautiful.",
+          "ur": "جی ہاں، بہت خوبصورت ہے۔",
+          "nl": "Ja, het is prachtig."
+        },
+        {
+          "en": "Not yet. Next week.",
+          "ur": "ابھی نہیں۔ اگلے ہفتے۔",
+          "nl": "Nog niet. Volgende week."
+        }
+      ]
+    },
+    {
+      "id": "is-it-cold-in-pakistan-now",
+      "emoji": "🥶",
+      "en": "Is it cold in Pakistan now?",
+      "ur": "کیا اس وقت پاکستان میں سردی ہے؟",
+      "nl": "Is het nu koud in Pakistan?",
+      "image": "",
+      "answers": [
+        {
+          "en": "No, it is warm.",
+          "ur": "نہیں، گرمی ہے۔",
+          "nl": "Nee, het is warm."
+        },
+        {
+          "en": "A little, but not like here.",
+          "ur": "تھوڑی سی، لیکن یہاں جیسی نہیں۔",
+          "nl": "Een beetje, maar niet zoals hier."
+        }
+      ]
+    },
+    {
+      "id": "do-you-like-dutch-food",
+      "emoji": "😋",
+      "en": "Do you like Dutch food?",
+      "ur": "کیا آپ کو ڈچ کھانا پسند ہے؟",
+      "nl": "Vindt u het Nederlandse eten lekker?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, it is good.",
+          "ur": "جی ہاں، اچھا ہے۔",
+          "nl": "Ja, het is lekker."
+        },
+        {
+          "en": "It is okay. I like spicy food more.",
+          "ur": "ٹھیک ہے۔ مجھے مرچ والا کھانا زیادہ پسند ہے۔",
+          "nl": "Het is oké. Ik houd meer van pittig eten."
+        }
+      ]
+    },
+    {
+      "id": "do-you-have-family-here",
+      "emoji": "👨‍👩‍👧",
+      "en": "Do you have family here?",
+      "ur": "کیا یہاں آپ کے رشتے دار ہیں؟",
+      "nl": "Heeft u hier familie?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, my sister lives here.",
+          "ur": "جی ہاں، میری بہن یہاں رہتی ہے۔",
+          "nl": "Ja, mijn zus woont hier."
+        },
+        {
+          "en": "Yes, my son and his family.",
+          "ur": "جی ہاں، میرا بیٹا اور اس کے گھر والے۔",
+          "nl": "Ja, mijn zoon en zijn gezin."
+        }
+      ]
+    },
+    {
+      "id": "would-you-like-some-tea-or",
+      "emoji": "☕",
+      "en": "Would you like some tea or coffee?",
+      "ur": "کیا آپ چائے یا کافی پئیں گے؟",
+      "nl": "Wilt u thee of koffie?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Tea, please. Thank you.",
+          "ur": "چائے، مہربانی۔ شکریہ۔",
+          "nl": "Thee, graag. Dank u."
+        },
+        {
+          "en": "No, thank you.",
+          "ur": "نہیں، شکریہ۔",
+          "nl": "Nee, dank u."
+        }
+      ]
+    },
+    {
+      "id": "would-you-like-some-cake",
+      "emoji": "🍰",
+      "en": "Would you like some cake?",
+      "ur": "کیا آپ کیک لیں گے؟",
+      "nl": "Wilt u een stukje taart?",
+      "image": "",
+      "answers": [
+        {
+          "en": "Yes, please. Thank you.",
+          "ur": "جی ہاں، شکریہ۔",
+          "nl": "Ja, graag. Dank u."
+        },
+        {
+          "en": "Just a little, please.",
+          "ur": "بس تھوڑا سا۔",
+          "nl": "Een klein stukje, graag."
+        },
+        {
+          "en": "No, thank you. I am full.",
+          "ur": "نہیں، شکریہ۔ میرا پیٹ بھرا ہوا ہے۔",
+          "nl": "Nee, dank u. Ik zit vol."
+        }
+      ]
+    },
+    {
+      "id": "you-speak-english-well",
+      "emoji": "🗣️",
+      "en": "You speak English well!",
+      "ur": "آپ اچھی انگریزی بولتے ہیں!",
+      "nl": "U spreekt goed Engels!",
+      "image": "",
+      "answers": [
+        {
+          "en": "Thank you! Only a little.",
+          "ur": "شکریہ! بس تھوڑی سی۔",
+          "nl": "Dank u! Maar een beetje."
+        },
+        {
+          "en": "Thank you. I am learning.",
+          "ur": "شکریہ۔ میں سیکھ {رہا/رہی} ہوں۔",
+          "nl": "Dank u. Ik ben aan het leren."
+        }
+      ]
+    }
+  ]
+}
