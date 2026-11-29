@@ -1,6 +1,6 @@
 // Keeps a copy of the app so it also works without internet (for example at the airport).
 // Online, files always come from the network; the cache is only used as a fallback.
-const CACHE_NAME = 'traveller-v1';
+const CACHE_NAME = 'traveller-v2';
 
 const APP_FILES = [
   './',
@@ -24,6 +24,8 @@ const APP_FILES = [
   'js/profile.js',
   'js/plan.js',
   'js/settings.js',
+  'js/me.js',
+  'js/welcome.js',
   'js/app.js',
   'data/categories.json',
   'data/my-story.json',
