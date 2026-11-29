@@ -99,10 +99,6 @@ const LABELS = {
   },
   fillInNow: { en: 'Fill in now', ur: 'ابھی بھریں' },
   later: { en: 'Later', ur: 'بعد میں' },
-  planExplanation: {
-    en: 'Every day a short lesson of 15–20 minutes. The last days are review and interview practice.',
-    ur: 'ہر روز 15 سے 20 منٹ کا چھوٹا سا سبق۔ آخری دنوں میں دہرائی اور انٹرویو کی مشق۔'
-  },
   noItems: { en: 'Nothing here yet.', ur: 'ابھی یہاں کچھ نہیں ہے۔' },
   noDifficult: {
     en: 'No difficult cards yet. Tap ⭐ on a card to add it here.',

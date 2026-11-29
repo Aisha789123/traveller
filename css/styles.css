@@ -15,7 +15,7 @@
   --color-muted: #4a585d;
   --color-dutch: #3a474c;
   --color-border: #d9d2c5;
-  --color-correct: #17803f;
+  --color-correct: #146c35;
   --color-correct-light: #e1f4e7;
   --color-wrong: #b3261e;
   --color-wrong-light: #fbe4e1;
@@ -1482,10 +1482,6 @@ textarea {
 .topic-title {
   flex: 1;
   font-weight: 700;
-}
-
-.topic-title-urdu {
-  font-size: 20px;
 }
 
 .officer-card {
