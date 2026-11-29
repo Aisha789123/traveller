@@ -3,30 +3,38 @@
    ========================================================================== */
 
 :root {
-  --color-primary: #0f6e6e;
-  --color-primary-dark: #0a5050;
-  --color-primary-light: #e3f2f1;
-  --color-accent: #f08a24;
-  --color-accent-light: #fff1e2;
-  --color-background: #f6f3ed;
+  --color-primary: #0b6b6b;
+  --color-primary-dark: #074d4d;
+  --color-primary-light: #e1f0ee;
+  --color-accent: #b85a00;
+  --color-accent-dark: #8f4500;
+  --color-accent-light: #fff0de;
+  --color-background: #f5f2ec;
   --color-surface: #ffffff;
-  --color-text: #1f2a2e;
-  --color-muted: #5d6b70;
-  --color-border: #dcd6cb;
-  --color-correct: #1d8a4a;
-  --color-correct-light: #e2f5e9;
-  --color-wrong: #c0392b;
-  --color-wrong-light: #fbe6e3;
-  --color-star: #e6a700;
+  --color-text: #1b2629;
+  --color-muted: #4a585d;
+  --color-dutch: #3a474c;
+  --color-border: #d9d2c5;
+  --color-correct: #17803f;
+  --color-correct-light: #e1f4e7;
+  --color-wrong: #b3261e;
+  --color-wrong-light: #fbe4e1;
+  --color-star: #d99a00;
+  --color-star-light: #fff6d6;
 
   --font-english: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-urdu: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Urdu Typesetting", "Noto Naskh Arabic", Tahoma, serif;
 
-  --radius: 16px;
-  --radius-small: 10px;
-  --shadow: 0 2px 8px rgba(31, 42, 46, 0.08);
-  --header-height: 60px;
-  --nav-height: 68px;
+  --space-small: 8px;
+  --space: 16px;
+  --space-large: 24px;
+  --radius: 18px;
+  --radius-small: 12px;
+  --shadow: 0 2px 10px rgba(27, 38, 41, 0.08);
+  --tap-size: 48px;
+  --content-width: 960px;
+  --header-height: 64px;
+  --nav-height: 84px;
 }
 
 * {
@@ -65,13 +73,19 @@ textarea {
   color: inherit;
 }
 
+/* Nastaliq script is tall, so it needs a large line height to never be cut off. */
 [lang="ur"] {
   font-family: var(--font-urdu);
-  line-height: 2.1;
+  line-height: 2.2;
 }
 
 [hidden] {
   display: none !important;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
 }
 
 /* ==========================================================================
@@ -82,22 +96,100 @@ textarea {
   position: sticky;
   top: 0;
   z-index: 10;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  height: var(--header-height);
-  padding: 0 12px;
   background: var(--color-primary);
   color: #fff;
 }
 
+.app-header-inner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: var(--content-width);
+  min-height: var(--header-height);
+  margin: 0 auto;
+  padding: 8px var(--space);
+}
+
 .app-title {
   flex: 1;
+  min-width: 0;
   overflow: hidden;
-  font-size: 20px;
+  font-size: 21px;
   font-weight: 700;
   white-space: nowrap;
   text-overflow: ellipsis;
+}
+
+.app-main {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: var(--space) var(--space) calc(var(--nav-height) + 32px);
+}
+
+.page-section {
+  margin-top: var(--space-large);
+}
+
+.section-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 12px;
+  margin-bottom: 12px;
+  font-size: 22px;
+}
+
+.section-title .label-ur {
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.loading-message,
+.empty-message {
+  padding: 32px 8px;
+  color: var(--color-muted);
+  text-align: center;
+}
+
+.notice {
+  padding: 14px var(--space);
+  border-radius: var(--radius-small);
+  background: var(--color-accent-light);
+}
+
+.notice-error {
+  background: var(--color-wrong-light);
+}
+
+/* Labels are always shown in English with the Urdu under it. */
+.label-ur {
+  display: block;
+  font-size: 1.15em;
+}
+
+/* ==========================================================================
+   Text blocks (English, Urdu, Dutch)
+   ========================================================================== */
+
+.phrase-block {
+  min-width: 0;
+}
+
+.english-text {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.urdu-text {
+  font-size: 25px;
+  text-align: right;
+}
+
+.dutch-text {
+  color: var(--color-dutch);
+  font-size: 16px;
 }
 
 .header-button {
@@ -113,12 +205,6 @@ textarea {
   font-size: 22px;
   text-decoration: none;
   cursor: pointer;
-}
-
-.app-main {
-  max-width: 760px;
-  margin: 0 auto;
-  padding: 16px 16px calc(var(--nav-height) + 24px);
 }
 
 .bottom-nav {
@@ -156,78 +242,11 @@ textarea {
   font-weight: 700;
 }
 
-.page-section {
-  margin-top: 24px;
-}
-
-.section-title {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 4px 12px;
-  margin-bottom: 12px;
-  font-size: 21px;
-}
-
-.section-title .label-ur {
-  font-size: 17px;
-  font-weight: 400;
-}
-
-.loading-message,
-.empty-message {
-  padding: 32px 8px;
-  color: var(--color-muted);
-  text-align: center;
-}
-
-.notice {
-  padding: 14px 16px;
-  border-radius: var(--radius-small);
-  background: var(--color-accent-light);
-}
-
-.notice-error {
-  background: var(--color-wrong-light);
-}
-
-/* Labels are always shown in English with Urdu next to or under it. */
-.label-ur {
-  display: block;
-  font-size: 0.85em;
-}
-
-/* ==========================================================================
-   Text blocks (English, Urdu, Dutch)
-   ========================================================================== */
-
-.phrase-block {
-  min-width: 0;
-}
-
 .phrase-english-row {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 6px 10px;
-}
-
-.english-text {
-  font-size: 20px;
-  font-weight: 600;
-}
-
-.urdu-text {
-  margin-top: 2px;
-  font-size: 19px;
-  text-align: right;
-}
-
-.dutch-text {
-  margin-top: 2px;
-  color: var(--color-muted);
-  font-size: 16px;
 }
 
 .audio-buttons {
@@ -269,7 +288,7 @@ textarea {
 }
 
 .welcome-urdu {
-  font-size: 19px;
+  font-size: 24px;
   text-align: right;
 }
 
@@ -319,12 +338,18 @@ textarea {
 }
 
 .category-title-urdu {
-  font-size: 15px;
+  font-size: 19px;
 }
 
 @media (min-width: 600px) {
   .category-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 900px) {
+  .category-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 
@@ -347,7 +372,7 @@ textarea {
 }
 
 .category-header-urdu {
-  font-size: 19px;
+  font-size: 24px;
 }
 
 .section-tabs {
@@ -376,7 +401,7 @@ textarea {
 
 .section-tab .label-ur {
   font-weight: 400;
-  font-size: 13px;
+  font-size: 16px;
 }
 
 .section-tab.is-active {
@@ -397,10 +422,17 @@ textarea {
 }
 
 .item-list {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  margin-top: 16px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  margin-top: var(--space);
+}
+
+@media (min-width: 768px) {
+  .item-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
 }
 
 .item-card {
@@ -480,7 +512,7 @@ textarea {
 }
 
 .answer-block .urdu-text {
-  font-size: 17px;
+  font-size: 22px;
 }
 
 .personal-answer {
@@ -754,7 +786,7 @@ textarea {
 
 .learn-urdu {
   width: 100%;
-  font-size: 26px;
+  font-size: 30px;
   text-align: center;
 }
 
@@ -827,7 +859,7 @@ textarea {
 }
 
 .quiz-urdu {
-  font-size: 24px;
+  font-size: 28px;
   text-align: center;
 }
 
@@ -879,7 +911,7 @@ textarea {
 }
 
 .option-button.option-urdu {
-  font-size: 21px;
+  font-size: 25px;
   font-weight: 400;
   text-align: right;
 }
@@ -1005,7 +1037,7 @@ textarea {
 }
 
 .topic-title-urdu {
-  font-size: 16px;
+  font-size: 20px;
 }
 
 .officer-card {
@@ -1049,7 +1081,7 @@ textarea {
 }
 
 .interview-intro-urdu {
-  font-size: 19px;
+  font-size: 24px;
 }
 
 /* ==========================================================================
@@ -1061,7 +1093,7 @@ textarea {
 }
 
 .feature-text-urdu {
-  font-size: 17px;
+  font-size: 21px;
 }
 
 .notice-success {
@@ -1233,7 +1265,7 @@ textarea.text-input {
 }
 
 .today-title-urdu {
-  font-size: 17px;
+  font-size: 21px;
 }
 
 .today-arrow {
