@@ -28,6 +28,7 @@ const InterviewPage = {
   },
 
   start() {
+    Progress.rememberActivity(this.params, 'interviewSimulation', '🛂');
     this.questions = this.pickQuestions();
     this.currentIndex = 0;
     this.results = [];

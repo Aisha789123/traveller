@@ -5,10 +5,10 @@ const QuizPage = {
   maxQuestions: 10,
   optionCount: 4,
   modes: {
-    listen: { titleKey: 'listenAndChoose' },
-    read: { titleKey: 'readAndChoose' },
-    reverse: { titleKey: 'urduToEnglish' },
-    answer: { titleKey: 'answerTheQuestion' }
+    listen: { titleKey: 'listenAndChoose', icon: '👂' },
+    read: { titleKey: 'readAndChoose', icon: '👀' },
+    reverse: { titleKey: 'urduToEnglish', icon: '🔁' },
+    answer: { titleKey: 'answerTheQuestion', icon: '💬' }
   },
 
   params: null,
@@ -32,6 +32,7 @@ const QuizPage = {
       Router.render(emptyMessage(params.get('difficult') ? 'noDifficult' : 'noItems'));
       return;
     }
+    Progress.rememberActivity(params, this.modes[this.mode].titleKey, this.modes[this.mode].icon);
     this.showQuestion();
   },
 

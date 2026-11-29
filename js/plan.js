@@ -139,48 +139,69 @@ const Plan = {
     return linkButton(routeLink('day', { number: params.get('day') }), `📅 ${label('backToDay')}`, 'button-accent');
   },
 
-  // The plan overview shown on the home page.
-  homeSection() {
+  // The "Today's lesson" card on the home page.
+  todayCard() {
     if (!this.getLength()) {
       return `
-        <section class="plan-card">
-          <h2 class="plan-title">${label('choosePlan')}</h2>
-          ${linkButton('#/settings', `⚙️ ${label('settings')}`, 'button-primary')}
+        <section class="today-card">
+          <h2 class="today-heading">${label('choosePlan')}</h2>
+          ${linkButton('#/settings', `⚙️ ${label('settings')}`, 'button-primary button-large')}
         </section>`;
     }
 
     const days = this.getDays();
     const completedCount = this.getCompletedDayCount();
+    const isPlanDone = completedCount === days.length;
     const currentDayNumber = this.getCurrentDayNumber();
     const currentDay = days[currentDayNumber - 1];
     const progressPercent = Math.round((completedCount / days.length) * 100);
+    const startLink = isPlanDone ? '#/interview' : routeLink('day', { number: currentDayNumber });
 
     return `
-      <section class="plan-card">
-        <div class="plan-stats">
-          <div class="plan-stat">
-            <span class="plan-stat-number">${completedCount} / ${days.length}</span>
-            <span class="plan-stat-label">${label('daysCompleted')}</span>
-          </div>
-          <div class="plan-stat">
-            <span class="plan-stat-number">🔥 ${Progress.getStreak()}</span>
-            <span class="plan-stat-label">${label('streak')}</span>
+      <section class="today-card">
+        <p class="today-day">${escapeHtml(LABELS.day.en)} ${currentDayNumber} ${escapeHtml(LABELS.of.en)} ${days.length}</p>
+        <h2 class="today-heading">${label(isPlanDone ? 'planDone' : 'todaysLesson')}</h2>
+        <div class="today-lesson">
+          <span class="today-emoji" aria-hidden="true">${isPlanDone ? '🏆' : currentDay.emoji}</span>
+          <div class="today-lesson-text">
+            <p class="today-title">${escapeHtml(currentDay.title.en)}</p>
+            <p class="today-title-urdu" lang="ur" dir="rtl">${escapeHtml(currentDay.title.ur)}</p>
           </div>
         </div>
-        <div class="progress-bar"><span class="progress-bar-fill" style="width: ${progressPercent}%"></span></div>
-        <a class="today-button" href="${routeLink('day', { number: currentDayNumber })}">
-          <span class="today-emoji" aria-hidden="true">${currentDay.emoji}</span>
-          <span class="today-text">
-            <span class="today-day">${escapeHtml(LABELS.day.en)} ${currentDayNumber} · ${label('continueLesson')}</span>
-            <span class="today-title">${escapeHtml(currentDay.title.en)}</span>
-            <span class="today-title-urdu" lang="ur" dir="rtl">${escapeHtml(currentDay.title.ur)}</span>
-          </span>
-          <span class="today-arrow" aria-hidden="true">→</span>
-        </a>
-        <div class="day-grid">
-          ${days.map((day, index) => this.dayTile(index + 1, currentDayNumber)).join('')}
+        ${linkButton(startLink, `▶ ${label(isPlanDone ? 'interviewSimulation' : 'start')}`, 'button-accent button-large today-start')}
+        ${this.tripCountdown()}
+        <div class="today-progress">
+          <div class="progress-bar"><span class="progress-bar-fill" style="width: ${progressPercent}%"></span></div>
+          <p class="today-progress-text">${completedCount} / ${days.length} ${escapeHtml(LABELS.daysCompleted.en)}</p>
+          <p class="today-progress-urdu" lang="ur" dir="rtl">${days.length} ${escapeHtml(LABELS.of.ur)} ${completedCount} ${escapeHtml(LABELS.daysCompleted.ur)}</p>
+          ${this.streakText()}
         </div>
+        <details class="all-days">
+          <summary class="all-days-toggle">${label('allDays')}</summary>
+          <div class="day-grid">
+            ${days.map((day, index) => this.dayTile(index + 1, currentDayNumber)).join('')}
+          </div>
+        </details>
       </section>`;
+  },
+
+  streakText() {
+    const streak = Progress.getStreak();
+    if (streak < 2) return '';
+    return `<p class="today-progress-text">🔥 ${escapeHtml(LABELS.streak.en.replace('{days}', streak))}
+      <span class="label-ur" lang="ur" dir="rtl">${escapeHtml(LABELS.streak.ur.replace('{days}', streak))}</span></p>`;
+  },
+
+  tripCountdown() {
+    const daysUntilTrip = this.getDaysUntilTrip();
+    if (daysUntilTrip === null || daysUntilTrip < 0) return '';
+    const key = daysUntilTrip === 0 ? 'tripToday' : daysUntilTrip === 1 ? 'tripTomorrow' : 'daysUntilTrip';
+    const text = LABELS[key];
+    return `
+      <p class="trip-countdown">✈️
+        <span>${escapeHtml(text.en.replace('{days}', daysUntilTrip))}</span>
+        <span class="label-ur" lang="ur" dir="rtl">${escapeHtml(text.ur.replace('{days}', daysUntilTrip))}</span>
+      </p>`;
   },
 
   dayTile(dayNumber, currentDayNumber) {

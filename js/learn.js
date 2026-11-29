@@ -16,6 +16,7 @@ const LearnPage = {
       return;
     }
 
+    Progress.rememberActivity(params, 'learn', '📖');
     const onKeyDown = (event) => this.handleKey(event);
     document.addEventListener('keydown', onKeyDown);
     Router.leaveHandler = () => document.removeEventListener('keydown', onKeyDown);
@@ -56,6 +57,7 @@ const LearnPage = {
     document.getElementById('previous-card').addEventListener('click', () => this.goTo(this.currentIndex - 1));
     document.getElementById('next-card').addEventListener('click', () => this.goTo(this.currentIndex + 1));
     this.bindSwipe(document.getElementById('learn-card'));
+    Progress.markLearned(item.key);
     Speech.autoSpeak(item.en);
   },
 
