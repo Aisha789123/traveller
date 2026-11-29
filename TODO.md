@@ -19,7 +19,37 @@
 - My story: profile form and personal sentences. Personal answers appear above the example answers, are used as the right answer in Answer the question and the interview, and can be practised on their own.
 - 15 and 20 day plans with daily steps, review of earlier days, completed days, streak, and free access to every day.
 - Offline support (service worker) and "Add to Home screen" (manifest).
-- Tested with a local server in headless Chrome and Edge: no JavaScript errors, all JSON files load, no horizontal scrolling at 360px on any page, desktop layout checked at 1280px, Dutch can be switched off, the app works offline after the first visit.
+- Tested with a local server in headless Chrome and Edge: no JavaScript errors, all JSON files load, no horizontal scrolling and no cut-off Urdu at 360–1280px on any page, Dutch can be switched off, the app works offline after the first visit.
+
+## Design update (second round)
+
+What changed:
+- Phone first: tested every page at 360, 390, 430, 768 and 1280px. On desktop the content is up to 960px wide, topics show in 3–4 columns and cards in 2 columns.
+- Calmer colours with better contrast (all text colours pass WCAG AA), base text 18px, Urdu about 1.25× bigger with a large line height, tap targets of at least 48px.
+- Bottom navigation with 4 items in English and Urdu: Home, Topics, Practice, Me. The active item has a coloured background. The ⚙️ button is gone; Settings is under *Me*.
+- A clear "← Back / واپس" button on every page that is not in the bottom bar. If a page was opened directly (for example from a bookmark), Back goes to the page above it instead of leaving the app. The phone's back button works on every page, including the welcome steps.
+- First-time welcome flow: welcome → trip date (or "about 15 / 20 days") → My story now or later.
+- Home: one big *Today's lesson* card with Start, days until the trip and progress, then *Continue where you left off*, then the topics with a small progress bar each.
+- Topic page: tabs with Urdu labels and counts, one big *Start learning* button, and one *Practise* button that opens a list of exercises.
+- Cards: big emoji on the left, bold English, big right-aligned Urdu right under it, dark grey Dutch, coloured *Listen / سنیں* and *Slow / آہستہ* buttons, and a ⭐ button with a clear filled state.
+- Quiz feedback: big green ✓ or red ✗, ✓/✗ marks on the options, and the right answer with audio.
+- General texts now say Europe instead of the Netherlands. The Dutch option in Settings is called "Show Dutch translation (for the Netherlands)".
+- Offline cache raised to version 2, with the new files added.
+
+Choices in this round:
+- **Plan from the trip date**: fewer than 18 days until the trip → 15 day plan, otherwise 20 days. A date in the past or today also gives the 15 day plan. "About 15 / 20 days" saves a trip date 15 or 20 days from today, so the countdown also works then.
+- **Changing the trip date in Settings does not change the plan automatically**, so progress is never switched to another plan by accident. The plan can be changed with its own buttons just below.
+- **"Reset all progress"** now keeps the trip date, the plan and My story. It clears days done, the streak, difficult cards, learned cards and "continue where you left off".
+- **Topic progress** counts the cards that were shown in Learn mode. Quizzes do not count, because a quiz only shows 10 random cards.
+- **"Continue where you left off"** opens the last Learn, quiz or interview page from the start (not at the same card).
+- The *Today's lesson* Start button opens the day page with its steps, not the first step directly, so the traveller sees what the lesson contains. After the last day it opens the interview.
+- *Me* shows My story, Difficult cards and Settings. The Difficult cards are also under *Practice*.
+- The welcome screens hide the bottom bar so there is only one thing to do on each screen.
+- The Learn mode button for the previous card is now called "Previous / پچھلا", so it is not confused with the Back button at the top.
+
+Known small points:
+- In *Answer the question*, a wrong option can sometimes also be a reasonable answer (for example "He is my son." for "Who are you visiting?"), because wrong options come from other questions in the same topic. Grouping similar questions would fix this.
+- The day tiles in *All days* on the home screen are still simple numbers. Day titles could be shown there too.
 
 ## Choices I made (please check)
 
@@ -27,11 +57,10 @@
 - **Wrong answers become ⭐ difficult cards automatically**, so the Difficult list fills itself. They can be removed by tapping ⭐ again.
 - **The 15-day plan focuses on sentences and questions.** There is not enough time to learn every word of all 15 topics in 12 lesson days, so for the later topics the plan uses the sentences and questions. All words are still in the topic pages. The 20-day plan covers every topic completely.
 - **Lesson size**: a day has about 40–70 short cards plus 3–5 short quizzes (10 questions each). Day 2 (numbers, days, months) is the biggest, but those cards are very quick.
-- **Interview**: 8 questions. It always starts with "Passport, please" and always asks about purpose, length of stay, where you will stay, and the return ticket. The other 3 are chosen at random. It ends with "Welcome to the Netherlands".
+- **Interview**: 8 questions. It always starts with "Passport, please" and always asks about purpose, length of stay, where you will stay, and the return ticket. The other 3 are chosen at random. It ends with "Welcome to the Netherlands" (an example; the intro text says "an airport in Europe").
 - **Wrong options** in Answer the question and the interview come from answers to *other* questions. Short replies like "Yes." or "Okay." are never used as wrong options, because they could also be right.
 - **Numbers**: 0–21, the tens and 100 have cards. Other numbers (like 35) are not separate cards.
 - **Dutch** uses the polite "u" with strangers and the informal "je/jullie" with family and hosts.
-- **Navigation**: the bottom bar has Home, Practice, Interview, Difficult and My story. Settings is the ⚙️ button at the top.
 - **Listen & choose** shows a 👂 instead of the picture, because the picture would give away the answer.
 - **"Other" in My story**: a city or job that is not in the list can be typed in English. That text then also appears unchanged in the Urdu and Dutch sentences.
 - On Windows computers the 🇳🇱 and 🇵🇰 flags show as letters ("NL", "PK"). On Android phones they show as flags.

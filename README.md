@@ -1,8 +1,8 @@
 # Traveller
 
-Traveller is a small web app for people from Pakistan who are going to visit the Netherlands (or another country in Europe) for a family visit or a holiday. It teaches the English they really need: what to **say**, what to **ask**, and how to **understand and answer** the questions that officers, staff and other people will ask them.
+Traveller is a small web app for people from Pakistan who are going to Europe for a family visit or a holiday. The examples use the Netherlands (Amsterdam, Utrecht, a Dutch translation), but the English works everywhere. It teaches the English they really need: what to **say**, what to **ask**, and how to **understand and answer** the questions that officers, staff and other people will ask them.
 
-Everything is shown in English, Urdu and Dutch, with large text and buttons for use on a phone. Every English word and sentence can be played aloud.
+Everything is shown in English, Urdu and Dutch (the Dutch can be switched off). The app is made for an Android phone first: large text, large buttons, and labels in English and Urdu. Every English word and sentence can be played aloud.
 
 Live version: https://aisha789123.github.io/traveller/
 
@@ -22,16 +22,19 @@ Live version: https://aisha789123.github.io/traveller/
   - Answer the question: hear a question and choose a good answer.
   - Airport interview: a role-play of 8 passport control questions with a score at the end.
   - Difficult cards: tap ⭐ on any card (wrong answers are added automatically).
-- **Learning plan** of 15 or 20 days, with a short lesson each day, review of earlier days, progress and a streak. Any day can be opened at any time.
+- **Learning plan** of 15 or 20 days, chosen automatically from the trip date, with a short lesson each day, review of earlier days, progress, a streak and a countdown to the trip. Any day can be opened at any time.
+- **Topic progress**: every topic shows how much of it has been learned.
 - Works **offline** after the first visit, so it can be used at the airport without internet.
 
 ## How to use it
 
 1. Open the app in Google Chrome on the phone (Android works best).
-2. Choose a 15 or 20 day plan on the home screen.
-3. Fill in **My story** (👤 at the bottom). Everything is optional and stays on the phone.
-4. Each day, open today's lesson and do the steps from top to bottom.
-5. Before the trip, practise the **Airport interview** (🛂) a few times.
+2. The first time, a short welcome asks when the trip is: pick the date, or choose "in about 15 days" / "in about 20 days". With fewer than 18 days the app uses the 15 day plan, otherwise the 20 day plan.
+3. Fill in **My story** now or later (👤 *Me* at the bottom). Everything is optional and stays on the phone.
+4. Each day, tap **Start** on the *Today's lesson* card and do the steps from top to bottom.
+5. Before the trip, practise the **Airport interview** (🎯 *Practice*) a few times.
+
+The bottom bar has four parts: **Home** (today's lesson), **Topics** (all 15 topics), **Practice** (interview and mixed practice) and **Me** (My story, difficult cards and settings). On every other page there is a **← Back / واپس** button at the top left; the phone's own back button works too.
 
 Tip: add the app to the home screen (Chrome menu → *Add to Home screen*). It then opens like a normal app.
 
@@ -40,15 +43,16 @@ Tip: add the app to the home screen (Chrome menu → *Add to Home screen*). It t
 The audio uses the voice that is built into the phone or browser.
 
 - Android: *Settings → Text-to-speech* (or *Accessibility → Text-to-speech*) → choose *Google* → install the *English (United Kingdom)* voice.
-- In the app, open ⚙️ Settings to pick another English voice and test it.
+- In the app, open *Me → Settings* to pick another English voice and test it.
 
 ## Settings
 
-- Show or hide the Dutch translation (shown by default).
+- Show or hide the Dutch translation, for trips to the Netherlands (shown by default).
 - Play English audio automatically.
 - Choose the English voice.
+- Change the trip date.
 - Change the plan (15 or 20 days).
-- Reset all progress.
+- Reset all progress (the trip date, plan and My story are kept).
 
 ## Running it locally
 
@@ -77,8 +81,13 @@ js/                 One file per part of the app
   data.js           Loads the JSON files
   progress.js       Difficult cards and streak
   router.js         Navigation between pages (#/home, #/category?id=…)
-  home.js, category.js, learn.js, quiz.js, interview.js,
-  practice.js, profile.js, plan.js, settings.js
+  home.js           Home page and the list of topics
+  category.js       Topic page and the shared card layout
+  learn.js, quiz.js, interview.js, practice.js
+  profile.js        My story
+  plan.js           Learning plan, trip date and day pages
+  settings.js, me.js
+  welcome.js        First-time setup
   app.js            Starts the app
 data/
   categories.json   The list and order of the topics
@@ -125,6 +134,10 @@ Notes:
 - Some Urdu sentences are different for men and women. Write both forms in curly brackets, male form first: `میں اپنے گھر والوں سے ملنے {آیا/آئی} ہوں۔` The app shows the right form based on the choice in *My story*, or both forms when nothing is chosen.
 - To add a topic: create `data/<id>.json` and add the id to `data/categories.json`.
 - The personal sentences and answers in `my-story.json` use placeholders like `{name}` and `{visitCity}`. The `questions` list says for which questions a personal answer is shown, as `topic-id/question-id`.
+
+## Offline cache
+
+`sw.js` keeps a copy of the app for offline use. Online, the newest files are always loaded first. When you add a new JavaScript or CSS file, add it to `APP_FILES` in `sw.js`, and raise the number in `CACHE_NAME` (for example `traveller-v3`) so phones replace their old copy.
 
 ## Privacy
 
