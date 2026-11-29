@@ -48,7 +48,6 @@ Choices in this round:
 - The Learn mode button for the previous card is now called "Previous / پچھلا", so it is not confused with the Back button at the top.
 
 Known small points:
-- In *Answer the question*, a wrong option can sometimes also be a reasonable answer (for example "He is my son." for "Who are you visiting?"), because wrong options come from other questions in the same topic. Grouping similar questions would fix this.
 - The day tiles in *All days* on the home screen are still simple numbers. Day titles could be shown there too.
 
 ## Choices I made (please check)
@@ -58,12 +57,33 @@ Known small points:
 - **The 15-day plan focuses on sentences and questions.** There is not enough time to learn every word of all 15 topics in 12 lesson days, so for the later topics the plan uses the sentences and questions. All words are still in the topic pages. The 20-day plan covers every topic completely.
 - **Lesson size**: a day has about 40–70 short cards plus 3–5 short quizzes (10 questions each). Day 2 (numbers, days, months) is the biggest, but those cards are very quick.
 - **Interview**: 8 questions. It always starts with "Passport, please" and always asks about purpose, length of stay, where you will stay, and the return ticket. The other 3 are chosen at random. It ends with "Welcome to the Netherlands" (an example; the intro text says "an airport in Europe").
-- **Wrong options** in Answer the question and the interview come from answers to *other* questions. Short replies like "Yes." or "Okay." are never used as wrong options, because they could also be right.
+- **Wrong options** in Answer the question and the interview: see "Wrong options in the answer quizzes" below.
 - **Numbers**: 0–21, the tens and 100 have cards. Other numbers (like 35) are not separate cards.
 - **Dutch** uses the polite "u" with strangers and the informal "je/jullie" with family and hosts.
 - **Listen & choose** shows a 👂 instead of the picture, because the picture would give away the answer.
 - **"Other" in My story**: a city or job that is not in the list can be typed in English. That text then also appears unchanged in the Urdu and Dutch sentences.
 - On Windows computers the 🇳🇱 and 🇵🇰 flags show as letters ("NL", "PK"). On Android phones they show as flags.
+
+## Wrong options in the answer quizzes
+
+How it works now:
+- Every question has **subjects** (like `time`, `place`, `people`, `money`, `food`). Wrong options only come from questions that share no subject with the question, from other topics first. So for "Who are you visiting?" the wrong options are about time, money, food and so on, never about family.
+- All 27 passport control questions have three fixed **wrongOptions**, which are always used there (also in the interview). They are answers from other passport control questions, so they are believable at the border but clearly wrong (for example "Three weeks." or "I have 500 euros." for "Who are you visiting?"). Their Urdu and Dutch are the same as in the original answers.
+- Open questions that can be answered with almost any request ("Can I help you?", "Do you need help?", "Do you need anything?", "Anything else?", "Are you lost?") also have fixed wrongOptions: facts like "I am 62.", "I am from Karachi." or "Since yesterday.", which are never a reply to an offer of help.
+- Replies that fit almost any question are never used as wrong options: "Yes…", "No…", "Okay", "Here…", "Of course", "Fine", "Very good", "Just…", "Not…", "A little", anything with "thank you" or "sorry", "I don't know", "I am not sure", and every reply that is itself a question ("How long?", "Is it halal?").
+- A number answer like "Two, please." fits every "how many" question, so those questions share the subject `count`.
+- The old rule for short replies had a small mistake and never worked, so "Yes." or "Okay." could be shown as a wrong option before. This is fixed.
+
+Checked with `node tools/check-answer-options.mjs` (189 questions). It reports 36 possible problems. I looked at each one and all are fine:
+- "Have you been to Europe before?" (27): the real answer mentions the Netherlands, so every place answer is reported ("To Amsterdam.", "At a hotel in Amsterdam."). They do not answer the question. This question has fixed wrong options anyway.
+- "Can I see your boarding pass?" (7): the answer "One moment, it is in my bag." mentions a bag, so "One suitcase." and "Only this bag." are reported. They do not answer the question.
+- "How much money do you have with you?" (2): the answer mentions "my son", so "At my son's house." and "I am visiting my sister." are reported. They do not answer the question.
+
+Doubtful cases the script cannot find (please check):
+- **"Sorry?"** (Basics) asks the other person to say it again, so in a way any sentence could be the answer. The wrong options are now from other subjects, but this question is still a bit strange in a quiz. It could be left out of *Answer the question*.
+- **"What do you want to do today?"** and **"Why are you here?"**: answers like "I want to see the city." and "For a holiday." are close. They now share the subject `purpose`, so they are never mixed, but please check that other answers do not fit too.
+- **"How was your stay?"** and **"Is everything okay?"** share the subject `greeting` with "How are you?", because "I am a little tired." could also be an answer to them.
+- A wrong option can be an example answer that happens to be true for the traveller (for example "Three weeks."), but it is always about something else than the question, so it is still wrong there.
 
 ## Translations I am not sure about
 

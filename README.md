@@ -95,6 +95,8 @@ data/
   my-story.json     Lists and sentence templates for "My story"
   plans.json        The 15 and 20 day plans
 sw.js               Offline support
+tools/
+  check-answer-options.mjs   Checks the wrong options of the answer quizzes
 manifest.json       Lets the app be added to the home screen
 ```
 
@@ -117,9 +119,13 @@ All lessons are in the JSON files in `data/`. A topic file looks like this:
   "questions": [
     {
       "id": "purpose-of-visit", "emoji": "🎯",
-      "en": "What is the purpose of your visit?", "ur": "…", "nl": "…", "image": "",
+      "en": "What is the purpose of your visit?", "ur": "…", "nl": "…",
+      "subjects": ["purpose", "people"], "image": "",
       "answers": [
         { "en": "I am visiting my family.", "ur": "…", "nl": "Ik bezoek mijn familie." }
+      ],
+      "wrongOptions": [
+        { "en": "Three weeks.", "ur": "تین ہفتے۔", "nl": "Drie weken." }
       ]
     }
   ]
@@ -133,6 +139,10 @@ Notes:
 - Long word lists can use **groups** (see `basics.json`: numbers, days, months).
 - Some Urdu sentences are different for men and women. Write both forms in curly brackets, male form first: `میں اپنے گھر والوں سے ملنے {آیا/آئی} ہوں۔` The app shows the right form based on the choice in *My story*, or both forms when nothing is chosen.
 - To add a topic: create `data/<id>.json` and add the id to `data/categories.json`.
+- **subjects** (questions only) say what a question is about, like `time`, `place`, `people` or `money`. In *Answer the question* and the interview, the wrong options only come from questions that share **no** subject with the question. That way "My son." is never shown as a wrong answer to "Who are you visiting?". When a new question could be answered with the answers of another question, give both a shared subject.
+- **wrongOptions** (optional, questions only) are fixed wrong answers, used before any others. All passport control questions have three. They should be clearly wrong but believable at that moment (for example "Three weeks." for "Who are you visiting?").
+- Replies that fit almost any question ("Yes.", "Okay.", "Sorry, …", "I don't know", or a question back like "How long?") are never used as wrong options.
+- After changing questions or answers, run `node tools/check-answer-options.mjs`. It lists the wrong options that might also be a good answer (same kind of words as the real answers) and stops with an error when a question has no subjects or too few wrong options. `--all` prints every possible wrong option.
 - The personal sentences and answers in `my-story.json` use placeholders like `{name}` and `{visitCity}`. The `questions` list says for which questions a personal answer is shown, as `topic-id/question-id`.
 
 ## Offline cache
