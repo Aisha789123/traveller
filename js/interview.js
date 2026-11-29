@@ -163,16 +163,8 @@ const InterviewPage = {
   },
 
   resultCard(result) {
-    return `
-      <article class="item-card">
-        <div class="item-card-top">
-          <span class="item-emoji" aria-hidden="true">${result.isCorrect ? '✅' : '❌'}</span>
-          <div class="item-card-text">
-            ${phraseBlock(result.question.item)}
-            <div class="answer-list">${phraseBlock(result.question.correctAnswer, 'answer-block')}</div>
-          </div>
-        </div>
-      </article>`;
+    const resultItem = { ...result.question.item, emoji: result.isCorrect ? '✅' : '❌', image: '' };
+    return phraseCard(resultItem, '', singleAnswerBox(result.question.correctAnswer));
   }
 };
 

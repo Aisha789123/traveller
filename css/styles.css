@@ -397,8 +397,17 @@ textarea {
   color: var(--color-accent-dark);
 }
 
-.answer-list .audio-button {
-  padding: 0 10px;
+/* Inside boxes there is less room, so the buttons are a bit smaller. */
+.answer-list .audio-buttons,
+.personal-section .audio-buttons {
+  gap: 6px;
+}
+
+.answer-list .audio-button,
+.personal-section .audio-button {
+  gap: 4px;
+  padding: 0 8px;
+  font-size: 15px;
 }
 
 .audio-button:active {
@@ -787,14 +796,10 @@ textarea {
   object-fit: cover;
 }
 
-.item-card-text,
 .item-card-english {
   flex: 1;
-  min-width: 0;
-}
-
-.item-card-english {
   align-self: center;
+  min-width: 0;
 }
 
 .difficult-button {
@@ -847,6 +852,7 @@ textarea {
   border-top: 1px solid rgba(7, 77, 77, 0.15);
 }
 
+.answer-block:first-child,
 .answer-list-title + .answer-block,
 .personal-answer .answer-block {
   padding-top: 0;
@@ -1593,10 +1599,14 @@ textarea.text-input {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  padding: 14px;
+  padding: 10px;
   border: 2px solid var(--color-accent);
   border-radius: var(--radius);
   background: var(--color-accent-light);
+}
+
+.personal-section .item-card {
+  box-shadow: none;
 }
 
 .personal-section-title {

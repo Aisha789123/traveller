@@ -75,11 +75,7 @@ const CategoryPage = {
     return `
       <section class="page-section personal-section">
         <h3 class="personal-section-title">✨ ${label('myStory')}</h3>
-        ${storyItems.map((item) => `
-          <div class="item-card-top">
-            ${itemPicture(item, 'item-emoji')}
-            <div class="item-card-text">${phraseBlock(item)}</div>
-          </div>`).join('')}
+        ${storyItems.map((item) => phraseCard(item)).join('')}
         ${linkButton(routeLink('learn', { story: 1 }), `📖 ${label('learnMyStory')}`)}
       </section>`;
   },
@@ -98,20 +94,31 @@ const CategoryPage = {
   },
 
   itemCard(item) {
-    return `
-      <article class="item-card">
-        <div class="item-card-top">
-          ${itemPicture(item, 'item-emoji')}
-          <p class="english-text item-card-english" lang="en">${escapeHtml(item.en)}</p>
-          ${difficultButton(item.key)}
-        </div>
-        ${urduText(item.ur)}
-        ${dutchText(item.nl)}
-        ${audioButtons(item.en)}
-        ${item.section === 'questions' ? answerList(item) : ''}
-      </article>`;
+    return phraseCard(item, difficultButton(item.key), item.section === 'questions' ? answerList(item) : '');
   }
 };
+
+// A card with the picture and English on top, then Urdu, Dutch and the audio buttons.
+// Extra markup can be added next to the English (like ⭐) and at the bottom (like answers).
+function phraseCard(item, topMarkup, bottomMarkup) {
+  return `
+    <article class="item-card">
+      <div class="item-card-top">
+        ${itemPicture(item, 'item-emoji')}
+        <p class="english-text item-card-english" lang="en">${escapeHtml(item.en)}</p>
+        ${topMarkup || ''}
+      </div>
+      ${urduText(item.ur)}
+      ${dutchText(item.nl)}
+      ${audioButtons(item.en)}
+      ${bottomMarkup || ''}
+    </article>`;
+}
+
+// One answer in a highlighted box, used under a question.
+function singleAnswerBox(answer) {
+  return `<div class="answer-list">${phraseBlock(answer, 'answer-block')}</div>`;
+}
 
 function difficultButton(itemKey) {
   const isDifficult = Progress.isDifficult(itemKey);

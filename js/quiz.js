@@ -218,16 +218,7 @@ const QuizPage = {
   },
 
   mistakeCard(question) {
-    return `
-      <article class="item-card">
-        <div class="item-card-top">
-          ${itemPicture(question.item, 'item-emoji')}
-          <div class="item-card-text">
-            ${phraseBlock(question.item)}
-            ${this.mode === 'answer' ? `<div class="answer-list">${phraseBlock(question.correctAnswer, 'answer-block')}</div>` : ''}
-          </div>
-        </div>
-      </article>`;
+    return phraseCard(question.item, '', this.mode === 'answer' ? singleAnswerBox(question.correctAnswer) : '');
   }
 };
 
