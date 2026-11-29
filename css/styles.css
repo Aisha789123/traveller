@@ -1258,22 +1258,26 @@ textarea {
 }
 
 .option-button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   width: 100%;
-  min-height: 60px;
-  padding: 10px 16px;
+  min-height: 64px;
+  padding: 10px var(--space);
   border: 2px solid var(--color-border);
   border-radius: var(--radius);
   background: var(--color-surface);
+  box-shadow: var(--shadow);
   font-size: 19px;
-  font-weight: 600;
-  text-align: left;
+  font-weight: 700;
+  text-align: start;
   cursor: pointer;
 }
 
 .option-button.option-urdu {
   font-size: 25px;
   font-weight: 400;
-  text-align: right;
+  line-height: 2;
 }
 
 .option-button:not(:disabled):active {
@@ -1281,7 +1285,14 @@ textarea {
 }
 
 .option-button:disabled {
+  color: var(--color-text);
   cursor: default;
+}
+
+/* After answering: a ✓ on the right option and a ✗ on a wrong choice. */
+.option-button.is-correct,
+.option-button.is-wrong {
+  border-width: 3px;
 }
 
 .option-button.is-correct {
@@ -1294,34 +1305,105 @@ textarea {
   background: var(--color-wrong-light);
 }
 
+.option-button.is-correct::after,
+.option-button.is-wrong::after {
+  flex-shrink: 0;
+  margin-inline-start: auto;
+  font-family: var(--font-english);
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.option-button.is-correct::after {
+  content: "✓";
+  color: var(--color-correct);
+}
+
+.option-button.is-wrong::after {
+  content: "✗";
+  color: var(--color-wrong);
+}
+
 .quiz-feedback:not(:empty) {
-  margin-top: 16px;
+  margin-top: var(--space);
 }
 
 .feedback-box {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  padding: 14px;
+  padding: var(--space);
+  border: 3px solid;
   border-radius: var(--radius);
 }
 
 .feedback-correct {
+  border-color: var(--color-correct);
   background: var(--color-correct-light);
 }
 
 .feedback-wrong {
+  border-color: var(--color-wrong);
   background: var(--color-wrong-light);
 }
 
+.feedback-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.feedback-icon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.feedback-correct .feedback-icon {
+  background: var(--color-correct);
+}
+
+.feedback-wrong .feedback-icon {
+  background: var(--color-wrong);
+}
+
 .feedback-title {
-  font-size: 20px;
-  font-weight: 700;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.feedback-correct .feedback-title {
+  color: var(--color-correct);
+}
+
+.feedback-wrong .feedback-title {
+  color: var(--color-wrong);
 }
 
 .feedback-title .label-ur {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+.feedback-answer-label {
+  color: var(--color-muted);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.feedback-answer-label .label-ur {
   display: inline;
   margin-left: 8px;
+  font-weight: 400;
 }
 
 .quiz-next {

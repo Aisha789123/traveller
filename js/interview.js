@@ -117,10 +117,7 @@ const InterviewPage = {
     document.getElementById('hidden-text').hidden = false;
     document.getElementById('show-text').hidden = true;
     document.getElementById('quiz-feedback').innerHTML = `
-      <div class="feedback-box ${chosenOption.isCorrect ? 'feedback-correct' : 'feedback-wrong'}">
-        <p class="feedback-title">${chosenOption.isCorrect ? '✅ ' + label('correct') : '❌ ' + label('wrong')}</p>
-        ${phraseBlock(question.correctAnswer, 'answer-block')}
-      </div>
+      ${feedbackBox(chosenOption.isCorrect, phraseBlock(question.correctAnswer))}
       <button type="button" class="button button-primary quiz-next" id="next-question">${isLast ? label('finish') : label('next')} →</button>
     `;
     document.getElementById('next-question').addEventListener('click', () => this.nextQuestion());

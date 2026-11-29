@@ -49,6 +49,7 @@ const LABELS = {
   correctAnswers: { en: 'Questions and good answers', ur: 'سوال اور اچھے جواب' },
   correct: { en: 'Correct!', ur: 'درست!' },
   wrong: { en: 'Not correct', ur: 'غلط' },
+  rightAnswer: { en: 'The right answer', ur: 'صحیح جواب' },
   score: { en: 'Your score', ur: 'آپ کا اسکور' },
   tryAgain: { en: 'Try again', ur: 'دوبارہ کوشش کریں' },
   done: { en: 'Done', ur: 'مکمل' },

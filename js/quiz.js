@@ -169,13 +169,14 @@ const QuizPage = {
     }
 
     const solution = this.mode === 'answer' ? question.correctAnswer : question.item;
+    const hiddenText = document.getElementById('hidden-text');
+    if (hiddenText) {
+      hiddenText.hidden = false;
+      document.getElementById('show-text').hidden = true;
+    }
     const isLast = this.currentIndex === this.questions.length - 1;
     document.getElementById('quiz-feedback').innerHTML = `
-      <div class="feedback-box ${chosenOption.isCorrect ? 'feedback-correct' : 'feedback-wrong'}">
-        <p class="feedback-title">${chosenOption.isCorrect ? '✅ ' + label('correct') : '❌ ' + label('wrong')}</p>
-        ${this.mode === 'answer' ? phraseBlock(question.item) : ''}
-        ${phraseBlock(solution, this.mode === 'answer' ? 'answer-block' : '')}
-      </div>
+      ${feedbackBox(chosenOption.isCorrect, phraseBlock(solution))}
       <button type="button" class="button button-primary quiz-next" id="next-question">${isLast ? label('finish') : label('next')} →</button>
     `;
     document.getElementById('next-question').addEventListener('click', () => this.nextQuestion());
@@ -255,6 +256,19 @@ function buildAnswerOptions(questionItem, correctAnswer, otherQuestions, optionC
     options.push({ text: answer.en, isCorrect: false });
   }
   return shuffle(options);
+}
+
+// A big ✓ or ✗, followed by the right answer with its audio.
+function feedbackBox(isCorrect, answerMarkup) {
+  return `
+    <div class="feedback-box ${isCorrect ? 'feedback-correct' : 'feedback-wrong'}">
+      <div class="feedback-header">
+        <span class="feedback-icon" aria-hidden="true">${isCorrect ? '✓' : '✗'}</span>
+        <p class="feedback-title">${label(isCorrect ? 'correct' : 'wrong')}</p>
+      </div>
+      <p class="feedback-answer-label">${label('rightAnswer')}</p>
+      ${answerMarkup}
+    </div>`;
 }
 
 function scoreCard(score, total) {
