@@ -404,6 +404,23 @@
           "ur": "جی ہاں۔ چاول کہاں ہیں؟",
           "nl": "Ja. Waar is de rijst?"
         }
+      ],
+      "wrongOptions": [
+        {
+          "en": "I am 62.",
+          "ur": "میں 62 سال {کا/کی} ہوں۔",
+          "nl": "Ik ben 62."
+        },
+        {
+          "en": "I am from Karachi.",
+          "ur": "میں کراچی سے ہوں۔",
+          "nl": "Ik kom uit Karachi."
+        },
+        {
+          "en": "Since this morning.",
+          "ur": "آج صبح سے۔",
+          "nl": "Sinds vanochtend."
+        }
       ]
     },
     {
@@ -623,6 +640,23 @@
           "en": "Yes, this one too.",
           "ur": "جی ہاں، یہ بھی۔",
           "nl": "Ja, deze ook."
+        }
+      ],
+      "wrongOptions": [
+        {
+          "en": "I am 45 years old.",
+          "ur": "میری عمر 45 سال ہے۔",
+          "nl": "Ik ben 45 jaar oud."
+        },
+        {
+          "en": "Since yesterday.",
+          "ur": "کل سے۔",
+          "nl": "Sinds gisteren."
+        },
+        {
+          "en": "I am from Karachi.",
+          "ur": "میں کراچی سے ہوں۔",
+          "nl": "Ik kom uit Karachi."
         }
       ]
     }

@@ -404,6 +404,23 @@
           "ur": "نہیں، شکریہ۔ میں ٹھیک ہوں۔",
           "nl": "Nee, dank u. Het gaat goed."
         }
+      ],
+      "wrongOptions": [
+        {
+          "en": "I am 62.",
+          "ur": "میں 62 سال {کا/کی} ہوں۔",
+          "nl": "Ik ben 62."
+        },
+        {
+          "en": "It is big and black.",
+          "ur": "بڑا اور کالا ہے۔",
+          "nl": "Hij is groot en zwart."
+        },
+        {
+          "en": "Since this morning.",
+          "ur": "آج صبح سے۔",
+          "nl": "Sinds vanochtend."
+        }
       ]
     },
     {

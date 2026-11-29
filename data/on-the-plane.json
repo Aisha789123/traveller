@@ -574,6 +574,23 @@
           "ur": "نہیں، شکریہ۔",
           "nl": "Nee, dank u."
         }
+      ],
+      "wrongOptions": [
+        {
+          "en": "I am 62.",
+          "ur": "میں 62 سال {کا/کی} ہوں۔",
+          "nl": "Ik ben 62."
+        },
+        {
+          "en": "I am from Karachi.",
+          "ur": "میں کراچی سے ہوں۔",
+          "nl": "Ik kom uit Karachi."
+        },
+        {
+          "en": "It is a small blue suitcase.",
+          "ur": "چھوٹا نیلا سوٹ کیس ہے۔",
+          "nl": "Het is een kleine blauwe koffer."
+        }
       ]
     },
     {
