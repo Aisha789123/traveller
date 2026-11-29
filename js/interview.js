@@ -37,7 +37,7 @@ const InterviewPage = {
 
   // First the passport, then the core questions and some random ones, in the order of the data file.
   pickQuestions() {
-    const allQuestions = Data.getCategoryItems('immigration', 'questions');
+    const allQuestions = Data.getCategoryItems('immigration', 'questions').filter((item) => !item.notInAnswerQuiz);
     const byId = (id) => allQuestions.find((item) => item.id === id);
     const fixedIds = [this.firstQuestionId, ...this.coreQuestionIds];
     const otherQuestions = allQuestions.filter((item) =>

@@ -71,8 +71,9 @@ const QuizPage = {
   },
 
   // Questions people ask, with one good answer and answers to other questions.
+  // Questions marked "notInAnswerQuiz" (like "Sorry?") stay in Learn mode only.
   buildAnswerQuestions(items) {
-    let questionItems = items.filter((item) => item.section === 'questions');
+    let questionItems = items.filter((item) => item.section === 'questions' && !item.notInAnswerQuiz);
     if (!questionItems.length) questionItems = Data.getCategoryItems('immigration', 'questions');
 
     return pickRandom(questionItems, this.maxQuestions).map((item) => {

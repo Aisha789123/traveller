@@ -71,6 +71,7 @@ How it works now:
 - All 27 passport control questions have three fixed **wrongOptions**, which are always used there (also in the interview). They are answers from other passport control questions, so they are believable at the border but clearly wrong (for example "Three weeks." or "I have 500 euros." for "Who are you visiting?"). Their Urdu and Dutch are the same as in the original answers.
 - Open questions that can be answered with almost any request ("Can I help you?", "Do you need help?", "Do you need anything?", "Anything else?", "Are you lost?") also have fixed wrongOptions: facts like "I am 62.", "I am from Karachi." or "Since yesterday.", which are never a reply to an offer of help.
 - Replies that fit almost any question are never used as wrong options: "Yes…", "No…", "Okay", "Here…", "Of course", "Fine", "Very good", "Just…", "Not…", "A little", anything with "thank you" or "sorry", "I don't know", "I am not sure", and every reply that is itself a question ("How long?", "Is it halal?").
+- **"Sorry?"** (Basics) is no longer asked in *Answer the question* or the interview (`"notInAnswerQuiz": true`), because any sentence could be the answer to it. It is still in the topic page and in Learn mode.
 - A number answer like "Two, please." fits every "how many" question, so those questions share the subject `count`.
 - The old rule for short replies had a small mistake and never worked, so "Yes." or "Okay." could be shown as a wrong option before. This is fixed.
 
@@ -80,7 +81,6 @@ Checked with `node tools/check-answer-options.mjs` (189 questions). It reports 3
 - "How much money do you have with you?" (2): the answer mentions "my son", so "At my son's house." and "I am visiting my sister." are reported. They do not answer the question.
 
 Doubtful cases the script cannot find (please check):
-- **"Sorry?"** (Basics) asks the other person to say it again, so in a way any sentence could be the answer. The wrong options are now from other subjects, but this question is still a bit strange in a quiz. It could be left out of *Answer the question*.
 - **"What do you want to do today?"** and **"Why are you here?"**: answers like "I want to see the city." and "For a holiday." are close. They now share the subject `purpose`, so they are never mixed, but please check that other answers do not fit too.
 - **"How was your stay?"** and **"Is everything okay?"** share the subject `greeting` with "How are you?", because "I am a little tired." could also be an answer to them.
 - A wrong option can be an example answer that happens to be true for the traveller (for example "Three weeks."), but it is always about something else than the question, so it is still wrong there.

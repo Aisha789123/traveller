@@ -1202,6 +1202,7 @@
       "ur": "جی؟ (انہیں آپ کی بات سمجھ نہیں آئی)",
       "nl": "Sorry? / Pardon?",
       "subjects": ["language", "place"],
+      "notInAnswerQuiz": true,
       "image": "",
       "answers": [
         {

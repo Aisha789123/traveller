@@ -46,6 +46,7 @@ const problems = [];
 let doubtfulCount = 0;
 
 for (const question of questions) {
+  if (question.notInAnswerQuiz) continue;
   const where = `${question.category}/${question.id}`;
   if (!question.subjects || !question.subjects.length) problems.push(`${where}: no subjects`);
 
