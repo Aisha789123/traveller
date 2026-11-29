@@ -102,9 +102,12 @@ const CategoryPage = {
       <article class="item-card">
         <div class="item-card-top">
           ${itemPicture(item, 'item-emoji')}
-          <div class="item-card-text">${phraseBlock(item)}</div>
+          <p class="english-text item-card-english" lang="en">${escapeHtml(item.en)}</p>
           ${difficultButton(item.key)}
         </div>
+        ${urduText(item.ur)}
+        ${dutchText(item.nl)}
+        ${audioButtons(item.en)}
         ${item.section === 'questions' ? answerList(item) : ''}
       </article>`;
   }

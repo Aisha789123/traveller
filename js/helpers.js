@@ -40,12 +40,15 @@ function resolveUrdu(text) {
   });
 }
 
+// Listen and Slow buttons for an English text.
 function audioButtons(englishText) {
   const text = escapeHtml(englishText);
-  return `<span class="audio-buttons">` +
-    `<button type="button" class="audio-button" data-action="speak" data-text="${text}" aria-label="Listen">🔊</button>` +
-    `<button type="button" class="audio-button" data-action="speak-slow" data-text="${text}" aria-label="Listen slowly">🐢</button>` +
-    `</span>`;
+  return `<div class="audio-buttons">` +
+    `<button type="button" class="audio-button audio-button-normal" data-action="speak" data-text="${text}">` +
+    `<span aria-hidden="true">🔊</span> ${escapeHtml(LABELS.listen.en)} <span lang="ur" dir="rtl">${escapeHtml(LABELS.listen.ur)}</span></button>` +
+    `<button type="button" class="audio-button audio-button-slow" data-action="speak-slow" data-text="${text}">` +
+    `<span aria-hidden="true">🐢</span> ${escapeHtml(LABELS.slow.en)} <span lang="ur" dir="rtl">${escapeHtml(LABELS.slow.ur)}</span></button>` +
+    `</div>`;
 }
 
 function itemPicture(item, className) {
@@ -64,12 +67,13 @@ function dutchText(text, className) {
   return `<p class="${className || 'dutch-text'}" lang="nl"><span aria-hidden="true">🇳🇱</span> ${escapeHtml(text)}</p>`;
 }
 
-// One line with English text, audio buttons, Urdu and Dutch.
+// English text, then Urdu, then Dutch, with the audio buttons under it.
 function phraseBlock(phrase, extraClass) {
   return `<div class="phrase-block ${extraClass || ''}">` +
-    `<div class="phrase-english-row"><p class="english-text" lang="en">${escapeHtml(phrase.en)}</p>${audioButtons(phrase.en)}</div>` +
+    `<p class="english-text" lang="en">${escapeHtml(phrase.en)}</p>` +
     urduText(phrase.ur) +
     dutchText(phrase.nl) +
+    audioButtons(phrase.en) +
     `</div>`;
 }
 

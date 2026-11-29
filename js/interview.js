@@ -70,7 +70,7 @@ const InterviewPage = {
         <div class="officer-bubble">
           <div class="learn-audio">
             <button type="button" class="button button-primary" data-action="speak" data-text="${escapeHtml(question.item.en)}">🔊 ${label('listen')}</button>
-            <button type="button" class="button" data-action="speak-slow" data-text="${escapeHtml(question.item.en)}">🐢 ${label('slow')}</button>
+            <button type="button" class="button button-slow" data-action="speak-slow" data-text="${escapeHtml(question.item.en)}">🐢 ${label('slow')}</button>
           </div>
           <button type="button" class="text-button" id="show-text">👁️ ${label('showText')}</button>
           <div id="hidden-text" hidden>

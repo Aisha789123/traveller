@@ -10,6 +10,7 @@ const LABELS = {
   settings: { en: 'Settings', ur: 'سیٹنگز' },
   back: { en: 'Back', ur: 'واپس' },
   next: { en: 'Next', ur: 'آگے' },
+  previous: { en: 'Previous', ur: 'پچھلا' },
   finish: { en: 'Finish', ur: 'ختم' },
   cards: { en: 'cards', ur: 'کارڈز' },
   sentences: { en: 'sentences', ur: 'جملے' },

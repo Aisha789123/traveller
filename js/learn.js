@@ -40,16 +40,16 @@ const LearnPage = {
         </div>
         ${itemPicture(item, 'learn-emoji')}
         <p class="learn-english" lang="en">${escapeHtml(item.en)}</p>
-        <div class="learn-audio">
-          <button type="button" class="button button-primary" data-action="speak" data-text="${escapeHtml(item.en)}">🔊 ${label('listen')}</button>
-          <button type="button" class="button" data-action="speak-slow" data-text="${escapeHtml(item.en)}">🐢 ${label('slow')}</button>
-        </div>
         ${urduText(item.ur, 'learn-urdu')}
         ${dutchText(item.nl, 'learn-dutch')}
+        <div class="learn-audio">
+          <button type="button" class="button button-primary" data-action="speak" data-text="${escapeHtml(item.en)}">🔊 ${label('listen')}</button>
+          <button type="button" class="button button-slow" data-action="speak-slow" data-text="${escapeHtml(item.en)}">🐢 ${label('slow')}</button>
+        </div>
         ${item.section === 'questions' ? answerList(item) : ''}
       </article>
       <div class="button-row learn-controls">
-        <button type="button" class="button" id="previous-card" ${this.currentIndex === 0 ? 'disabled' : ''}>← ${label('back')}</button>
+        <button type="button" class="button" id="previous-card" ${this.currentIndex === 0 ? 'disabled' : ''}>← ${label('previous')}</button>
         <button type="button" class="button button-primary" id="next-card">${isLast ? label('finish') : label('next')} →</button>
       </div>
     `);
