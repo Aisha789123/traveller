@@ -1725,24 +1725,6 @@ textarea.text-input {
    Welcome (first visit)
    ========================================================================== */
 
-.welcome-steps {
-  display: flex;
-  justify-content: center;
-  gap: 10px;
-  margin: 4px 0 var(--space);
-}
-
-.welcome-dot {
-  width: 40px;
-  height: 8px;
-  border-radius: 999px;
-  background: var(--color-border);
-}
-
-.welcome-dot.is-done {
-  background: var(--color-primary);
-}
-
 .welcome-card {
   display: flex;
   flex-direction: column;
@@ -1779,27 +1761,8 @@ textarea.text-input {
   font-size: 23px;
 }
 
-.welcome-or {
-  color: var(--color-muted);
-  font-weight: 700;
-}
-
-.welcome-or .label-ur {
-  display: inline;
-  margin-left: 8px;
-}
-
-.welcome-card .form-field {
-  text-align: left;
-}
-
 .button-large {
   min-height: 64px;
-  font-size: 20px;
-}
-
-.text-input-large {
-  min-height: 60px;
   font-size: 20px;
 }
 
