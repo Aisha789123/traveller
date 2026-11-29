@@ -232,7 +232,7 @@ const ProfilePage = {
       if (window.location.hash === '#/my-story?saved=1') {
         Router.showCurrentPage();
       } else {
-        window.location.hash = '#/my-story?saved=1';
+        Router.replace('#/my-story?saved=1');
       }
     });
     const playButton = document.getElementById('play-story');

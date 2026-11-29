@@ -187,7 +187,7 @@ const DayPage = {
     const dayNumber = Number(params.get('number'));
     const day = Plan.getDay(dayNumber);
     if (!day) {
-      window.location.hash = '#/home';
+      Router.replace('#/home');
       return;
     }
 

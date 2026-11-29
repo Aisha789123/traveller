@@ -17,9 +17,14 @@ const Router = {
     settings: 'me',
     difficult: 'me'
   },
+  // The main pages in the bottom navigation do not get a back button.
+  mainPages: ['home', 'topics', 'practice', 'me', 'welcome'],
   appElement: null,
   // Called before leaving a page, e.g. to stop audio.
   leaveHandler: null,
+  // Position of the current page in this visit, so "Back" knows if there is a page to go back to.
+  pageIndex: null,
+  isReplacing: false,
 
   register(routeName, renderFunction) {
     this.routes[routeName] = renderFunction;
@@ -45,6 +50,7 @@ const Router = {
     this.leaveHandler = null;
     Speech.stop();
 
+    this.rememberPageIndex();
     const route = this.getCurrentRoute();
     const renderFunction = this.routes[route.name];
     this.updateNavigation(route.name);
@@ -58,6 +64,30 @@ const Router = {
     renderFunction(route.params);
   },
 
+  // Every page in the browser history gets a number. Pages opened with replace()
+  // take the place of the current page instead of adding a new one.
+  rememberPageIndex() {
+    const state = window.history.state;
+    if (state && typeof state.pageIndex === 'number') {
+      this.pageIndex = state.pageIndex;
+    } else {
+      const isFirstPage = this.pageIndex === null;
+      this.pageIndex = isFirstPage ? 0 : this.pageIndex + (this.isReplacing ? 0 : 1);
+      window.history.replaceState({ pageIndex: this.pageIndex }, '');
+    }
+    this.isReplacing = false;
+  },
+
+  // Opens a page without adding a step to the browser history.
+  replace(hash) {
+    if (window.location.hash === hash) {
+      this.showCurrentPage();
+      return;
+    }
+    this.isReplacing = true;
+    window.location.replace(hash);
+  },
+
   render(markup) {
     this.appElement.innerHTML = markup;
   },
@@ -68,7 +98,7 @@ const Router = {
   },
 
   updateNavigation(routeName) {
-    document.getElementById('back-button').hidden = routeName === 'home';
+    document.getElementById('back-button').hidden = this.mainPages.includes(routeName);
     const activeSection = this.navigationSections[routeName];
     document.querySelectorAll('[data-nav]').forEach((link) => {
       const isActive = link.dataset.nav === activeSection;
@@ -82,10 +112,30 @@ const Router = {
   },
 
   goBack() {
-    if (window.history.length > 1) {
+    if (this.pageIndex > 0) {
       window.history.back();
     } else {
-      window.location.hash = '#/home';
+      this.replace(this.getParentPage(this.getCurrentRoute()));
     }
+  },
+
+  // Where "Back" goes when the page was opened directly, without a page before it.
+  getParentPage(route) {
+    const params = route.params;
+    if (params.get('day')) return routeLink('day', { number: params.get('day') });
+    if (params.get('category') && route.name !== 'category') {
+      return routeLink('category', { id: params.get('category'), section: params.get('section') || 'words' });
+    }
+    const parents = {
+      category: '#/topics',
+      'practice-modes': '#/practice',
+      quiz: '#/practice',
+      learn: '#/practice',
+      interview: '#/practice',
+      'my-story': '#/me',
+      settings: '#/me',
+      difficult: '#/me'
+    };
+    return parents[route.name] || '#/home';
   }
 };

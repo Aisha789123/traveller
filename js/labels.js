@@ -8,7 +8,7 @@ const LABELS = {
   myStory: { en: 'My story', ur: 'میری کہانی' },
   me: { en: 'Me', ur: 'میں' },
   settings: { en: 'Settings', ur: 'سیٹنگز' },
-  back: { en: 'Back', ur: 'پیچھے' },
+  back: { en: 'Back', ur: 'واپس' },
   next: { en: 'Next', ur: 'آگے' },
   finish: { en: 'Finish', ur: 'ختم' },
   cards: { en: 'cards', ur: 'کارڈز' },

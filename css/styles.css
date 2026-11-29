@@ -120,6 +120,32 @@ textarea {
   text-overflow: ellipsis;
 }
 
+.back-button {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 6px;
+  min-height: var(--tap-size);
+  padding: 2px 16px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--color-surface);
+  color: var(--color-primary-dark);
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.back-button-urdu {
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.back-button:active {
+  transform: scale(0.97);
+}
+
 .app-main {
   max-width: var(--content-width);
   margin: 0 auto;
@@ -324,21 +350,6 @@ textarea {
 .dutch-text {
   color: var(--color-dutch);
   font-size: 16px;
-}
-
-.header-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 44px;
-  height: 44px;
-  border: 0;
-  border-radius: var(--radius-small);
-  background: rgba(255, 255, 255, 0.15);
-  color: #fff;
-  font-size: 22px;
-  text-decoration: none;
-  cursor: pointer;
 }
 
 .phrase-english-row {
