@@ -99,6 +99,8 @@ const Router = {
 
   updateNavigation(routeName) {
     document.getElementById('back-button').hidden = this.mainPages.includes(routeName);
+    // The welcome steps have their own buttons, so the bottom navigation is hidden there.
+    document.body.classList.toggle('is-welcome', routeName === 'welcome');
     const activeSection = this.navigationSections[routeName];
     document.querySelectorAll('[data-nav]').forEach((link) => {
       const isActive = link.dataset.nav === activeSection;

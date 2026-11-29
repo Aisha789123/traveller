@@ -20,6 +20,29 @@ const Plan = {
     Store.set('plan', { length });
   },
 
+  // Fewer than 18 days until the trip: the 15 day plan, otherwise the 20 day plan.
+  lengthForDays(daysUntilTrip) {
+    return daysUntilTrip < 18 ? 15 : 20;
+  },
+
+  getTripDate() {
+    return Store.get('trip', {}).date || '';
+  },
+
+  setTripDate(tripDate) {
+    Store.set('trip', { date: tripDate });
+  },
+
+  // Whole days from today until the trip, or null when there is no trip date.
+  getDaysUntilTrip() {
+    const tripDate = this.getTripDate();
+    if (!tripDate) return null;
+    const [year, month, day] = tripDate.split('-').map(Number);
+    const today = new Date();
+    const startOfToday = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+    return Math.round((new Date(year, month - 1, day) - startOfToday) / 86400000);
+  },
+
   getDays() {
     const length = this.getLength();
     return length ? Data.plans[length] : [];
@@ -118,16 +141,11 @@ const Plan = {
 
   // The plan overview shown on the home page.
   homeSection() {
-    const length = this.getLength();
-    if (!length) {
+    if (!this.getLength()) {
       return `
         <section class="plan-card">
           <h2 class="plan-title">${label('choosePlan')}</h2>
-          <p class="plan-text">${label('planExplanation')}</p>
-          <div class="button-row">
-            <button type="button" class="button button-primary" data-plan-length="15">📅 ${label('days15')}</button>
-            <button type="button" class="button button-primary" data-plan-length="20">📅 ${label('days20')}</button>
-          </div>
+          ${linkButton('#/settings', `⚙️ ${label('settings')}`, 'button-primary')}
         </section>`;
     }
 
@@ -171,15 +189,6 @@ const Plan = {
     return `<a class="day-tile ${stateClass}" href="${routeLink('day', { number: dayNumber })}" aria-label="${escapeHtml(LABELS.day.en)} ${dayNumber}">
       ${isComplete ? '✓' : dayNumber}</a>`;
   },
-
-  bindHomeEvents() {
-    document.querySelectorAll('[data-plan-length]').forEach((button) => {
-      button.addEventListener('click', () => {
-        this.setLength(Number(button.dataset.planLength));
-        HomePage.render();
-      });
-    });
-  }
 };
 
 const DayPage = {

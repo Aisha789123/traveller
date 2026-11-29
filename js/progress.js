@@ -50,6 +50,6 @@ const Progress = {
   },
 
   resetAll() {
-    ['difficult', 'activeDays', 'planProgress', 'plan'].forEach((key) => Store.remove(key));
+    ['difficult', 'activeDays', 'planProgress'].forEach((key) => Store.remove(key));
   }
 };

@@ -38,6 +38,10 @@ const SettingsPage = {
       </section>
       <section class="page-section settings-list">
         <div class="setting-row setting-row-stacked">
+          <label class="setting-label" for="setting-trip-date">${label('tripDate')}</label>
+          <input class="text-input" id="setting-trip-date" type="date" value="${escapeHtml(Plan.getTripDate())}">
+        </div>
+        <div class="setting-row setting-row-stacked">
           <span class="setting-label">${label('changePlan')}</span>
           <div class="button-row">
             ${Plan.lengths.map((length) => `
@@ -80,6 +84,9 @@ const SettingsPage = {
     if (voiceSelect) {
       voiceSelect.addEventListener('change', (event) => Settings.set('voiceName', event.target.value));
     }
+    document.getElementById('setting-trip-date').addEventListener('change', (event) => {
+      Plan.setTripDate(event.target.value);
+    });
     document.querySelectorAll('[data-plan-length]').forEach((button) => {
       button.addEventListener('click', () => {
         Plan.setLength(Number(button.dataset.planLength));

@@ -16,7 +16,6 @@ const HomePage = {
         </div>
       </section>
     `);
-    Plan.bindHomeEvents();
   },
 
   categoryCard(category, index) {

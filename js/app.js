@@ -32,6 +32,9 @@ async function startApp() {
     document.getElementById('app').innerHTML = `<p class="notice notice-error">${label('loadError')}</p>`;
     return;
   }
+  if (!WelcomePage.isSetupDone() && !window.location.hash.startsWith('#/welcome')) {
+    window.history.replaceState(null, '', '#/welcome');
+  }
   Router.start();
 }
 

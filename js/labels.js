@@ -64,6 +64,24 @@ const LABELS = {
   backToDay: { en: 'Back to today\'s lesson', ur: 'آج کے سبق پر واپس' },
   dayComplete: { en: 'This day is complete. Well done!', ur: 'یہ دن مکمل ہو گیا۔ شاباش!' },
   todayTopics: { en: 'In this lesson', ur: 'اس سبق میں' },
+  welcomeTitle: { en: 'Welcome to Traveller', ur: 'ٹریولر میں خوش آمدید' },
+  welcomeIntro: {
+    en: 'Learn the English you need for your trip: what to say, what to ask, and how to answer when people ask you something. Every day a short lesson, with audio.',
+    ur: 'اپنے سفر کے لیے ضروری انگریزی سیکھیں: کیا کہنا ہے، کیا پوچھنا ہے، اور جب لوگ آپ سے کچھ پوچھیں تو کیسے جواب دینا ہے۔ ہر روز آواز کے ساتھ ایک چھوٹا سا سبق۔'
+  },
+  whenIsTrip: { en: 'When is your trip?', ur: 'آپ کا سفر کب ہے؟' },
+  tripDate: { en: 'Date of the trip', ur: 'سفر کی تاریخ' },
+  or: { en: 'or', ur: 'یا' },
+  aboutDays15: { en: 'In about 15 days', ur: 'تقریباً 15 دن میں' },
+  aboutDays20: { en: 'In about 20 days', ur: 'تقریباً 20 دن میں' },
+  yourPlan: { en: 'Your plan', ur: 'آپ کا پلان' },
+  daysWord: { en: 'days', ur: 'دن' },
+  storyQuestion: {
+    en: 'Do you want to fill in "My story" now? Then you can practise your own answers, like your name, city and address.',
+    ur: 'کیا آپ ابھی "میری کہانی" بھرنا چاہتے ہیں؟ پھر آپ اپنے جوابوں کی مشق کر سکیں گے، جیسے اپنا نام، شہر اور پتہ۔'
+  },
+  fillInNow: { en: 'Fill in now', ur: 'ابھی بھریں' },
+  later: { en: 'Later', ur: 'بعد میں' },
   planExplanation: {
     en: 'Every day a short lesson of 15–20 minutes. The last days are review and interview practice.',
     ur: 'ہر روز 15 سے 20 منٹ کا چھوٹا سا سبق۔ آخری دنوں میں دہرائی اور انٹرویو کی مشق۔'
