@@ -17,7 +17,7 @@
 - Audio for every English text (🔊 normal and 🐢 slow) with the Web Speech API. British English is chosen first, and the voice can be changed in Settings.
 - Learn mode (swipe or Next/Back, also arrow keys on a computer), Listen & choose, Read & choose, Urdu → English, Answer the question, Airport interview, and Difficult cards.
 - My story: profile form and personal sentences. Personal answers appear above the example answers, are used as the right answer in Answer the question and the interview, and can be practised on their own.
-- 15 and 20 day plans with daily steps, review of earlier days, completed days, streak, and free access to every day.
+- A 15 day plan with daily steps, review of earlier days, completed days, streak, and free access to every day.
 - Offline support (service worker) and "Add to Home screen" (manifest).
 - Tested with a local server in headless Chrome and Edge: no JavaScript errors, all JSON files load, no horizontal scrolling and no cut-off Urdu at 360–1280px on any page, Dutch can be switched off, the app works offline after the first visit.
 
@@ -50,11 +50,31 @@ Choices in this round:
 Known small points:
 - The day tiles in *All days* on the home screen are still simple numbers. Day titles could be shown there too.
 
+Note: the third round (below) replaced the trip date, the 20 day plan and the longer welcome flow from this round.
+
+## Simpler version (third round)
+
+The traveller often does not know how many days are left, so the app no longer asks.
+
+What changed:
+- **Welcome**: only the first screen is left. *Start / شروع کریں* goes straight to the home screen. The trip date screen, the "Fill in My story now / later" screen and the step dots are gone.
+- **One plan of 15 days.** The 20 day plan, the trip date, "days until your trip" and the plan and date choices in Settings are removed. The home card always shows "Day X of 15".
+- **After day 15** the home card says "Plan finished – keep practising / پلان مکمل – مشق جاری رکھیں" with two buttons: *Review all days* (a quiz with cards from all 15 days) and the *Airport interview*.
+- **My story is only under *Me***. The prompts on the day pages, on the topic pages and in Settings are removed.
+- The code, labels, styles and plan data of the removed parts are deleted.
+- Offline cache raised to version 3.
+- Tested at 360px and 1280px in headless Edge: welcome → Start → home works, the home card shows "Day 1 of 15", and there are no errors, horizontal scrolling or cut-off Urdu on any page.
+
+Choices in this round:
+- **Saved data from the old version**: the progress of the old 15 day plan is kept (now saved as `dayProgress`). Progress of the old 20 day plan is not used, because its days are different; those travellers start again at day 1 of 15. The old trip date and plan choice are removed. People who used the old version do not see the welcome screen again.
+- **Topic pages** still show the personal sentences from My story when it is filled in, but no longer show a button to fill it in.
+- **Back button after Start**: Start replaces the welcome screen, so the phone's back button on the home screen leaves the app instead of going back to the welcome screen.
+
 ## Choices I made (please check)
 
 - **Male/female Urdu**: many Urdu sentences differ for men and women (آیا/آئی, رہتا/رہتی). They are stored as `{male/female}` and the app picks the form from *My story* (I added a "Man/Woman" field for this). If it is not filled in, both forms are shown.
 - **Wrong answers become ⭐ difficult cards automatically**, so the Difficult list fills itself. They can be removed by tapping ⭐ again.
-- **The 15-day plan focuses on sentences and questions.** There is not enough time to learn every word of all 15 topics in 12 lesson days, so for the later topics the plan uses the sentences and questions. All words are still in the topic pages. The 20-day plan covers every topic completely.
+- **The 15-day plan focuses on sentences and questions.** There is not enough time to learn every word of all 15 topics in 12 lesson days, so for the later topics the plan uses the sentences and questions. All words are still in the topic pages.
 - **Lesson size**: a day has about 40–70 short cards plus 3–5 short quizzes (10 questions each). Day 2 (numbers, days, months) is the biggest, but those cards are very quick.
 - **Interview**: 8 questions. It always starts with "Passport, please" and always asks about purpose, length of stay, where you will stay, and the return ticket. The other 3 are chosen at random. It ends with "Welcome to the Netherlands" (an example; the intro text says "an airport in Europe").
 - **Wrong options** in Answer the question and the interview: see "Wrong options in the answer quizzes" below.

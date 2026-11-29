@@ -22,16 +22,16 @@ Live version: https://aisha789123.github.io/traveller/
   - Answer the question: hear a question and choose a good answer.
   - Airport interview: a role-play of 8 passport control questions with a score at the end.
   - Difficult cards: tap ⭐ on any card (wrong answers are added automatically).
-- **Learning plan** of 15 or 20 days, chosen automatically from the trip date, with a short lesson each day, review of earlier days, progress, a streak and a countdown to the trip. Any day can be opened at any time.
+- **Learning plan** of 15 days, with a short lesson each day, review of earlier days, progress and a streak. Any day can be opened at any time. After day 15 the home screen offers a review of all days and the airport interview.
 - **Topic progress**: every topic shows how much of it has been learned.
 - Works **offline** after the first visit, so it can be used at the airport without internet.
 
 ## How to use it
 
 1. Open the app in Google Chrome on the phone (Android works best).
-2. The first time, a short welcome asks when the trip is: pick the date, or choose "in about 15 days" / "in about 20 days". With fewer than 18 days the app uses the 15 day plan, otherwise the 20 day plan.
-3. Fill in **My story** now or later (👤 *Me* at the bottom). Everything is optional and stays on the phone.
-4. Each day, tap **Start** on the *Today's lesson* card and do the steps from top to bottom.
+2. The first time, a short welcome screen explains the app. Tap **Start / شروع کریں** to go to the home screen.
+3. Each day, tap **Start** on the *Today's lesson* card ("Day 1 of 15") and do the steps from top to bottom.
+4. If you like, fill in **My story** under 👤 *Me* to practise your own answers. Everything is optional and stays on the phone.
 5. Before the trip, practise the **Airport interview** (🎯 *Practice*) a few times.
 
 The bottom bar has four parts: **Home** (today's lesson), **Topics** (all 15 topics), **Practice** (interview and mixed practice) and **Me** (My story, difficult cards and settings). On every other page there is a **← Back / واپس** button at the top left; the phone's own back button works too.
@@ -50,9 +50,7 @@ The audio uses the voice that is built into the phone or browser.
 - Show or hide the Dutch translation, for trips to the Netherlands (shown by default).
 - Play English audio automatically.
 - Choose the English voice.
-- Change the trip date.
-- Change the plan (15 or 20 days).
-- Reset all progress (the trip date, plan and My story are kept).
+- Reset all progress (My story is kept).
 
 ## Running it locally
 
@@ -85,15 +83,15 @@ js/                 One file per part of the app
   category.js       Topic page and the shared card layout
   learn.js, quiz.js, interview.js, practice.js
   profile.js        My story
-  plan.js           Learning plan, trip date and day pages
+  plan.js           The 15 day plan and the day pages
   settings.js, me.js
-  welcome.js        First-time setup
+  welcome.js        Welcome screen on the first visit
   app.js            Starts the app
 data/
   categories.json   The list and order of the topics
   <topic>.json      One file per topic
   my-story.json     Lists and sentence templates for "My story"
-  plans.json        The 15 and 20 day plans
+  plans.json        The 15 day plan
 sw.js               Offline support
 tools/
   check-answer-options.mjs   Checks the wrong options of the answer quizzes
@@ -148,7 +146,7 @@ Notes:
 
 ## Offline cache
 
-`sw.js` keeps a copy of the app for offline use. Online, the newest files are always loaded first. When you add a new JavaScript or CSS file, add it to `APP_FILES` in `sw.js`, and raise the number in `CACHE_NAME` (for example `traveller-v3`) so phones replace their old copy.
+`sw.js` keeps a copy of the app for offline use. Online, the newest files are always loaded first. When you add a new JavaScript or CSS file, add it to `APP_FILES` in `sw.js`, and raise the number in `CACHE_NAME` (for example `traveller-v4`) so phones replace their old copy.
 
 ## Privacy
 
