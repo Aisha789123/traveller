@@ -1,8 +1,7 @@
 // First visit: one welcome screen. "Start" opens the home screen.
 const WelcomePage = {
   isSetupDone() {
-    // People who already chose a plan before this screen existed do not need it.
-    return Store.get('setupDone', false) || Plan.getLength() !== null;
+    return Store.get('setupDone', false);
   },
 
   render() {
@@ -22,7 +21,6 @@ const WelcomePage = {
     `);
     document.getElementById('welcome-start').addEventListener('click', () => {
       Store.set('setupDone', true);
-      if (Plan.getLength() === null) Plan.setLength(15);
       Router.replace('#/home');
     });
   }

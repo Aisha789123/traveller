@@ -1,6 +1,5 @@
-// The 15 or 20 day learning plan: daily lessons, steps and progress.
+// The 15 day learning plan: daily lessons, steps and progress.
 const Plan = {
-  lengths: [15, 20],
   steps: {
     learn: { icon: '📖', labelKey: 'learn', route: 'learn' },
     read: { icon: '👀', labelKey: 'readAndChoose', route: 'quiz', mode: 'read' },
@@ -11,41 +10,22 @@ const Plan = {
     interview: { icon: '🛂', labelKey: 'interviewSimulation', route: 'interview' }
   },
 
-  getLength() {
-    const length = Store.get('plan', {}).length;
-    return this.lengths.includes(length) ? length : null;
-  },
-
-  setLength(length) {
-    Store.set('plan', { length });
-  },
-
-  // Fewer than 18 days until the trip: the 15 day plan, otherwise the 20 day plan.
-  lengthForDays(daysUntilTrip) {
-    return daysUntilTrip < 18 ? 15 : 20;
-  },
-
-  getTripDate() {
-    return Store.get('trip', {}).date || '';
-  },
-
-  setTripDate(tripDate) {
-    Store.set('trip', { date: tripDate });
-  },
-
-  // Whole days from today until the trip, or null when there is no trip date.
-  getDaysUntilTrip() {
-    const tripDate = this.getTripDate();
-    if (!tripDate) return null;
-    const [year, month, day] = tripDate.split('-').map(Number);
-    const today = new Date();
-    const startOfToday = new Date(today.getFullYear(), today.getMonth(), today.getDate());
-    return Math.round((new Date(year, month - 1, day) - startOfToday) / 86400000);
-  },
-
   getDays() {
-    const length = this.getLength();
-    return length ? Data.plans[length] : [];
+    return Data.plan.days;
+  },
+
+  // Older versions had a 15 and a 20 day plan and a trip date. Keeps the progress
+  // of the 15 day plan and removes the rest, so old saved data causes no problems.
+  upgradeSavedData() {
+    const oldProgress = Store.get('planProgress', null);
+    const hadOldPlan = oldProgress !== null || Store.get('plan', null) !== null || Store.get('trip', null) !== null;
+    if (!hadOldPlan) return;
+    const oldDays = oldProgress && oldProgress['15'];
+    if (oldDays && typeof oldDays === 'object' && Store.get('dayProgress', null) === null) {
+      Store.set('dayProgress', oldDays);
+    }
+    ['planProgress', 'plan', 'trip'].forEach((key) => Store.remove(key));
+    Store.set('setupDone', true);
   },
 
   getDay(dayNumber) {
@@ -82,25 +62,24 @@ const Plan = {
     return steps;
   },
 
-  getAllProgress() {
-    return Store.get('planProgress', {});
+  // Finished steps per day, like { "1": ["learn", "read"] }.
+  getProgress() {
+    const progress = Store.get('dayProgress', {});
+    return progress && typeof progress === 'object' ? progress : {};
   },
 
   getCompletedSteps(dayNumber) {
-    const planProgress = this.getAllProgress()[this.getLength()] || {};
-    return planProgress[dayNumber] || [];
+    const completedSteps = this.getProgress()[dayNumber];
+    return Array.isArray(completedSteps) ? completedSteps : [];
   },
 
   completeStep(dayNumber, stepName) {
-    const length = this.getLength();
-    if (!length || !this.getDay(dayNumber)) return;
-    const allProgress = this.getAllProgress();
-    const planProgress = allProgress[length] || {};
-    const completedSteps = planProgress[dayNumber] || [];
+    if (!this.getDay(dayNumber)) return;
+    const progress = this.getProgress();
+    const completedSteps = this.getCompletedSteps(dayNumber);
     if (!completedSteps.includes(stepName)) completedSteps.push(stepName);
-    planProgress[dayNumber] = completedSteps;
-    allProgress[length] = planProgress;
-    Store.set('planProgress', allProgress);
+    progress[dayNumber] = completedSteps;
+    Store.set('dayProgress', progress);
   },
 
   // Called when a learn, quiz or interview page is finished.
@@ -139,37 +118,34 @@ const Plan = {
     return linkButton(routeLink('day', { number: params.get('day') }), `📅 ${label('backToDay')}`, 'button-accent');
   },
 
-  // The "Today's lesson" card on the home page.
+  // The "Today's lesson" card on the home page. After the last day it offers review and the interview.
   todayCard() {
-    if (!this.getLength()) {
-      return `
-        <section class="today-card">
-          <h2 class="today-heading">${label('choosePlan')}</h2>
-          ${linkButton('#/settings', `⚙️ ${label('settings')}`, 'button-primary button-large')}
-        </section>`;
-    }
-
     const days = this.getDays();
     const completedCount = this.getCompletedDayCount();
     const isPlanDone = completedCount === days.length;
     const currentDayNumber = this.getCurrentDayNumber();
     const currentDay = days[currentDayNumber - 1];
     const progressPercent = Math.round((completedCount / days.length) * 100);
-    const startLink = isPlanDone ? '#/interview' : routeLink('day', { number: currentDayNumber });
 
     return `
       <section class="today-card">
-        <p class="today-day">${escapeHtml(LABELS.day.en)} ${currentDayNumber} ${escapeHtml(LABELS.of.en)} ${days.length}</p>
-        <h2 class="today-heading">${label(isPlanDone ? 'planDone' : 'todaysLesson')}</h2>
-        <div class="today-lesson">
-          <span class="today-emoji" aria-hidden="true">${isPlanDone ? '🏆' : currentDay.emoji}</span>
-          <div class="today-lesson-text">
-            <p class="today-title">${escapeHtml(currentDay.title.en)}</p>
-            <p class="today-title-urdu" lang="ur" dir="rtl">${escapeHtml(currentDay.title.ur)}</p>
+        ${isPlanDone ? `
+          <p class="today-emoji" aria-hidden="true">🏆</p>
+          <h2 class="today-heading">${label('planFinished')}</h2>
+          <div class="today-actions">
+            ${linkButton(routeLink('quiz', { mode: 'read', review: days.length + 1 }), `🔄 ${label('reviewAllDays')}`, 'button-accent button-large today-start')}
+            ${linkButton('#/interview', `🛂 ${label('interviewSimulation')}`, 'button-accent button-large today-start')}
+          </div>` : `
+          <p class="today-day">${escapeHtml(LABELS.day.en)} ${currentDayNumber} ${escapeHtml(LABELS.of.en)} ${days.length}</p>
+          <h2 class="today-heading">${label('todaysLesson')}</h2>
+          <div class="today-lesson">
+            <span class="today-emoji" aria-hidden="true">${currentDay.emoji}</span>
+            <div class="today-lesson-text">
+              <p class="today-title">${escapeHtml(currentDay.title.en)}</p>
+              <p class="today-title-urdu" lang="ur" dir="rtl">${escapeHtml(currentDay.title.ur)}</p>
+            </div>
           </div>
-        </div>
-        ${linkButton(startLink, `▶ ${label(isPlanDone ? 'interviewSimulation' : 'start')}`, 'button-accent button-large today-start')}
-        ${this.tripCountdown()}
+          ${linkButton(routeLink('day', { number: currentDayNumber }), `▶ ${label('start')}`, 'button-accent button-large today-start')}`}
         <div class="today-progress">
           <div class="progress-bar"><span class="progress-bar-fill" style="width: ${progressPercent}%"></span></div>
           <p class="today-progress-text">${completedCount} / ${days.length} ${escapeHtml(LABELS.daysCompleted.en)}</p>
@@ -190,18 +166,6 @@ const Plan = {
     if (streak < 2) return '';
     return `<p class="today-progress-text">🔥 ${escapeHtml(LABELS.streak.en.replace('{days}', streak))}
       <span class="label-ur" lang="ur" dir="rtl">${escapeHtml(LABELS.streak.ur.replace('{days}', streak))}</span></p>`;
-  },
-
-  tripCountdown() {
-    const daysUntilTrip = this.getDaysUntilTrip();
-    if (daysUntilTrip === null || daysUntilTrip < 0) return '';
-    const key = daysUntilTrip === 0 ? 'tripToday' : daysUntilTrip === 1 ? 'tripTomorrow' : 'daysUntilTrip';
-    const text = LABELS[key];
-    return `
-      <p class="trip-countdown">✈️
-        <span>${escapeHtml(text.en.replace('{days}', daysUntilTrip))}</span>
-        <span class="label-ur" lang="ur" dir="rtl">${escapeHtml(text.ur.replace('{days}', daysUntilTrip))}</span>
-      </p>`;
   },
 
   dayTile(dayNumber, currentDayNumber) {

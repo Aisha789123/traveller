@@ -32,6 +32,7 @@ async function startApp() {
     document.getElementById('app').innerHTML = `<p class="notice notice-error">${label('loadError')}</p>`;
     return;
   }
+  Plan.upgradeSavedData();
   if (!WelcomePage.isSetupDone() && !window.location.hash.startsWith('#/welcome')) {
     window.history.replaceState(null, '', '#/welcome');
   }

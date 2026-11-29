@@ -506,20 +506,15 @@ textarea {
   box-shadow: 0 3px 0 rgba(0, 0, 0, 0.15);
 }
 
-.trip-countdown {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0 8px;
-  font-size: 18px;
-  font-weight: 700;
+.today-actions {
+  display: grid;
+  gap: 10px;
 }
 
-.trip-countdown .label-ur {
-  flex-basis: 100%;
-  font-size: 21px;
-  font-weight: 400;
-  text-align: right;
+@media (min-width: 600px) {
+  .today-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 .today-progress .progress-bar {

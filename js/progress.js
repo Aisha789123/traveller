@@ -84,6 +84,7 @@ const Progress = {
     if (params.get('day')) {
       return { en: `${LABELS.day.en} ${params.get('day')}`, ur: `${LABELS.day.ur} ${params.get('day')}` };
     }
+    if (params.get('review')) return LABELS.reviewAllDays;
     if (params.get('difficult')) return LABELS.difficult;
     if (params.get('story')) return LABELS.myStory;
     const category = Data.getCategory(params.get('category'));
@@ -91,6 +92,6 @@ const Progress = {
   },
 
   resetAll() {
-    ['difficult', 'activeDays', 'planProgress', 'learned', 'lastActivity'].forEach((key) => Store.remove(key));
+    ['difficult', 'activeDays', 'dayProgress', 'learned', 'lastActivity'].forEach((key) => Store.remove(key));
   }
 };

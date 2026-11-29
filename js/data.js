@@ -5,19 +5,19 @@ const Data = {
   categoriesById: {},
   itemsByKey: {},
   myStory: null,
-  plans: null,
+  plan: null,
 
   async loadAll() {
     const index = await this.fetchJson('data/categories.json');
     const categoryFiles = index.categories.map((categoryId) => this.fetchJson(`data/${categoryId}.json`));
-    const [categories, myStory, plans] = await Promise.all([
+    const [categories, myStory, plan] = await Promise.all([
       Promise.all(categoryFiles),
       this.fetchJson('data/my-story.json'),
       this.fetchJson('data/plans.json')
     ]);
     categories.forEach((category) => this.addCategory(category));
     this.myStory = myStory;
-    this.plans = plans;
+    this.plan = plan;
   },
 
   async fetchJson(path) {
