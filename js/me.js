@@ -19,13 +19,17 @@ const MePage = {
 };
 
 // A large row link with an icon, an English + Urdu label and an optional detail line.
-function menuRow(href, icon, labelKey, detailText) {
+// The detail is plain text or an { en, ur } pair.
+function menuRow(href, icon, labelKey, detail) {
+  const detailText = typeof detail === 'object' && detail ? detail.en : detail;
+  const detailUrdu = typeof detail === 'object' && detail ? detail.ur : '';
   return `
     <a class="menu-row" href="${escapeHtml(href)}">
       <span class="menu-icon" aria-hidden="true">${icon}</span>
       <span class="menu-text">
         ${label(labelKey)}
         ${detailText ? `<span class="menu-detail">${escapeHtml(detailText)}</span>` : ''}
+        ${detailUrdu ? `<span class="menu-detail-urdu" lang="ur" dir="rtl">${escapeHtml(detailUrdu)}</span>` : ''}
       </span>
       <span class="menu-arrow" aria-hidden="true">›</span>
     </a>`;

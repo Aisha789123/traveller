@@ -206,10 +206,9 @@ const ProfilePage = {
     return `
       <section class="page-section story-section" id="my-sentences">
         <h2 class="section-title">${label('mySentences')}</h2>
-        <div class="practice-buttons">
-          <button type="button" class="button button-accent" id="play-story">🔊 ${label('playAll')}</button>
-          ${linkButton(routeLink('learn', { story: 1 }), `📖 ${label('learnMyStory')}`)}
-          ${linkButton(routeLink('quiz', { story: 1, mode: 'listen' }), `👂 ${label('listenAndChoose')}`)}
+        <div class="topic-actions">
+          <button type="button" class="button button-accent button-large" id="play-story">🔊 ${label('playAll')}</button>
+          ${linkButton(routeLink('learn', { story: 1 }), `📖 ${label('learnMyStory')}`, 'button-large')}
         </div>
         <div class="item-list">
           ${storyItems.map((item) => CategoryPage.itemCard(item)).join('')}

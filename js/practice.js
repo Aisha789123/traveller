@@ -1,33 +1,71 @@
-// Practice overview and the list of difficult cards.
+// Practice overview, the practice modes for one topic, and the list of difficult cards.
 const PracticePage = {
   render() {
     Router.setTitle(LABELS.practice.en);
     Router.render(`
       <section class="feature-card">
-        <p class="feature-emoji">🛂</p>
+        <p class="feature-emoji" aria-hidden="true">🛂</p>
         <div>
           <h2 class="feature-title">${label('interviewSimulation')}</h2>
           <p class="feature-text">${label('interviewIntroShort')}</p>
         </div>
       </section>
-      <div class="button-stack">
-        ${linkButton('#/interview', `👮 ${label('start')}`, 'button-accent')}
-      </div>
+      ${linkButton('#/interview', `👮 ${label('start')}`, 'button-accent button-large button-full')}
 
       <section class="page-section">
         <h2 class="section-title">${label('mixedPractice')}</h2>
-        <div class="practice-buttons">
-          ${linkButton(routeLink('quiz', { mode: 'answer', category: 'immigration', section: 'questions' }), `💬 ${label('answerTheQuestion')}`, 'button-primary')}
-          ${linkButton(routeLink('quiz', { mode: 'listen' }), `👂 ${label('listenAndChoose')}`)}
-          ${linkButton(routeLink('quiz', { mode: 'read' }), `👀 ${label('readAndChoose')}`)}
-          ${linkButton(routeLink('quiz', { mode: 'reverse' }), `🔁 ${label('urduToEnglish')}`)}
-          ${linkButton('#/difficult', `⭐ ${label('practiseDifficult')}`)}
+        <div class="menu-list">
+          ${modeRow({ category: 'immigration', section: 'questions' }, 'answer')}
+          ${modeRow({}, 'listen')}
+          ${modeRow({}, 'read')}
+          ${modeRow({}, 'reverse')}
+          ${menuRow('#/difficult', '⭐', 'practiseDifficult', `${Progress.getDifficultKeys().length} ${LABELS.cards.en}`)}
         </div>
       </section>
-
     `);
   }
 };
+
+// The practice modes for one topic (or one part of it).
+const PracticeModesPage = {
+  render(params) {
+    const source = Data.getSourceParams(params);
+    const category = Data.getCategory(params.get('category'));
+    const section = params.get('section');
+    Router.setTitle(LABELS.practise.en);
+    const modes = ['listen', 'read', 'reverse'];
+    if (!section || section === 'questions') modes.push('answer');
+
+    Router.render(`
+      ${category ? `
+        <section class="category-header">
+          ${itemPicture(category, 'category-header-emoji')}
+          <div>
+            <h2 class="category-header-english">${escapeHtml(category.title.en)}</h2>
+            <p class="category-header-urdu" lang="ur" dir="rtl">${escapeHtml(category.title.ur)}</p>
+            ${section ? `<p class="topic-detail">${escapeHtml(LABELS[section].en)}</p>` : ''}
+          </div>
+        </section>` : ''}
+      <h2 class="section-title page-section">${label('chooseExercise')}</h2>
+      <div class="menu-list">
+        ${modes.map((mode) => modeRow(source, mode)).join('')}
+      </div>
+    `);
+  }
+};
+
+const PRACTICE_MODES = {
+  listen: { icon: '👂', labelKey: 'listenAndChoose', descriptionKey: 'listenDescription' },
+  read: { icon: '👀', labelKey: 'readAndChoose', descriptionKey: 'readDescription' },
+  reverse: { icon: '🔁', labelKey: 'urduToEnglish', descriptionKey: 'reverseDescription' },
+  answer: { icon: '💬', labelKey: 'answerTheQuestion', descriptionKey: 'answerDescription' }
+};
+
+function modeRow(source, mode) {
+  const practiceMode = PRACTICE_MODES[mode];
+  return menuRow(routeLink('quiz', { ...source, mode }), practiceMode.icon, practiceMode.labelKey,
+    LABELS[practiceMode.descriptionKey]);
+}
 
 const DifficultPage = {
   render() {
@@ -43,14 +81,12 @@ const DifficultPage = {
         <span class="category-header-emoji" aria-hidden="true">⭐</span>
         <div>
           <h2 class="category-header-english">${label('practiseDifficult')}</h2>
-          <p class="section-count">${items.length} ${label('cards')}</p>
+          <p class="topic-detail">${items.length} ${escapeHtml(LABELS.cards.en)}</p>
         </div>
       </section>
-      <div class="practice-buttons">
-        ${linkButton(routeLink('learn', source), `📖 ${label('learn')}`, 'button-primary')}
-        ${linkButton(routeLink('quiz', { ...source, mode: 'listen' }), `👂 ${label('listenAndChoose')}`)}
-        ${linkButton(routeLink('quiz', { ...source, mode: 'read' }), `👀 ${label('readAndChoose')}`)}
-        ${linkButton(routeLink('quiz', { ...source, mode: 'reverse' }), `🔁 ${label('urduToEnglish')}`)}
+      <div class="topic-actions">
+        ${linkButton(routeLink('learn', source), `📖 ${label('startLearning')}`, 'button-primary button-large')}
+        ${linkButton(routeLink('practice-modes', source), `🎯 ${label('practise')}`, 'button-large')}
       </div>
       <div class="item-list">
         ${items.map((item) => CategoryPage.itemCard(item)).join('')}
@@ -60,4 +96,5 @@ const DifficultPage = {
 };
 
 Router.register('practice', () => PracticePage.render());
+Router.register('practice-modes', (params) => PracticeModesPage.render(params));
 Router.register('difficult', () => DifficultPage.render());

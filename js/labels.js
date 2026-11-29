@@ -30,6 +30,13 @@ const LABELS = {
   interviewSimulation: { en: 'Airport interview', ur: 'ایئرپورٹ انٹرویو' },
   practiseDifficult: { en: 'Practise difficult', ur: 'مشکل کارڈز کی مشق' },
   mixedPractice: { en: 'Mixed practice', ur: 'ملی جلی مشق' },
+  startLearning: { en: 'Start learning', ur: 'سیکھنا شروع کریں' },
+  practise: { en: 'Practise', ur: 'مشق کریں' },
+  chooseExercise: { en: 'Choose an exercise', ur: 'ایک مشق چنیں' },
+  listenDescription: { en: 'Hear English, choose the Urdu meaning', ur: 'انگریزی سنیں، اردو مطلب چنیں' },
+  readDescription: { en: 'Read English, choose the Urdu meaning', ur: 'انگریزی پڑھیں، اردو مطلب چنیں' },
+  reverseDescription: { en: 'Read Urdu, choose the English', ur: 'اردو پڑھیں، انگریزی چنیں' },
+  answerDescription: { en: 'Hear a question, choose a good answer', ur: 'سوال سنیں، اچھا جواب چنیں' },
   interviewIntroShort: {
     en: 'Practise the questions at passport control.',
     ur: 'پاسپورٹ کنٹرول کے سوالوں کی مشق کریں۔'

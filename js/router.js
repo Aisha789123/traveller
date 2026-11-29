@@ -9,6 +9,7 @@ const Router = {
     topics: 'topics',
     category: 'topics',
     practice: 'practice',
+    'practice-modes': 'topics',
     quiz: 'practice',
     learn: 'practice',
     interview: 'practice',

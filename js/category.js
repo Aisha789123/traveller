@@ -24,7 +24,7 @@ const CategoryPage = {
         ${Data.sections.map((sectionName) => this.sectionTab(category, sectionName, section)).join('')}
       </div>
       ${this.groupFilter(category, section, group)}
-      ${this.practiceButtons(category, section, group, items)}
+      ${this.mainButtons(category, section, group, items)}
       ${this.personalSection(category, section)}
       <div class="item-list">
         ${items.length ? this.itemList(category, items) : emptyMessage()}
@@ -53,20 +53,16 @@ const CategoryPage = {
     return `<div class="group-chips">${groupLinks.join('')}</div>`;
   },
 
-  practiceButtons(category, section, group, items) {
+  // One main action (learn) and one button that opens the practice modes.
+  mainButtons(category, section, group, items) {
     if (!items.length) return '';
     const source = { category: category.id, section };
     if (group) source.group = group;
-    const buttons = [
-      linkButton(routeLink('learn', source), `📖 ${label('learn')}`, 'button-primary'),
-      linkButton(routeLink('quiz', { ...source, mode: 'listen' }), `👂 ${label('listenAndChoose')}`),
-      linkButton(routeLink('quiz', { ...source, mode: 'read' }), `👀 ${label('readAndChoose')}`),
-      linkButton(routeLink('quiz', { ...source, mode: 'reverse' }), `🔁 ${label('urduToEnglish')}`)
-    ];
-    if (section === 'questions') {
-      buttons.push(linkButton(routeLink('quiz', { ...source, mode: 'answer' }), `💬 ${label('answerTheQuestion')}`));
-    }
-    return `<div class="practice-buttons">${buttons.join('')}</div>`;
+    return `
+      <div class="topic-actions">
+        ${linkButton(routeLink('learn', source), `📖 ${label('startLearning')}`, 'button-primary button-large')}
+        ${linkButton(routeLink('practice-modes', source), `🎯 ${label('practise')}`, 'button-large')}
+      </div>`;
   },
 
   // Personal sentences from "My story" on the topics where they are most useful.
