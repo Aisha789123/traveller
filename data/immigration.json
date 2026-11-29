@@ -431,6 +431,23 @@
           "ur": "صبح بخیر۔ یہ میرا پاسپورٹ ہے۔",
           "nl": "Goedemorgen. Hier is mijn paspoort."
         }
+      ],
+      "wrongOptions": [
+        {
+          "en": "Three weeks.",
+          "ur": "تین ہفتے۔",
+          "nl": "Drie weken."
+        },
+        {
+          "en": "I am a teacher.",
+          "ur": "میں ٹیچر ہوں۔",
+          "nl": "Ik ben leraar."
+        },
+        {
+          "en": "From Lahore.",
+          "ur": "لاہور سے۔",
+          "nl": "Uit Lahore."
+        }
       ]
     },
     {
@@ -456,6 +473,23 @@
           "en": "Holiday. I am visiting my son.",
           "ur": "چھٹیاں۔ میں اپنے بیٹے سے ملنے {آیا/آئی} ہوں۔",
           "nl": "Vakantie. Ik bezoek mijn zoon."
+        }
+      ],
+      "wrongOptions": [
+        {
+          "en": "Three weeks.",
+          "ur": "تین ہفتے۔",
+          "nl": "Drie weken."
+        },
+        {
+          "en": "From Islamabad, via Doha.",
+          "ur": "اسلام آباد سے، دوحہ کے راستے۔",
+          "nl": "Uit Islamabad, via Doha."
+        },
+        {
+          "en": "I paid for it myself.",
+          "ur": "میں نے خود دیے۔",
+          "nl": "Ik heb het zelf betaald."
         }
       ]
     },
@@ -483,6 +517,23 @@
           "ur": "اپنے گھر والوں سے ملنے کے لیے۔",
           "nl": "Om mijn familie te zien."
         }
+      ],
+      "wrongOptions": [
+        {
+          "en": "One month.",
+          "ur": "ایک مہینہ۔",
+          "nl": "Een maand."
+        },
+        {
+          "en": "From Lahore, in Pakistan.",
+          "ur": "پاکستان کے شہر لاہور سے۔",
+          "nl": "Uit Lahore, in Pakistan."
+        },
+        {
+          "en": "About 600 euros, and a bank card.",
+          "ur": "تقریباً 600 یورو، اور ایک بینک کارڈ۔",
+          "nl": "Ongeveer 600 euro, en een bankpas."
+        }
       ]
     },
     {
@@ -509,6 +560,23 @@
           "ur": "روٹرڈیم، اپنی بہن کے پاس۔",
           "nl": "Naar Rotterdam, naar mijn zus."
         }
+      ],
+      "wrongOptions": [
+        {
+          "en": "I came from Karachi, via Dubai.",
+          "ur": "میں کراچی سے دبئی کے راستے {آیا/آئی} ہوں۔",
+          "nl": "Ik kom uit Karachi, via Dubai."
+        },
+        {
+          "en": "Three weeks.",
+          "ur": "تین ہفتے۔",
+          "nl": "Drie weken."
+        },
+        {
+          "en": "I am retired.",
+          "ur": "میں ریٹائرڈ ہوں۔",
+          "nl": "Ik ben met pensioen."
+        }
       ]
     },
     {
@@ -529,6 +597,23 @@
           "en": "From Lahore, in Pakistan.",
           "ur": "پاکستان کے شہر لاہور سے۔",
           "nl": "Uit Lahore, in Pakistan."
+        }
+      ],
+      "wrongOptions": [
+        {
+          "en": "To Amsterdam.",
+          "ur": "ایمسٹرڈیم۔",
+          "nl": "Naar Amsterdam."
+        },
+        {
+          "en": "Twenty days.",
+          "ur": "بیس دن۔",
+          "nl": "Twintig dagen."
+        },
+        {
+          "en": "I am visiting my sister.",
+          "ur": "میں اپنی بہن سے ملنے {آیا/آئی} ہوں۔",
+          "nl": "Ik bezoek mijn zus."
         }
       ]
     },
@@ -556,6 +641,23 @@
           "ur": "میں کراچی سے دبئی کے راستے {آیا/آئی} ہوں۔",
           "nl": "Ik kom uit Karachi, via Dubai."
         }
+      ],
+      "wrongOptions": [
+        {
+          "en": "To Rotterdam, to my sister.",
+          "ur": "روٹرڈیم، اپنی بہن کے پاس۔",
+          "nl": "Naar Rotterdam, naar mijn zus."
+        },
+        {
+          "en": "One month.",
+          "ur": "ایک مہینہ۔",
+          "nl": "Een maand."
+        },
+        {
+          "en": "I have a shop.",
+          "ur": "میری اپنی دکان ہے۔",
+          "nl": "Ik heb een winkel."
+        }
       ]
     },
     {
@@ -581,6 +683,23 @@
           "en": "Twenty days.",
           "ur": "بیس دن۔",
           "nl": "Twintig dagen."
+        }
+      ],
+      "wrongOptions": [
+        {
+          "en": "With my sister.",
+          "ur": "اپنی بہن کے پاس۔",
+          "nl": "Bij mijn zus."
+        },
+        {
+          "en": "I am from Pakistan.",
+          "ur": "میں پاکستان سے ہوں۔",
+          "nl": "Ik kom uit Pakistan."
+        },
+        {
+          "en": "I have 500 euros.",
+          "ur": "میرے پاس 500 یورو ہیں۔",
+          "nl": "Ik heb 500 euro."
         }
       ]
     },
@@ -608,6 +727,23 @@
           "ur": "ایمسٹرڈیم کے ایک ہوٹل میں۔",
           "nl": "In een hotel in Amsterdam."
         }
+      ],
+      "wrongOptions": [
+        {
+          "en": "Three weeks.",
+          "ur": "تین ہفتے۔",
+          "nl": "Drie weken."
+        },
+        {
+          "en": "From Islamabad, via Doha.",
+          "ur": "اسلام آباد سے، دوحہ کے راستے۔",
+          "nl": "Uit Islamabad, via Doha."
+        },
+        {
+          "en": "I am a teacher.",
+          "ur": "میں ٹیچر ہوں۔",
+          "nl": "Ik ben leraar."
+        }
       ]
     },
     {
@@ -633,6 +769,23 @@
           "en": "Kerkstraat 12, Utrecht.",
           "ur": "کیرک سٹراٹ 12، یوٹریکٹ۔",
           "nl": "Kerkstraat 12, Utrecht."
+        }
+      ],
+      "wrongOptions": [
+        {
+          "en": "One month.",
+          "ur": "ایک مہینہ۔",
+          "nl": "Een maand."
+        },
+        {
+          "en": "I paid for it myself.",
+          "ur": "میں نے خود دیے۔",
+          "nl": "Ik heb het zelf betaald."
+        },
+        {
+          "en": "She is my sister.",
+          "ur": "وہ میری بہن ہے۔",
+          "nl": "Zij is mijn zus."
         }
       ]
     },
@@ -660,6 +813,23 @@
           "ur": "اپنے کزن احمد سے۔",
           "nl": "Mijn neef, Ahmed."
         }
+      ],
+      "wrongOptions": [
+        {
+          "en": "Three weeks.",
+          "ur": "تین ہفتے۔",
+          "nl": "Drie weken."
+        },
+        {
+          "en": "I have 500 euros.",
+          "ur": "میرے پاس 500 یورو ہیں۔",
+          "nl": "Ik heb 500 euro."
+        },
+        {
+          "en": "From Lahore, in Pakistan.",
+          "ur": "پاکستان کے شہر لاہور سے۔",
+          "nl": "Uit Lahore, in Pakistan."
+        }
       ]
     },
     {
@@ -686,6 +856,23 @@
           "ur": "وہ میرا کزن ہے۔",
           "nl": "Hij is mijn neef."
         }
+      ],
+      "wrongOptions": [
+        {
+          "en": "At a hotel in Amsterdam.",
+          "ur": "ایمسٹرڈیم کے ایک ہوٹل میں۔",
+          "nl": "In een hotel in Amsterdam."
+        },
+        {
+          "en": "Twenty days.",
+          "ur": "بیس دن۔",
+          "nl": "Twintig dagen."
+        },
+        {
+          "en": "I have a shop.",
+          "ur": "میری اپنی دکان ہے۔",
+          "nl": "Ik heb een winkel."
+        }
       ]
     },
     {
@@ -706,6 +893,23 @@
           "en": "Yes. I go back on 20 April.",
           "ur": "جی ہاں۔ میں 20 اپریل کو واپس {جاؤں گا/جاؤں گی}۔",
           "nl": "Ja. Ik ga op 20 april terug."
+        }
+      ],
+      "wrongOptions": [
+        {
+          "en": "I am from Pakistan.",
+          "ur": "میں پاکستان سے ہوں۔",
+          "nl": "Ik kom uit Pakistan."
+        },
+        {
+          "en": "With my sister.",
+          "ur": "اپنی بہن کے پاس۔",
+          "nl": "Bij mijn zus."
+        },
+        {
+          "en": "I am a teacher.",
+          "ur": "میں ٹیچر ہوں۔",
+          "nl": "Ik ben leraar."
         }
       ]
     },
@@ -733,6 +937,23 @@
           "ur": "5 مئی کو۔ یہ میرا ٹکٹ ہے۔",
           "nl": "Op 5 mei. Hier is mijn ticket."
         }
+      ],
+      "wrongOptions": [
+        {
+          "en": "To Rotterdam, to my sister.",
+          "ur": "روٹرڈیم، اپنی بہن کے پاس۔",
+          "nl": "Naar Rotterdam, naar mijn zus."
+        },
+        {
+          "en": "I paid for it myself.",
+          "ur": "میں نے خود دیے۔",
+          "nl": "Ik heb het zelf betaald."
+        },
+        {
+          "en": "I am visiting my family.",
+          "ur": "میں اپنے گھر والوں سے ملنے {آیا/آئی} ہوں۔",
+          "nl": "Ik bezoek mijn familie."
+        }
       ]
     },
     {
@@ -754,6 +975,23 @@
           "ur": "جی ہاں، میری بہن کی طرف سے۔ یہ رہا۔",
           "nl": "Ja, van mijn zus. Hier is hij."
         }
+      ],
+      "wrongOptions": [
+        {
+          "en": "Three weeks.",
+          "ur": "تین ہفتے۔",
+          "nl": "Drie weken."
+        },
+        {
+          "en": "I am retired.",
+          "ur": "میں ریٹائرڈ ہوں۔",
+          "nl": "Ik ben met pensioen."
+        },
+        {
+          "en": "From Islamabad, via Doha.",
+          "ur": "اسلام آباد سے، دوحہ کے راستے۔",
+          "nl": "Uit Islamabad, via Doha."
+        }
       ]
     },
     {
@@ -774,6 +1012,23 @@
           "en": "Yes, it is in my folder. One moment.",
           "ur": "جی ہاں، میری فائل میں ہے۔ ایک منٹ۔",
           "nl": "Ja, hij zit in mijn map. Een moment."
+        }
+      ],
+      "wrongOptions": [
+        {
+          "en": "To Amsterdam.",
+          "ur": "ایمسٹرڈیم۔",
+          "nl": "Naar Amsterdam."
+        },
+        {
+          "en": "Twenty days.",
+          "ur": "بیس دن۔",
+          "nl": "Twintig dagen."
+        },
+        {
+          "en": "My cousin, Ahmed.",
+          "ur": "اپنے کزن احمد سے۔",
+          "nl": "Mijn neef, Ahmed."
         }
       ]
     },
@@ -801,6 +1056,23 @@
           "ur": "300 یورو۔ میرے رہنے کا خرچ میرا بیٹا دے گا۔",
           "nl": "300 euro. Mijn zoon betaalt mijn verblijf."
         }
+      ],
+      "wrongOptions": [
+        {
+          "en": "Three weeks.",
+          "ur": "تین ہفتے۔",
+          "nl": "Drie weken."
+        },
+        {
+          "en": "At my son's house.",
+          "ur": "اپنے بیٹے کے گھر۔",
+          "nl": "In het huis van mijn zoon."
+        },
+        {
+          "en": "I am visiting my sister.",
+          "ur": "میں اپنی بہن سے ملنے {آیا/آئی} ہوں۔",
+          "nl": "Ik bezoek mijn zus."
+        }
       ]
     },
     {
@@ -827,6 +1099,23 @@
           "ur": "میں ریٹائرڈ ہوں۔",
           "nl": "Ik ben met pensioen."
         }
+      ],
+      "wrongOptions": [
+        {
+          "en": "From Lahore.",
+          "ur": "لاہور سے۔",
+          "nl": "Uit Lahore."
+        },
+        {
+          "en": "One month.",
+          "ur": "ایک مہینہ۔",
+          "nl": "Een maand."
+        },
+        {
+          "en": "With my sister.",
+          "ur": "اپنی بہن کے پاس۔",
+          "nl": "Bij mijn zus."
+        }
       ]
     },
     {
@@ -847,6 +1136,23 @@
           "en": "Yes, I was in the Netherlands in 2022.",
           "ur": "جی ہاں، میں 2022 میں نیدرلینڈز {آیا تھا/آئی تھی}۔",
           "nl": "Ja, ik was in 2022 in Nederland."
+        }
+      ],
+      "wrongOptions": [
+        {
+          "en": "To Amsterdam.",
+          "ur": "ایمسٹرڈیم۔",
+          "nl": "Naar Amsterdam."
+        },
+        {
+          "en": "I am a teacher.",
+          "ur": "میں ٹیچر ہوں۔",
+          "nl": "Ik ben leraar."
+        },
+        {
+          "en": "At a hotel in Amsterdam.",
+          "ur": "ایمسٹرڈیم کے ایک ہوٹل میں۔",
+          "nl": "In een hotel in Amsterdam."
         }
       ]
     },
@@ -874,6 +1180,23 @@
           "ur": "نہیں، اپنی بیوی اور بچوں کے ساتھ۔",
           "nl": "Nee, met mijn vrouw en kinderen."
         }
+      ],
+      "wrongOptions": [
+        {
+          "en": "Three weeks.",
+          "ur": "تین ہفتے۔",
+          "nl": "Drie weken."
+        },
+        {
+          "en": "I have 500 euros.",
+          "ur": "میرے پاس 500 یورو ہیں۔",
+          "nl": "Ik heb 500 euro."
+        },
+        {
+          "en": "To Amsterdam.",
+          "ur": "ایمسٹرڈیم۔",
+          "nl": "Naar Amsterdam."
+        }
       ]
     },
     {
@@ -894,6 +1217,23 @@
           "en": "My son paid for it.",
           "ur": "میرے بیٹے نے دیے۔",
           "nl": "Mijn zoon heeft het betaald."
+        }
+      ],
+      "wrongOptions": [
+        {
+          "en": "Three weeks.",
+          "ur": "تین ہفتے۔",
+          "nl": "Drie weken."
+        },
+        {
+          "en": "At a hotel in Amsterdam.",
+          "ur": "ایمسٹرڈیم کے ایک ہوٹل میں۔",
+          "nl": "In een hotel in Amsterdam."
+        },
+        {
+          "en": "From Islamabad, via Doha.",
+          "ur": "اسلام آباد سے، دوحہ کے راستے۔",
+          "nl": "Uit Islamabad, via Doha."
         }
       ]
     },
@@ -916,6 +1256,23 @@
           "ur": "جی ہاں، میرا بیٹا۔ وہ یہیں ایئرپورٹ پر ہے۔",
           "nl": "Ja, mijn zoon. Hij is hier op het vliegveld."
         }
+      ],
+      "wrongOptions": [
+        {
+          "en": "One month.",
+          "ur": "ایک مہینہ۔",
+          "nl": "Een maand."
+        },
+        {
+          "en": "I am a teacher.",
+          "ur": "میں ٹیچر ہوں۔",
+          "nl": "Ik ben leraar."
+        },
+        {
+          "en": "From Lahore, in Pakistan.",
+          "ur": "پاکستان کے شہر لاہور سے۔",
+          "nl": "Uit Lahore, in Pakistan."
+        }
       ]
     },
     {
@@ -936,6 +1293,23 @@
           "en": "Yes, my sister's number is in my phone.",
           "ur": "جی ہاں، میری بہن کا نمبر میرے فون میں ہے۔",
           "nl": "Ja, het nummer van mijn zus staat in mijn telefoon."
+        }
+      ],
+      "wrongOptions": [
+        {
+          "en": "Twenty days.",
+          "ur": "بیس دن۔",
+          "nl": "Twintig dagen."
+        },
+        {
+          "en": "I am retired.",
+          "ur": "میں ریٹائرڈ ہوں۔",
+          "nl": "Ik ben met pensioen."
+        },
+        {
+          "en": "For a holiday.",
+          "ur": "چھٹیوں کے لیے۔",
+          "nl": "Voor vakantie."
         }
       ]
     },
@@ -958,6 +1332,23 @@
           "ur": "جی ہاں، یہ رہا۔",
           "nl": "Ja, hier is het."
         }
+      ],
+      "wrongOptions": [
+        {
+          "en": "Three weeks.",
+          "ur": "تین ہفتے۔",
+          "nl": "Drie weken."
+        },
+        {
+          "en": "To visit my son and his family.",
+          "ur": "اپنے بیٹے اور اس کے گھر والوں سے ملنے کے لیے۔",
+          "nl": "Om mijn zoon en zijn gezin te bezoeken."
+        },
+        {
+          "en": "I have a shop.",
+          "ur": "میری اپنی دکان ہے۔",
+          "nl": "Ik heb een winkel."
+        }
       ]
     },
     {
@@ -978,6 +1369,23 @@
           "en": "Like this?",
           "ur": "ایسے؟",
           "nl": "Zo?"
+        }
+      ],
+      "wrongOptions": [
+        {
+          "en": "One month.",
+          "ur": "ایک مہینہ۔",
+          "nl": "Een maand."
+        },
+        {
+          "en": "I am from Pakistan.",
+          "ur": "میں پاکستان سے ہوں۔",
+          "nl": "Ik kom uit Pakistan."
+        },
+        {
+          "en": "With my sister.",
+          "ur": "اپنی بہن کے پاس۔",
+          "nl": "Bij mijn zus."
         }
       ]
     },
@@ -1000,6 +1408,23 @@
           "ur": "یہ ہاتھ؟",
           "nl": "Deze hand?"
         }
+      ],
+      "wrongOptions": [
+        {
+          "en": "Twenty days.",
+          "ur": "بیس دن۔",
+          "nl": "Twintig dagen."
+        },
+        {
+          "en": "At my son's house.",
+          "ur": "اپنے بیٹے کے گھر۔",
+          "nl": "In het huis van mijn zoon."
+        },
+        {
+          "en": "For a holiday.",
+          "ur": "چھٹیوں کے لیے۔",
+          "nl": "Voor vakantie."
+        }
       ]
     },
     {
@@ -1021,6 +1446,23 @@
           "ur": "مجھے کتنی دیر انتظار کرنا ہوگا؟",
           "nl": "Hoe lang moet ik wachten?"
         }
+      ],
+      "wrongOptions": [
+        {
+          "en": "I have 500 euros.",
+          "ur": "میرے پاس 500 یورو ہیں۔",
+          "nl": "Ik heb 500 euro."
+        },
+        {
+          "en": "From Lahore.",
+          "ur": "لاہور سے۔",
+          "nl": "Uit Lahore."
+        },
+        {
+          "en": "I am visiting my sister.",
+          "ur": "میں اپنی بہن سے ملنے {آیا/آئی} ہوں۔",
+          "nl": "Ik bezoek mijn zus."
+        }
       ]
     },
     {
@@ -1041,6 +1483,23 @@
           "en": "Thank you. Have a nice day.",
           "ur": "شکریہ۔ آپ کا دن اچھا گزرے۔",
           "nl": "Dank u. Fijne dag."
+        }
+      ],
+      "wrongOptions": [
+        {
+          "en": "Three weeks.",
+          "ur": "تین ہفتے۔",
+          "nl": "Drie weken."
+        },
+        {
+          "en": "I am from Pakistan.",
+          "ur": "میں پاکستان سے ہوں۔",
+          "nl": "Ik kom uit Pakistan."
+        },
+        {
+          "en": "With my sister.",
+          "ur": "اپنی بہن کے پاس۔",
+          "nl": "Bij mijn zus."
         }
       ]
     }
