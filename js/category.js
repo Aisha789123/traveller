@@ -69,9 +69,7 @@ const CategoryPage = {
   personalSection(category, section) {
     if (section !== 'phrases' || !['about-me', 'immigration'].includes(category.id)) return '';
     const storyItems = Profile.getStoryItems();
-    if (!storyItems.length) {
-      return `<div class="page-section">${linkButton('#/my-story', `👤 ${label('fillMyStory')}`, 'button-accent')}</div>`;
-    }
+    if (!storyItems.length) return '';
     return `
       <section class="page-section personal-section">
         <h3 class="personal-section-title">✨ ${label('myStory')}</h3>

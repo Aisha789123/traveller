@@ -10,10 +10,6 @@ const Profile = {
     Store.set('profile', profile);
   },
 
-  hasDetails() {
-    return Object.values(this.get()).some((value) => value);
-  },
-
   findOption(listName, optionId) {
     return Data.myStory[listName].find((option) => option.id === optionId) || null;
   },

@@ -37,7 +37,6 @@ const SettingsPage = {
         </div>
       </section>
       <section class="page-section settings-list">
-        ${linkButton('#/my-story', `👤 ${label('myStory')}`)}
         <button type="button" class="button button-danger" id="reset-button">🗑️ ${label('resetProgress')}</button>
       </section>
     `);

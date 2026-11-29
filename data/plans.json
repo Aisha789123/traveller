@@ -5,11 +5,11 @@
     { "emoji": "🔢", "title": { "en": "Numbers, days and time", "ur": "گنتی، دن اور وقت" },
       "parts": ["basics/words/numbers", "basics/words/days", "basics/words/months", "basics/words/time", "basics/questions"] },
     { "emoji": "🙋", "title": { "en": "About me", "ur": "میرے بارے میں" },
-      "parts": ["about-me"], "showStoryTip": true },
+      "parts": ["about-me"] },
     { "emoji": "🛫", "title": { "en": "Airport and plane", "ur": "ایئرپورٹ اور جہاز" },
       "parts": ["airport-departure/phrases", "airport-departure/questions", "on-the-plane/phrases"] },
     { "emoji": "🛂", "title": { "en": "Passport control: words and sentences", "ur": "پاسپورٹ کنٹرول: الفاظ اور جملے" },
-      "parts": ["immigration/words", "immigration/phrases"], "showStoryTip": true },
+      "parts": ["immigration/words", "immigration/phrases"] },
     { "emoji": "👮", "title": { "en": "Passport control: questions", "ur": "پاسپورٹ کنٹرول: سوالات" },
       "parts": ["immigration/questions"], "steps": ["learn", "listen", "answer", "interview", "review"] },
     { "emoji": "🧳", "title": { "en": "Customs and transport", "ur": "کسٹم اور سفر" },
@@ -30,6 +30,6 @@
       "parts": ["airport-departure/questions", "on-the-plane/questions", "customs-baggage/questions", "transport/questions"],
       "steps": ["review", "reviewListen", "answer", "interview"] },
     { "emoji": "🏆", "title": { "en": "Final practice", "ur": "آخری مشق" },
-      "parts": ["immigration/questions"], "steps": ["answer", "interview", "review", "reviewListen"], "showStoryTip": true }
+      "parts": ["immigration/questions"], "steps": ["answer", "interview", "review", "reviewListen"] }
   ]
 }

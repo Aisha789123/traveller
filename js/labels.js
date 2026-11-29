@@ -128,11 +128,7 @@ const LABELS = {
   privacyNote: { en: 'Your details stay only on this phone.', ur: 'آپ کی معلومات صرف اسی فون میں رہتی ہیں۔' },
   mySentences: { en: 'My sentences', ur: 'میرے جملے' },
   playAll: { en: 'Play all', ur: 'سب سنیں' },
-  learnMyStory: { en: 'Learn my story', ur: 'اپنی کہانی سیکھیں' },
-  fillMyStory: {
-    en: 'Fill in "My story" to practise your own answers.',
-    ur: 'اپنے جواب بنانے کے لیے "میری کہانی" بھریں۔'
-  }
+  learnMyStory: { en: 'Learn my story', ur: 'اپنی کہانی سیکھیں' }
 };
 
 // Returns the label as English + Urdu markup.

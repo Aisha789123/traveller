@@ -200,7 +200,6 @@ const DayPage = {
         </div>
       </section>
       ${Plan.isDayComplete(dayNumber) ? `<p class="notice notice-success">🎉 ${label('dayComplete')}</p>` : ''}
-      ${day.showStoryTip && !Profile.hasDetails() ? `<div class="page-section">${linkButton('#/my-story', `👤 ${label('fillMyStory')}`, 'button-accent')}</div>` : ''}
       <ol class="step-list">
         ${steps.map((stepName, index) => this.stepRow(dayNumber, stepName, index, completedSteps.includes(stepName))).join('')}
       </ol>
