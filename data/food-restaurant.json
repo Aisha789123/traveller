@@ -402,6 +402,7 @@
       "en": "How many people?",
       "ur": "کتنے لوگ ہیں؟",
       "nl": "Met hoeveel personen?",
+      "subjects": ["food", "people", "count"],
       "image": "",
       "answers": [
         {
@@ -427,6 +428,7 @@
       "en": "Do you have a reservation?",
       "ur": "کیا آپ نے میز بک کروائی ہے؟",
       "nl": "Heeft u gereserveerd?",
+      "subjects": ["food", "people", "identity"],
       "image": "",
       "answers": [
         {
@@ -447,6 +449,7 @@
       "en": "What would you like to eat?",
       "ur": "آپ کیا کھانا پسند کریں گے؟",
       "nl": "Wat wilt u eten?",
+      "subjects": ["food"],
       "image": "",
       "answers": [
         {
@@ -472,6 +475,7 @@
       "en": "What would you like to drink?",
       "ur": "آپ کیا پئیں گے؟",
       "nl": "Wat wilt u drinken?",
+      "subjects": ["food"],
       "image": "",
       "answers": [
         {
@@ -497,6 +501,7 @@
       "en": "Are you ready to order?",
       "ur": "کیا آپ آرڈر دینے کے لیے تیار ہیں؟",
       "nl": "Bent u klaar om te bestellen?",
+      "subjects": ["food"],
       "image": "",
       "answers": [
         {
@@ -517,6 +522,7 @@
       "en": "Do you want it spicy?",
       "ur": "کیا آپ کو تیز مرچ والا چاہیے؟",
       "nl": "Wilt u het pittig?",
+      "subjects": ["food"],
       "image": "",
       "answers": [
         {
@@ -542,6 +548,7 @@
       "en": "Do you have any allergies?",
       "ur": "کیا آپ کو کسی چیز سے الرجی ہے؟",
       "nl": "Heeft u allergieën?",
+      "subjects": ["food", "health"],
       "image": "",
       "answers": [
         {
@@ -562,6 +569,7 @@
       "en": "Is everything okay?",
       "ur": "کیا سب ٹھیک ہے؟",
       "nl": "Is alles goed?",
+      "subjects": ["food", "experience", "greeting"],
       "image": "",
       "answers": [
         {
@@ -582,6 +590,7 @@
       "en": "Would you like a dessert?",
       "ur": "کیا آپ میٹھا لیں گے؟",
       "nl": "Wilt u een toetje?",
+      "subjects": ["food"],
       "image": "",
       "answers": [
         {
@@ -602,6 +611,7 @@
       "en": "To eat here or take away?",
       "ur": "یہاں کھائیں گے یا ساتھ لے جائیں گے؟",
       "nl": "Hier opeten of meenemen?",
+      "subjects": ["food"],
       "image": "",
       "answers": [
         {
@@ -622,6 +632,7 @@
       "en": "Card or cash?",
       "ur": "کارڈ یا نقد؟",
       "nl": "Pin of contant?",
+      "subjects": ["money"],
       "image": "",
       "answers": [
         {
@@ -642,6 +653,7 @@
       "en": "Do you want the receipt?",
       "ur": "کیا آپ کو رسید چاہیے؟",
       "nl": "Wilt u de bon?",
+      "subjects": ["money"],
       "image": "",
       "answers": [
         {

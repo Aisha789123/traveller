@@ -394,6 +394,7 @@
       "en": "Chicken or beef?",
       "ur": "چکن یا گائے کا گوشت؟",
       "nl": "Kip of rund?",
+      "subjects": ["food"],
       "image": "",
       "answers": [
         {
@@ -419,6 +420,7 @@
       "en": "What would you like to drink?",
       "ur": "آپ کیا پئیں گے؟",
       "nl": "Wat wilt u drinken?",
+      "subjects": ["food"],
       "image": "",
       "answers": [
         {
@@ -444,6 +446,7 @@
       "en": "Tea or coffee?",
       "ur": "چائے یا کافی؟",
       "nl": "Thee of koffie?",
+      "subjects": ["food"],
       "image": "",
       "answers": [
         {
@@ -464,6 +467,7 @@
       "en": "Please fasten your seat belt.",
       "ur": "برائے مہربانی اپنی سیٹ بیلٹ باندھ لیں۔",
       "nl": "Doet u uw gordel om, alstublieft.",
+      "subjects": ["instructions"],
       "image": "",
       "answers": [
         {
@@ -484,6 +488,7 @@
       "en": "Can I see your boarding pass?",
       "ur": "ذرا اپنا بورڈنگ پاس دکھائیں؟",
       "nl": "Mag ik uw instapkaart zien?",
+      "subjects": ["documents", "travel"],
       "image": "",
       "answers": [
         {
@@ -504,6 +509,7 @@
       "en": "Please put your bag under the seat.",
       "ur": "برائے مہربانی اپنا بیگ سیٹ کے نیچے رکھیں۔",
       "nl": "Zet uw tas onder de stoel, alstublieft.",
+      "subjects": ["luggage", "help"],
       "image": "",
       "answers": [
         {
@@ -524,6 +530,7 @@
       "en": "Are you feeling okay?",
       "ur": "کیا آپ کی طبیعت ٹھیک ہے؟",
       "nl": "Voelt u zich goed?",
+      "subjects": ["health"],
       "image": "",
       "answers": [
         {
@@ -549,6 +556,7 @@
       "en": "Do you need anything?",
       "ur": "کیا آپ کو کچھ چاہیے؟",
       "nl": "Heeft u iets nodig?",
+      "subjects": ["help", "food", "shopping"],
       "image": "",
       "answers": [
         {
@@ -574,6 +582,7 @@
       "en": "Can you open the window shade, please?",
       "ur": "کیا آپ کھڑکی کا پردہ کھول سکتے ہیں؟",
       "nl": "Kunt u het raamscherm openen, alstublieft?",
+      "subjects": ["instructions"],
       "image": "",
       "answers": [
         {
@@ -594,6 +603,7 @@
       "en": "Do you need a landing form?",
       "ur": "کیا آپ کو آمد کا فارم چاہیے؟",
       "nl": "Heeft u een landingsformulier nodig?",
+      "subjects": ["documents", "help"],
       "image": "",
       "answers": [
         {
@@ -614,6 +624,7 @@
       "en": "Where is your final destination?",
       "ur": "آپ کی آخری منزل کہاں ہے؟",
       "nl": "Wat is uw eindbestemming?",
+      "subjects": ["place"],
       "image": "",
       "answers": [
         {

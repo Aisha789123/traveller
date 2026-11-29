@@ -394,6 +394,7 @@
       "en": "What is the emergency? (112)",
       "ur": "کیا ایمرجنسی ہے؟ (112)",
       "nl": "Wat is er aan de hand? (112)",
+      "subjects": ["health", "people"],
       "image": "",
       "answers": [
         {
@@ -419,6 +420,7 @@
       "en": "Where are you?",
       "ur": "آپ کہاں ہیں؟",
       "nl": "Waar bent u?",
+      "subjects": ["place"],
       "image": "",
       "answers": [
         {
@@ -439,6 +441,7 @@
       "en": "Where does it hurt?",
       "ur": "کہاں درد ہو رہا ہے؟",
       "nl": "Waar doet het pijn?",
+      "subjects": ["health"],
       "image": "",
       "answers": [
         {
@@ -464,6 +467,7 @@
       "en": "How long have you had this?",
       "ur": "یہ کب سے ہے؟",
       "nl": "Hoe lang heeft u dit al?",
+      "subjects": ["health", "time"],
       "image": "",
       "answers": [
         {
@@ -489,6 +493,7 @@
       "en": "Do you take any medicine?",
       "ur": "کیا آپ کوئی دوائی لیتے ہیں؟",
       "nl": "Gebruikt u medicijnen?",
+      "subjects": ["health"],
       "image": "",
       "answers": [
         {
@@ -514,6 +519,7 @@
       "en": "Are you allergic to anything?",
       "ur": "کیا آپ کو کسی چیز سے الرجی ہے؟",
       "nl": "Bent u ergens allergisch voor?",
+      "subjects": ["health", "food"],
       "image": "",
       "answers": [
         {
@@ -534,6 +540,7 @@
       "en": "Do you have a fever?",
       "ur": "کیا آپ کو بخار ہے؟",
       "nl": "Heeft u koorts?",
+      "subjects": ["health"],
       "image": "",
       "answers": [
         {
@@ -554,6 +561,7 @@
       "en": "Do you have insurance?",
       "ur": "کیا آپ کے پاس انشورنس ہے؟",
       "nl": "Bent u verzekerd?",
+      "subjects": ["documents", "health"],
       "image": "",
       "answers": [
         {
@@ -574,6 +582,7 @@
       "en": "What is your date of birth?",
       "ur": "آپ کی تاریخ پیدائش کیا ہے؟",
       "nl": "Wat is uw geboortedatum?",
+      "subjects": ["identity", "time", "documents"],
       "image": "",
       "answers": [
         {
@@ -594,6 +603,7 @@
       "en": "What happened?",
       "ur": "کیا ہوا؟",
       "nl": "Wat is er gebeurd?",
+      "subjects": ["health", "documents", "luggage"],
       "image": "",
       "answers": [
         {
@@ -619,6 +629,7 @@
       "en": "What was in your bag?",
       "ur": "آپ کے بیگ میں کیا تھا؟",
       "nl": "Wat zat er in uw tas?",
+      "subjects": ["luggage", "documents", "money", "phone"],
       "image": "",
       "answers": [
         {
@@ -639,6 +650,7 @@
       "en": "Take this medicine three times a day.",
       "ur": "یہ دوائی دن میں تین بار لیں۔",
       "nl": "Neem dit medicijn drie keer per dag.",
+      "subjects": ["health", "time", "food"],
       "image": "",
       "answers": [
         {

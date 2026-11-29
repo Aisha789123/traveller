@@ -346,6 +346,7 @@
       "en": "Do you have anything to declare?",
       "ur": "کیا آپ کے پاس کوئی ایسی چیز ہے جس کا بتانا ضروری ہو؟",
       "nl": "Heeft u iets aan te geven?",
+      "subjects": ["luggage", "food", "money"],
       "image": "",
       "answers": [
         {
@@ -371,6 +372,7 @@
       "en": "Is this your suitcase?",
       "ur": "کیا یہ آپ کا سوٹ کیس ہے؟",
       "nl": "Is dit uw koffer?",
+      "subjects": ["luggage"],
       "image": "",
       "answers": [
         {
@@ -391,6 +393,7 @@
       "en": "Can you open your bag, please?",
       "ur": "کیا آپ اپنا بیگ کھول سکتے ہیں؟",
       "nl": "Kunt u uw tas openmaken, alstublieft?",
+      "subjects": ["luggage", "instructions"],
       "image": "",
       "answers": [
         {
@@ -411,6 +414,7 @@
       "en": "Do you have any food with you?",
       "ur": "کیا آپ کے پاس کھانے کی کوئی چیز ہے؟",
       "nl": "Heeft u eten bij u?",
+      "subjects": ["food", "luggage"],
       "image": "",
       "answers": [
         {
@@ -431,6 +435,7 @@
       "en": "Do you have meat or milk products?",
       "ur": "کیا آپ کے پاس گوشت یا دودھ سے بنی چیزیں ہیں؟",
       "nl": "Heeft u vlees of zuivel bij u?",
+      "subjects": ["food", "luggage"],
       "image": "",
       "answers": [
         {
@@ -451,6 +456,7 @@
       "en": "What is this?",
       "ur": "یہ کیا ہے؟",
       "nl": "Wat is dit?",
+      "subjects": ["luggage", "food", "health", "people"],
       "image": "",
       "answers": [
         {
@@ -476,6 +482,7 @@
       "en": "Do you have 10,000 euros or more in cash?",
       "ur": "کیا آپ کے پاس دس ہزار یورو یا اس سے زیادہ نقد رقم ہے؟",
       "nl": "Heeft u 10.000 euro of meer contant bij u?",
+      "subjects": ["money"],
       "image": "",
       "answers": [
         {
@@ -496,6 +503,7 @@
       "en": "Do you have cigarettes?",
       "ur": "کیا آپ کے پاس سگریٹ ہیں؟",
       "nl": "Heeft u sigaretten?",
+      "subjects": ["luggage"],
       "image": "",
       "answers": [
         {
@@ -516,6 +524,7 @@
       "en": "Do you have your baggage tag?",
       "ur": "کیا آپ کے پاس سامان کا ٹیگ ہے؟",
       "nl": "Heeft u uw bagagelabel?",
+      "subjects": ["luggage", "documents"],
       "image": "",
       "answers": [
         {
@@ -536,6 +545,7 @@
       "en": "What does your suitcase look like?",
       "ur": "آپ کا سوٹ کیس کیسا دکھتا ہے؟",
       "nl": "Hoe ziet uw koffer eruit?",
+      "subjects": ["luggage"],
       "image": "",
       "answers": [
         {
@@ -561,6 +571,7 @@
       "en": "Where can we send your suitcase?",
       "ur": "ہم آپ کا سوٹ کیس کہاں بھیجیں؟",
       "nl": "Waar kunnen we uw koffer naartoe sturen?",
+      "subjects": ["luggage", "place", "people"],
       "image": "",
       "answers": [
         {
@@ -581,6 +592,7 @@
       "en": "What is your phone number?",
       "ur": "آپ کا فون نمبر کیا ہے؟",
       "nl": "Wat is uw telefoonnummer?",
+      "subjects": ["phone", "people"],
       "image": "",
       "answers": [
         {

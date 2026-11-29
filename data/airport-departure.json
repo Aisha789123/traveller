@@ -386,6 +386,7 @@
       "en": "Where are you going?",
       "ur": "آپ کہاں جا رہے ہیں؟",
       "nl": "Waar gaat u naartoe?",
+      "subjects": ["place"],
       "image": "",
       "answers": [
         {
@@ -411,6 +412,7 @@
       "en": "Why are you travelling?",
       "ur": "آپ کیوں سفر کر رہے ہیں؟",
       "nl": "Waarom reist u?",
+      "subjects": ["purpose", "people"],
       "image": "",
       "answers": [
         {
@@ -436,6 +438,7 @@
       "en": "Passport and ticket, please.",
       "ur": "پاسپورٹ اور ٹکٹ دیجیے۔",
       "nl": "Paspoort en ticket, alstublieft.",
+      "subjects": ["documents"],
       "image": "",
       "answers": [
         {
@@ -456,6 +459,7 @@
       "en": "How many bags are you checking in?",
       "ur": "آپ کتنے بیگ جمع کروا رہے ہیں؟",
       "nl": "Hoeveel tassen checkt u in?",
+      "subjects": ["luggage", "count"],
       "image": "",
       "answers": [
         {
@@ -476,6 +480,7 @@
       "en": "Did you pack your bags yourself?",
       "ur": "کیا آپ نے اپنا سامان خود پیک کیا ہے؟",
       "nl": "Heeft u uw tassen zelf ingepakt?",
+      "subjects": ["luggage", "people"],
       "image": "",
       "answers": [
         {
@@ -496,6 +501,7 @@
       "en": "Is anyone asking you to carry something for them?",
       "ur": "کیا کسی نے آپ کو اپنی کوئی چیز ساتھ لے جانے کو دی ہے؟",
       "nl": "Heeft iemand u gevraagd iets voor hem mee te nemen?",
+      "subjects": ["luggage", "people"],
       "image": "",
       "answers": [
         {
@@ -516,6 +522,7 @@
       "en": "Your bag is too heavy.",
       "ur": "آپ کا بیگ زیادہ بھاری ہے۔",
       "nl": "Uw tas is te zwaar.",
+      "subjects": ["luggage", "money"],
       "image": "",
       "answers": [
         {
@@ -536,6 +543,7 @@
       "en": "Window or aisle?",
       "ur": "کھڑکی والی سیٹ یا راستے والی؟",
       "nl": "Raam of gangpad?",
+      "subjects": ["travel"],
       "image": "",
       "answers": [
         {
@@ -561,6 +569,7 @@
       "en": "Do you have a connecting flight?",
       "ur": "کیا آپ نے آگے دوسری فلائٹ لینی ہے؟",
       "nl": "Heeft u een overstap?",
+      "subjects": ["travel", "place"],
       "image": "",
       "answers": [
         {
@@ -581,6 +590,7 @@
       "en": "Do you have a laptop or liquids in your bag?",
       "ur": "کیا آپ کے بیگ میں لیپ ٹاپ یا مائع چیزیں ہیں؟",
       "nl": "Heeft u een laptop of vloeistoffen in uw tas?",
+      "subjects": ["luggage", "food"],
       "image": "",
       "answers": [
         {
@@ -606,6 +616,7 @@
       "en": "Please take off your jacket and belt.",
       "ur": "برائے مہربانی اپنی جیکٹ اور بیلٹ اتاریں۔",
       "nl": "Doet u uw jas en riem uit, alstublieft.",
+      "subjects": ["instructions"],
       "image": "",
       "answers": [
         {
@@ -626,6 +637,7 @@
       "en": "Can I see your boarding pass?",
       "ur": "کیا میں آپ کا بورڈنگ پاس دیکھ سکتا ہوں؟",
       "nl": "Mag ik uw instapkaart zien?",
+      "subjects": ["documents"],
       "image": "",
       "answers": [
         {
@@ -646,6 +658,7 @@
       "en": "Can you lift your bag onto the belt?",
       "ur": "کیا آپ اپنا بیگ بیلٹ پر رکھ سکتے ہیں؟",
       "nl": "Kunt u uw tas op de band zetten?",
+      "subjects": ["luggage", "help"],
       "image": "",
       "answers": [
         {
@@ -666,6 +679,7 @@
       "en": "Your flight is delayed.",
       "ur": "آپ کی فلائٹ میں تاخیر ہے۔",
       "nl": "Uw vlucht heeft vertraging.",
+      "subjects": ["travel", "time"],
       "image": "",
       "answers": [
         {

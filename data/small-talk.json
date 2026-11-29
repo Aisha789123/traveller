@@ -378,6 +378,7 @@
       "en": "How are you?",
       "ur": "آپ کیسے ہیں؟",
       "nl": "Hoe gaat het?",
+      "subjects": ["greeting", "health"],
       "image": "",
       "answers": [
         {
@@ -398,6 +399,7 @@
       "en": "What is your name?",
       "ur": "آپ کا نام کیا ہے؟",
       "nl": "Hoe heet u?",
+      "subjects": ["identity"],
       "image": "",
       "answers": [
         {
@@ -418,6 +420,7 @@
       "en": "Where are you from?",
       "ur": "آپ کہاں سے ہیں؟",
       "nl": "Waar komt u vandaan?",
+      "subjects": ["origin"],
       "image": "",
       "answers": [
         {
@@ -438,6 +441,7 @@
       "en": "Do you like the Netherlands?",
       "ur": "کیا آپ کو نیدرلینڈز پسند آیا؟",
       "nl": "Vindt u Nederland leuk?",
+      "subjects": ["experience"],
       "image": "",
       "answers": [
         {
@@ -458,6 +462,7 @@
       "en": "How long are you here for?",
       "ur": "آپ یہاں کتنے دن کے لیے ہیں؟",
       "nl": "Hoe lang bent u hier?",
+      "subjects": ["time"],
       "image": "",
       "answers": [
         {
@@ -478,6 +483,7 @@
       "en": "Have you seen Amsterdam?",
       "ur": "کیا آپ نے ایمسٹرڈیم دیکھا؟",
       "nl": "Heeft u Amsterdam al gezien?",
+      "subjects": ["experience", "place", "time"],
       "image": "",
       "answers": [
         {
@@ -498,6 +504,7 @@
       "en": "Is it cold in Pakistan now?",
       "ur": "کیا اس وقت پاکستان میں سردی ہے؟",
       "nl": "Is het nu koud in Pakistan?",
+      "subjects": ["origin", "weather"],
       "image": "",
       "answers": [
         {
@@ -518,6 +525,7 @@
       "en": "Do you like Dutch food?",
       "ur": "کیا آپ کو ڈچ کھانا پسند ہے؟",
       "nl": "Vindt u het Nederlandse eten lekker?",
+      "subjects": ["food", "experience"],
       "image": "",
       "answers": [
         {
@@ -538,6 +546,7 @@
       "en": "Do you have family here?",
       "ur": "کیا یہاں آپ کے رشتے دار ہیں؟",
       "nl": "Heeft u hier familie?",
+      "subjects": ["people"],
       "image": "",
       "answers": [
         {
@@ -558,6 +567,7 @@
       "en": "Would you like some tea or coffee?",
       "ur": "کیا آپ چائے یا کافی پئیں گے؟",
       "nl": "Wilt u thee of koffie?",
+      "subjects": ["food"],
       "image": "",
       "answers": [
         {
@@ -578,6 +588,7 @@
       "en": "Would you like some cake?",
       "ur": "کیا آپ کیک لیں گے؟",
       "nl": "Wilt u een stukje taart?",
+      "subjects": ["food"],
       "image": "",
       "answers": [
         {
@@ -603,6 +614,7 @@
       "en": "You speak English well!",
       "ur": "آپ اچھی انگریزی بولتے ہیں!",
       "nl": "U spreekt goed Engels!",
+      "subjects": ["language"],
       "image": "",
       "answers": [
         {

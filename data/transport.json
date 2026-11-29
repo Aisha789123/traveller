@@ -386,6 +386,7 @@
       "en": "Where do you want to go?",
       "ur": "آپ کہاں جانا چاہتے ہیں؟",
       "nl": "Waar wilt u naartoe?",
+      "subjects": ["place"],
       "image": "",
       "answers": [
         {
@@ -411,6 +412,7 @@
       "en": "Single or return?",
       "ur": "ایک طرف کا یا آنے جانے کا؟",
       "nl": "Enkele reis of retour?",
+      "subjects": ["travel"],
       "image": "",
       "answers": [
         {
@@ -431,6 +433,7 @@
       "en": "First class or second class?",
       "ur": "فرسٹ کلاس یا سیکنڈ کلاس؟",
       "nl": "Eerste of tweede klas?",
+      "subjects": ["travel"],
       "image": "",
       "answers": [
         {
@@ -451,6 +454,7 @@
       "en": "How would you like to pay?",
       "ur": "آپ کیسے ادائیگی کریں گے؟",
       "nl": "Hoe wilt u betalen?",
+      "subjects": ["money"],
       "image": "",
       "answers": [
         {
@@ -471,6 +475,7 @@
       "en": "Ticket, please.",
       "ur": "ٹکٹ دکھائیں، مہربانی۔",
       "nl": "Uw kaartje, alstublieft.",
+      "subjects": ["documents", "travel", "money"],
       "image": "",
       "answers": [
         {
@@ -496,6 +501,7 @@
       "en": "Did you check in with your card?",
       "ur": "کیا آپ نے اپنا کارڈ مشین پر لگایا تھا؟",
       "nl": "Heeft u ingecheckt met uw kaart?",
+      "subjects": ["travel", "money"],
       "image": "",
       "answers": [
         {
@@ -516,6 +522,7 @@
       "en": "Where are you going? (taxi driver)",
       "ur": "آپ کہاں جائیں گے؟ (ٹیکسی ڈرائیور)",
       "nl": "Waar gaat u naartoe?",
+      "subjects": ["place"],
       "image": "",
       "answers": [
         {
@@ -536,6 +543,7 @@
       "en": "Do you have luggage?",
       "ur": "کیا آپ کے پاس سامان ہے؟",
       "nl": "Heeft u bagage?",
+      "subjects": ["luggage", "count"],
       "image": "",
       "answers": [
         {
@@ -556,6 +564,7 @@
       "en": "Is this seat taken?",
       "ur": "کیا یہ سیٹ کسی کی ہے؟",
       "nl": "Is deze plaats bezet?",
+      "subjects": ["travel", "people"],
       "image": "",
       "answers": [
         {
@@ -576,6 +585,7 @@
       "en": "This is the last stop.",
       "ur": "یہ آخری اسٹاپ ہے۔",
       "nl": "Dit is de laatste halte.",
+      "subjects": ["travel", "place"],
       "image": "",
       "answers": [
         {
@@ -596,6 +606,7 @@
       "en": "You need to change at Utrecht.",
       "ur": "آپ کو یوٹریکٹ میں گاڑی بدلنی ہوگی۔",
       "nl": "U moet overstappen in Utrecht.",
+      "subjects": ["travel", "place"],
       "image": "",
       "answers": [
         {
@@ -616,6 +627,7 @@
       "en": "The train is delayed.",
       "ur": "ٹرین لیٹ ہے۔",
       "nl": "De trein heeft vertraging.",
+      "subjects": ["travel", "time"],
       "image": "",
       "answers": [
         {

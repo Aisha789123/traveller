@@ -346,6 +346,7 @@
       "en": "Which SIM card do you want?",
       "ur": "آپ کو کون سا سم کارڈ چاہیے؟",
       "nl": "Welke simkaart wilt u?",
+      "subjects": ["phone"],
       "image": "",
       "answers": [
         {
@@ -366,6 +367,7 @@
       "en": "How much data do you need?",
       "ur": "آپ کو کتنا ڈیٹا چاہیے؟",
       "nl": "Hoeveel data heeft u nodig?",
+      "subjects": ["phone", "time", "count"],
       "image": "",
       "answers": [
         {
@@ -386,6 +388,7 @@
       "en": "How long are you staying?",
       "ur": "آپ کتنے دن رہیں گے؟",
       "nl": "Hoe lang blijft u?",
+      "subjects": ["time"],
       "image": "",
       "answers": [
         {
@@ -406,6 +409,7 @@
       "en": "Can I see your passport?",
       "ur": "کیا میں آپ کا پاسپورٹ دیکھ سکتا ہوں؟",
       "nl": "Mag ik uw paspoort zien?",
+      "subjects": ["documents"],
       "image": "",
       "answers": [
         {
@@ -426,6 +430,7 @@
       "en": "Have you turned your phone off and on?",
       "ur": "کیا آپ نے فون بند کر کے دوبارہ چلایا؟",
       "nl": "Heeft u uw telefoon uit- en aangezet?",
+      "subjects": ["phone"],
       "image": "",
       "answers": [
         {
@@ -446,6 +451,7 @@
       "en": "Who do you want to call?",
       "ur": "آپ کس کو فون کرنا چاہتے ہیں؟",
       "nl": "Wie wilt u bellen?",
+      "subjects": ["phone", "people", "place"],
       "image": "",
       "answers": [
         {
@@ -466,6 +472,7 @@
       "en": "What is your phone number?",
       "ur": "آپ کا فون نمبر کیا ہے؟",
       "nl": "Wat is uw telefoonnummer?",
+      "subjects": ["phone"],
       "image": "",
       "answers": [
         {
@@ -486,6 +493,7 @@
       "en": "Do you have WhatsApp?",
       "ur": "کیا آپ کے پاس واٹس ایپ ہے؟",
       "nl": "Heeft u WhatsApp?",
+      "subjects": ["phone"],
       "image": "",
       "answers": [
         {
@@ -506,6 +514,7 @@
       "en": "Hello, who is this? (on the phone)",
       "ur": "ہیلو، کون بات کر رہا ہے؟ (فون پر)",
       "nl": "Hallo, met wie spreek ik?",
+      "subjects": ["phone", "identity", "people"],
       "image": "",
       "answers": [
         {
@@ -526,6 +535,7 @@
       "en": "Can you hear me?",
       "ur": "کیا آپ کو میری آواز آ رہی ہے؟",
       "nl": "Kunt u mij horen?",
+      "subjects": ["phone"],
       "image": "",
       "answers": [
         {

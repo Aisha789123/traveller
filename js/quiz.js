@@ -74,11 +74,10 @@ const QuizPage = {
   buildAnswerQuestions(items) {
     let questionItems = items.filter((item) => item.section === 'questions');
     if (!questionItems.length) questionItems = Data.getCategoryItems('immigration', 'questions');
-    const otherQuestions = questionItems.length > 3 ? questionItems : Data.getCategoryItems(questionItems[0].category, 'questions');
 
     return pickRandom(questionItems, this.maxQuestions).map((item) => {
       const correctAnswer = getBestAnswer(item);
-      return { item, correctAnswer, options: buildAnswerOptions(item, correctAnswer, otherQuestions) };
+      return { item, correctAnswer, options: buildAnswerOptions(item, correctAnswer) };
     });
   },
 
@@ -227,26 +226,43 @@ function getBestAnswer(questionItem) {
   return Profile.getPersonalAnswer(questionItem.key) || questionItem.answers[0];
 }
 
-// Short replies like "Yes." or "Okay." fit many questions, so they are never used as wrong options.
-const GENERIC_REPLY_PATTERN = /^(yes|no|okay|here|thank|of course|one moment)/i;
+// Replies that fit almost any question are never used as wrong options: short replies
+// like "Yes." or "Okay.", polite replies, "I don't know", and questions back like "How long?".
+const GENERIC_REPLY_PATTERN = /^(yes|no|okay|here|of course|one moment|sure|fine|good|great|very|just|not|nothing|a little|only a little|i don't know|i am not sure|i am fine)\b|thank|sorry|\?$/i;
 
-// One good answer plus answers that belong to other questions.
-function buildAnswerOptions(questionItem, correctAnswer, otherQuestions, optionCount = 3) {
+// One good answer plus wrong answers. The wrong answers come from the question's own
+// "wrongOptions" list first, then from questions about other subjects, so a wrong
+// option is never also a good answer (no family answers for "Who are you visiting?").
+function buildAnswerOptions(questionItem, correctAnswer, optionCount = 3) {
   const options = [{ text: correctAnswer.en, isCorrect: true }];
   const usedTexts = new Set(questionItem.answers.map((answer) => answer.en));
   usedTexts.add(correctAnswer.en);
 
-  const allQuestions = Object.values(Data.itemsByKey).filter((item) => item.section === 'questions');
-  for (const other of [...shuffle(otherQuestions), ...shuffle(allQuestions)]) {
-    if (options.length === optionCount) break;
-    if (other === questionItem) continue;
-    const answer = shuffle(other.answers).find((candidate) =>
-      !usedTexts.has(candidate.en) && !GENERIC_REPLY_PATTERN.test(candidate.en));
-    if (!answer) continue;
+  const addWrongOption = (answer) => {
+    if (options.length === optionCount || usedTexts.has(answer.en)) return;
     usedTexts.add(answer.en);
     options.push({ text: answer.en, isCorrect: false });
+  };
+
+  shuffle(questionItem.wrongOptions || []).forEach(addWrongOption);
+
+  for (const other of getUnrelatedQuestions(questionItem)) {
+    if (options.length === optionCount) break;
+    const answer = shuffle(other.answers).find((candidate) =>
+      !usedTexts.has(candidate.en) && !GENERIC_REPLY_PATTERN.test(candidate.en));
+    if (answer) addWrongOption(answer);
   }
   return shuffle(options);
+}
+
+// Questions that share no subject with this question: other topics first, then the same topic.
+function getUnrelatedQuestions(questionItem) {
+  const subjects = questionItem.subjects || [];
+  const unrelated = Object.values(Data.itemsByKey).filter((item) => item.section === 'questions' &&
+    item !== questionItem && !(item.subjects || []).some((subject) => subjects.includes(subject)));
+  const otherTopics = unrelated.filter((item) => item.category !== questionItem.category);
+  const sameTopic = unrelated.filter((item) => item.category === questionItem.category);
+  return [...shuffle(otherTopics), ...shuffle(sameTopic)];
 }
 
 // A big ✓ or ✗, followed by the right answer with its audio.

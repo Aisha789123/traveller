@@ -346,6 +346,7 @@
       "en": "Are you checking out?",
       "ur": "کیا آپ چیک آؤٹ کر رہے ہیں؟",
       "nl": "Gaat u uitchecken?",
+      "subjects": ["documents", "luggage"],
       "image": "",
       "answers": [
         {
@@ -366,6 +367,7 @@
       "en": "How was your stay?",
       "ur": "آپ کا قیام کیسا رہا؟",
       "nl": "Hoe was uw verblijf?",
+      "subjects": ["experience", "greeting"],
       "image": "",
       "answers": [
         {
@@ -386,6 +388,7 @@
       "en": "Where are you flying to?",
       "ur": "آپ کہاں جا رہے ہیں؟",
       "nl": "Waar vliegt u naartoe?",
+      "subjects": ["place", "origin"],
       "image": "",
       "answers": [
         {
@@ -411,6 +414,7 @@
       "en": "Passport, please.",
       "ur": "پاسپورٹ دیجیے۔",
       "nl": "Uw paspoort, alstublieft.",
+      "subjects": ["documents"],
       "image": "",
       "answers": [
         {
@@ -431,6 +435,7 @@
       "en": "How many bags are you checking in?",
       "ur": "آپ کتنے بیگ جمع کروا رہے ہیں؟",
       "nl": "Hoeveel tassen checkt u in?",
+      "subjects": ["luggage", "count"],
       "image": "",
       "answers": [
         {
@@ -451,6 +456,7 @@
       "en": "Your suitcase is too heavy.",
       "ur": "آپ کا سوٹ کیس زیادہ بھاری ہے۔",
       "nl": "Uw koffer is te zwaar.",
+      "subjects": ["luggage", "money"],
       "image": "",
       "answers": [
         {
@@ -476,6 +482,7 @@
       "en": "Did you pack your bag yourself?",
       "ur": "کیا آپ نے اپنا بیگ خود پیک کیا ہے؟",
       "nl": "Heeft u uw tas zelf ingepakt?",
+      "subjects": ["luggage", "people"],
       "image": "",
       "answers": [
         {
@@ -496,6 +503,7 @@
       "en": "How long did you stay in the Netherlands?",
       "ur": "آپ نیدرلینڈز میں کتنے عرصے رہے؟",
       "nl": "Hoe lang bent u in Nederland geweest?",
+      "subjects": ["time"],
       "image": "",
       "answers": [
         {
@@ -516,6 +524,7 @@
       "en": "Do you have liquids in your hand luggage?",
       "ur": "کیا آپ کے ہاتھ کے سامان میں مائع چیزیں ہیں؟",
       "nl": "Heeft u vloeistoffen in uw handbagage?",
+      "subjects": ["luggage"],
       "image": "",
       "answers": [
         {
@@ -536,6 +545,7 @@
       "en": "When will you come back?",
       "ur": "آپ دوبارہ کب آئیں گے؟",
       "nl": "Wanneer kom je terug?",
+      "subjects": ["time"],
       "image": "",
       "answers": [
         {
@@ -556,6 +566,7 @@
       "en": "Will you call us when you arrive?",
       "ur": "کیا پہنچ کر آپ ہمیں فون کریں گے؟",
       "nl": "Bel je ons als je bent aangekomen?",
+      "subjects": ["phone", "time"],
       "image": "",
       "answers": [
         {

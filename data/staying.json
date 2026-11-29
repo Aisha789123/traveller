@@ -370,6 +370,7 @@
       "en": "Do you have a booking?",
       "ur": "کیا آپ کی بکنگ ہے؟",
       "nl": "Heeft u een reservering?",
+      "subjects": ["documents", "identity"],
       "image": "",
       "answers": [
         {
@@ -395,6 +396,7 @@
       "en": "Can I see your passport, please?",
       "ur": "کیا میں آپ کا پاسپورٹ دیکھ سکتا ہوں؟",
       "nl": "Mag ik uw paspoort zien?",
+      "subjects": ["documents"],
       "image": "",
       "answers": [
         {
@@ -415,6 +417,7 @@
       "en": "How many nights?",
       "ur": "کتنی راتیں؟",
       "nl": "Hoeveel nachten?",
+      "subjects": ["time", "count"],
       "image": "",
       "answers": [
         {
@@ -435,6 +438,7 @@
       "en": "Would you like breakfast?",
       "ur": "کیا آپ ناشتہ لیں گے؟",
       "nl": "Wilt u ontbijt?",
+      "subjects": ["food"],
       "image": "",
       "answers": [
         {
@@ -455,6 +459,7 @@
       "en": "Did you sleep well?",
       "ur": "کیا آپ اچھی طرح سوئے؟",
       "nl": "Heeft u goed geslapen?",
+      "subjects": ["experience", "health"],
       "image": "",
       "answers": [
         {
@@ -475,6 +480,7 @@
       "en": "Are you hungry?",
       "ur": "کیا آپ کو بھوک لگی ہے؟",
       "nl": "Heeft u honger?",
+      "subjects": ["food"],
       "image": "",
       "answers": [
         {
@@ -495,6 +501,7 @@
       "en": "Would you like tea?",
       "ur": "کیا آپ چائے پئیں گے؟",
       "nl": "Wilt u thee?",
+      "subjects": ["food"],
       "image": "",
       "answers": [
         {
@@ -515,6 +522,7 @@
       "en": "Make yourself at home.",
       "ur": "اسے اپنا ہی گھر سمجھیں۔",
       "nl": "Doe alsof je thuis bent.",
+      "subjects": ["greeting"],
       "image": "",
       "answers": [
         {
@@ -535,6 +543,7 @@
       "en": "Do you need anything?",
       "ur": "کیا آپ کو کچھ چاہیے؟",
       "nl": "Heb je iets nodig?",
+      "subjects": ["help", "phone", "food", "shopping"],
       "image": "",
       "answers": [
         {
@@ -560,6 +569,7 @@
       "en": "What do you want to do today?",
       "ur": "آج آپ کیا کرنا چاہتے ہیں؟",
       "nl": "Wat wil je vandaag doen?",
+      "subjects": ["experience", "place", "purpose"],
       "image": "",
       "answers": [
         {

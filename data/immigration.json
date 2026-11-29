@@ -418,6 +418,7 @@
       "en": "Good morning. Passport, please.",
       "ur": "صبح بخیر۔ پاسپورٹ دیجیے۔",
       "nl": "Goedemorgen. Uw paspoort, alstublieft.",
+      "subjects": ["documents", "greeting"],
       "image": "",
       "answers": [
         {
@@ -438,6 +439,7 @@
       "en": "What is the purpose of your visit?",
       "ur": "آپ کے سفر کا مقصد کیا ہے؟",
       "nl": "Wat is het doel van uw bezoek?",
+      "subjects": ["purpose", "people"],
       "image": "",
       "answers": [
         {
@@ -463,6 +465,7 @@
       "en": "Why are you travelling?",
       "ur": "آپ کیوں سفر کر رہے ہیں؟",
       "nl": "Waarom reist u?",
+      "subjects": ["purpose", "people"],
       "image": "",
       "answers": [
         {
@@ -488,6 +491,7 @@
       "en": "Where are you going?",
       "ur": "آپ کہاں جا رہے ہیں؟",
       "nl": "Waar gaat u naartoe?",
+      "subjects": ["place", "people"],
       "image": "",
       "answers": [
         {
@@ -513,6 +517,7 @@
       "en": "Where are you from?",
       "ur": "آپ کہاں سے ہیں؟",
       "nl": "Waar komt u vandaan?",
+      "subjects": ["origin"],
       "image": "",
       "answers": [
         {
@@ -533,6 +538,7 @@
       "en": "Where are you coming from?",
       "ur": "آپ کہاں سے آ رہے ہیں؟",
       "nl": "Waar komt u nu vandaan?",
+      "subjects": ["origin", "place"],
       "image": "",
       "answers": [
         {
@@ -558,6 +564,7 @@
       "en": "How long will you stay?",
       "ur": "آپ کتنے عرصے کے لیے رہیں گے؟",
       "nl": "Hoe lang blijft u?",
+      "subjects": ["time"],
       "image": "",
       "answers": [
         {
@@ -583,6 +590,7 @@
       "en": "Where will you stay?",
       "ur": "آپ کہاں رہیں گے؟",
       "nl": "Waar verblijft u?",
+      "subjects": ["place", "people"],
       "image": "",
       "answers": [
         {
@@ -608,6 +616,7 @@
       "en": "What is the address where you will stay?",
       "ur": "جہاں آپ رہیں گے، اس جگہ کا پتہ کیا ہے؟",
       "nl": "Wat is het adres waar u verblijft?",
+      "subjects": ["place", "documents"],
       "image": "",
       "answers": [
         {
@@ -633,6 +642,7 @@
       "en": "Who are you visiting?",
       "ur": "آپ کس سے ملنے آئے ہیں؟",
       "nl": "Bij wie gaat u op bezoek?",
+      "subjects": ["people", "purpose"],
       "image": "",
       "answers": [
         {
@@ -658,6 +668,7 @@
       "en": "What is their relationship to you?",
       "ur": "ان کا آپ سے کیا رشتہ ہے؟",
       "nl": "Wat is uw relatie met die persoon?",
+      "subjects": ["people"],
       "image": "",
       "answers": [
         {
@@ -683,6 +694,7 @@
       "en": "Do you have a return ticket?",
       "ur": "کیا آپ کے پاس واپسی کا ٹکٹ ہے؟",
       "nl": "Heeft u een retourticket?",
+      "subjects": ["documents", "time"],
       "image": "",
       "answers": [
         {
@@ -703,6 +715,7 @@
       "en": "When are you going back?",
       "ur": "آپ واپس کب جائیں گے؟",
       "nl": "Wanneer gaat u terug?",
+      "subjects": ["time", "documents"],
       "image": "",
       "answers": [
         {
@@ -728,6 +741,7 @@
       "en": "Do you have an invitation letter?",
       "ur": "کیا آپ کے پاس دعوت نامہ ہے؟",
       "nl": "Heeft u een uitnodigingsbrief?",
+      "subjects": ["documents", "people"],
       "image": "",
       "answers": [
         {
@@ -748,6 +762,7 @@
       "en": "Do you have travel insurance?",
       "ur": "کیا آپ کے پاس سفری انشورنس ہے؟",
       "nl": "Heeft u een reisverzekering?",
+      "subjects": ["documents"],
       "image": "",
       "answers": [
         {
@@ -768,6 +783,7 @@
       "en": "How much money do you have with you?",
       "ur": "آپ کے پاس کتنے پیسے ہیں؟",
       "nl": "Hoeveel geld heeft u bij u?",
+      "subjects": ["money", "people"],
       "image": "",
       "answers": [
         {
@@ -793,6 +809,7 @@
       "en": "What is your job in Pakistan?",
       "ur": "پاکستان میں آپ کیا کام کرتے ہیں؟",
       "nl": "Wat is uw werk in Pakistan?",
+      "subjects": ["work"],
       "image": "",
       "answers": [
         {
@@ -818,6 +835,7 @@
       "en": "Have you been to Europe before?",
       "ur": "کیا آپ پہلے کبھی یورپ آئے ہیں؟",
       "nl": "Bent u eerder in Europa geweest?",
+      "subjects": ["experience", "time"],
       "image": "",
       "answers": [
         {
@@ -838,6 +856,7 @@
       "en": "Are you travelling alone?",
       "ur": "کیا آپ اکیلے سفر کر رہے ہیں؟",
       "nl": "Reist u alleen?",
+      "subjects": ["people"],
       "image": "",
       "answers": [
         {
@@ -863,6 +882,7 @@
       "en": "Who paid for your ticket?",
       "ur": "آپ کے ٹکٹ کے پیسے کس نے دیے؟",
       "nl": "Wie heeft uw ticket betaald?",
+      "subjects": ["money", "people"],
       "image": "",
       "answers": [
         {
@@ -883,6 +903,7 @@
       "en": "Is someone waiting for you?",
       "ur": "کیا کوئی آپ کا انتظار کر رہا ہے؟",
       "nl": "Wacht er iemand op u?",
+      "subjects": ["people", "place"],
       "image": "",
       "answers": [
         {
@@ -903,6 +924,7 @@
       "en": "Do you have the phone number of the person you are visiting?",
       "ur": "کیا آپ کے پاس اس شخص کا فون نمبر ہے جس سے آپ ملنے آئے ہیں؟",
       "nl": "Heeft u het telefoonnummer van de persoon die u bezoekt?",
+      "subjects": ["phone", "documents", "people"],
       "image": "",
       "answers": [
         {
@@ -923,6 +945,7 @@
       "en": "Can I see your visa?",
       "ur": "کیا میں آپ کا ویزا دیکھ سکتا ہوں؟",
       "nl": "Mag ik uw visum zien?",
+      "subjects": ["documents"],
       "image": "",
       "answers": [
         {
@@ -943,6 +966,7 @@
       "en": "Please look at the camera.",
       "ur": "برائے مہربانی کیمرے کی طرف دیکھیں۔",
       "nl": "Kijk in de camera, alstublieft.",
+      "subjects": ["instructions"],
       "image": "",
       "answers": [
         {
@@ -963,6 +987,7 @@
       "en": "Put your fingers here, please.",
       "ur": "برائے مہربانی اپنی انگلیاں یہاں رکھیں۔",
       "nl": "Legt u uw vingers hier, alstublieft.",
+      "subjects": ["instructions"],
       "image": "",
       "answers": [
         {
@@ -983,6 +1008,7 @@
       "en": "Please wait here.",
       "ur": "برائے مہربانی یہاں انتظار کریں۔",
       "nl": "Wacht u hier, alstublieft.",
+      "subjects": ["instructions", "time"],
       "image": "",
       "answers": [
         {
@@ -1003,6 +1029,7 @@
       "en": "Welcome to the Netherlands. Enjoy your stay.",
       "ur": "نیدرلینڈز میں خوش آمدید۔ اچھا وقت گزاریں۔",
       "nl": "Welkom in Nederland. Een fijn verblijf.",
+      "subjects": ["greeting"],
       "image": "",
       "answers": [
         {

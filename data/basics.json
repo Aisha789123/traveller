@@ -967,6 +967,7 @@
       "en": "Can I help you?",
       "ur": "کیا میں آپ کی مدد کر سکتا ہوں؟",
       "nl": "Kan ik u helpen?",
+      "subjects": ["help", "place", "food", "shopping"],
       "image": "",
       "answers": [
         {
@@ -992,6 +993,7 @@
       "en": "Do you understand?",
       "ur": "کیا آپ کو سمجھ آئی؟",
       "nl": "Begrijpt u het?",
+      "subjects": ["language"],
       "image": "",
       "answers": [
         {
@@ -1017,6 +1019,7 @@
       "en": "Do you speak English?",
       "ur": "کیا آپ انگریزی بولتے ہیں؟",
       "nl": "Spreekt u Engels?",
+      "subjects": ["language"],
       "image": "",
       "answers": [
         {
@@ -1037,6 +1040,7 @@
       "en": "Do you speak Dutch?",
       "ur": "کیا آپ ڈچ بولتے ہیں؟",
       "nl": "Spreekt u Nederlands?",
+      "subjects": ["language"],
       "image": "",
       "answers": [
         {
@@ -1057,6 +1061,7 @@
       "en": "How are you?",
       "ur": "آپ کیسے ہیں؟",
       "nl": "Hoe gaat het met u?",
+      "subjects": ["greeting", "health"],
       "image": "",
       "answers": [
         {
@@ -1082,6 +1087,7 @@
       "en": "Do you need help?",
       "ur": "کیا آپ کو مدد چاہیے؟",
       "nl": "Heeft u hulp nodig?",
+      "subjects": ["help", "food", "shopping"],
       "image": "",
       "answers": [
         {
@@ -1102,6 +1108,7 @@
       "en": "Are you okay?",
       "ur": "کیا آپ ٹھیک ہیں؟",
       "nl": "Gaat het goed met u?",
+      "subjects": ["help", "health"],
       "image": "",
       "answers": [
         {
@@ -1122,6 +1129,7 @@
       "en": "Anything else?",
       "ur": "کچھ اور؟",
       "nl": "Verder nog iets?",
+      "subjects": ["help", "food", "shopping"],
       "image": "",
       "answers": [
         {
@@ -1142,6 +1150,7 @@
       "en": "Sorry?",
       "ur": "جی؟ (انہیں آپ کی بات سمجھ نہیں آئی)",
       "nl": "Sorry? / Pardon?",
+      "subjects": ["language", "place"],
       "image": "",
       "answers": [
         {
@@ -1162,6 +1171,7 @@
       "en": "Do you know what time it is?",
       "ur": "کیا آپ کو معلوم ہے کیا وقت ہوا ہے؟",
       "nl": "Weet u hoe laat het is?",
+      "subjects": ["time"],
       "image": "",
       "answers": [
         {

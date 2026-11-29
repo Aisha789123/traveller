@@ -442,6 +442,7 @@
       "en": "What is your name?",
       "ur": "آپ کا نام کیا ہے؟",
       "nl": "Wat is uw naam?",
+      "subjects": ["identity"],
       "image": "",
       "answers": [
         {
@@ -467,6 +468,7 @@
       "en": "How old are you?",
       "ur": "آپ کی عمر کتنی ہے؟",
       "nl": "Hoe oud bent u?",
+      "subjects": ["identity"],
       "image": "",
       "answers": [
         {
@@ -492,6 +494,7 @@
       "en": "Where are you from?",
       "ur": "آپ کہاں سے ہیں؟",
       "nl": "Waar komt u vandaan?",
+      "subjects": ["origin"],
       "image": "",
       "answers": [
         {
@@ -517,6 +520,7 @@
       "en": "Which city are you from?",
       "ur": "آپ کس شہر سے ہیں؟",
       "nl": "Uit welke stad komt u?",
+      "subjects": ["origin"],
       "image": "",
       "answers": [
         {
@@ -542,6 +546,7 @@
       "en": "Where do you live?",
       "ur": "آپ کہاں رہتے ہیں؟",
       "nl": "Waar woont u?",
+      "subjects": ["origin", "place"],
       "image": "",
       "answers": [
         {
@@ -562,6 +567,7 @@
       "en": "What do you do?",
       "ur": "آپ کیا کام کرتے ہیں؟",
       "nl": "Wat doet u voor werk?",
+      "subjects": ["work"],
       "image": "",
       "answers": [
         {
@@ -587,6 +593,7 @@
       "en": "Are you married?",
       "ur": "کیا آپ شادی شدہ ہیں؟",
       "nl": "Bent u getrouwd?",
+      "subjects": ["people"],
       "image": "",
       "answers": [
         {
@@ -607,6 +614,7 @@
       "en": "Do you have children?",
       "ur": "کیا آپ کے بچے ہیں؟",
       "nl": "Heeft u kinderen?",
+      "subjects": ["people"],
       "image": "",
       "answers": [
         {
@@ -632,6 +640,7 @@
       "en": "What languages do you speak?",
       "ur": "آپ کون سی زبانیں بولتے ہیں؟",
       "nl": "Welke talen spreekt u?",
+      "subjects": ["language"],
       "image": "",
       "answers": [
         {
@@ -652,6 +661,7 @@
       "en": "Is this your first time in Europe?",
       "ur": "کیا آپ پہلی بار یورپ آئے ہیں؟",
       "nl": "Is dit uw eerste keer in Europa?",
+      "subjects": ["experience", "time"],
       "image": "",
       "answers": [
         {
@@ -672,6 +682,7 @@
       "en": "Why are you here?",
       "ur": "آپ یہاں کیوں آئے ہیں؟",
       "nl": "Waarom bent u hier?",
+      "subjects": ["purpose", "people"],
       "image": "",
       "answers": [
         {
@@ -692,6 +703,7 @@
       "en": "Who are you visiting?",
       "ur": "آپ کس سے ملنے آئے ہیں؟",
       "nl": "Bij wie gaat u op bezoek?",
+      "subjects": ["people", "purpose"],
       "image": "",
       "answers": [
         {
@@ -712,6 +724,7 @@
       "en": "How long are you staying?",
       "ur": "آپ کتنے دن رہیں گے؟",
       "nl": "Hoe lang blijft u?",
+      "subjects": ["time"],
       "image": "",
       "answers": [
         {
@@ -732,6 +745,7 @@
       "en": "Where are you staying?",
       "ur": "آپ کہاں ٹھہرے ہوئے ہیں؟",
       "nl": "Waar verblijft u?",
+      "subjects": ["place", "people"],
       "image": "",
       "answers": [
         {
@@ -752,6 +766,7 @@
       "en": "Do you like the Netherlands?",
       "ur": "کیا آپ کو نیدرلینڈز اچھا لگا؟",
       "nl": "Vindt u Nederland leuk?",
+      "subjects": ["experience"],
       "image": "",
       "answers": [
         {

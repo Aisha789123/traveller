@@ -48,10 +48,9 @@ const InterviewPage = {
     ].filter(Boolean);
     chosen.sort((first, second) => allQuestions.indexOf(first) - allQuestions.indexOf(second));
 
-    const allOtherQuestions = allQuestions.filter((item) => item.id !== this.lastQuestionId);
     return [byId(this.firstQuestionId), ...chosen].filter(Boolean).map((item) => {
       const correctAnswer = getBestAnswer(item);
-      return { item, correctAnswer, options: buildAnswerOptions(item, correctAnswer, allOtherQuestions) };
+      return { item, correctAnswer, options: buildAnswerOptions(item, correctAnswer) };
     });
   },
 

@@ -386,6 +386,7 @@
       "en": "Are you lost?",
       "ur": "کیا آپ راستہ بھول گئے ہیں؟",
       "nl": "Bent u verdwaald?",
+      "subjects": ["place", "help"],
       "image": "",
       "answers": [
         {
@@ -411,6 +412,7 @@
       "en": "Where do you want to go?",
       "ur": "آپ کہاں جانا چاہتے ہیں؟",
       "nl": "Waar wilt u naartoe?",
+      "subjects": ["place"],
       "image": "",
       "answers": [
         {
@@ -436,6 +438,7 @@
       "en": "Go straight on, then turn left.",
       "ur": "سیدھا جائیں، پھر بائیں مڑیں۔",
       "nl": "Ga rechtdoor en dan links.",
+      "subjects": ["place"],
       "image": "",
       "answers": [
         {
@@ -456,6 +459,7 @@
       "en": "Turn right at the traffic lights.",
       "ur": "ٹریفک کی بتیوں سے دائیں مڑیں۔",
       "nl": "Bij het stoplicht rechtsaf.",
+      "subjects": ["place"],
       "image": "",
       "answers": [
         {
@@ -476,6 +480,7 @@
       "en": "It is very close. Five minutes.",
       "ur": "یہ بہت قریب ہے۔ پانچ منٹ۔",
       "nl": "Het is heel dichtbij. Vijf minuten.",
+      "subjects": ["place", "time"],
       "image": "",
       "answers": [
         {
@@ -496,6 +501,7 @@
       "en": "It is far. Take the bus.",
       "ur": "یہ دور ہے۔ بس لے لیں۔",
       "nl": "Het is ver. Neem de bus.",
+      "subjects": ["place", "travel"],
       "image": "",
       "answers": [
         {
@@ -516,6 +522,7 @@
       "en": "It is around the corner.",
       "ur": "یہ موڑ کے ساتھ ہی ہے۔",
       "nl": "Het is om de hoek.",
+      "subjects": ["place"],
       "image": "",
       "answers": [
         {
@@ -536,6 +543,7 @@
       "en": "It is on the left, next to the bank.",
       "ur": "یہ بائیں طرف ہے، بینک کے ساتھ۔",
       "nl": "Het is links, naast de bank.",
+      "subjects": ["place"],
       "image": "",
       "answers": [
         {
@@ -556,6 +564,7 @@
       "en": "Do you have the address?",
       "ur": "کیا آپ کے پاس پتہ ہے؟",
       "nl": "Heeft u het adres?",
+      "subjects": ["place", "documents"],
       "image": "",
       "answers": [
         {
@@ -576,6 +585,7 @@
       "en": "It is upstairs, on the first floor.",
       "ur": "یہ اوپر، پہلی منزل پر ہے۔",
       "nl": "Het is boven, op de eerste verdieping.",
+      "subjects": ["place"],
       "image": "",
       "answers": [
         {
