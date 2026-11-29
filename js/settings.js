@@ -70,7 +70,7 @@ const SettingsPage = {
     });
     return `
       <select class="text-input" id="setting-voice">${options.join('')}</select>
-      <button type="button" class="button" data-action="speak" data-text="Hello! Welcome to the Netherlands.">🔊 ${label('testVoice')}</button>`;
+      <button type="button" class="button" data-action="speak" data-text="Hello! Welcome to Europe.">🔊 ${label('testVoice')}</button>`;
   },
 
   bindEvents() {

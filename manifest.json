@@ -1,7 +1,7 @@
 {
   "name": "Traveller",
   "short_name": "Traveller",
-  "description": "English for your trip to the Netherlands, for Urdu speakers.",
+  "description": "English for your trip to Europe, for Urdu speakers.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

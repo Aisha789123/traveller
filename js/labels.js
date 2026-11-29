@@ -1,6 +1,6 @@
 // Interface labels in English and Urdu.
 const LABELS = {
-  welcome: { en: 'English for your trip to the Netherlands', ur: 'نیدرلینڈز کے سفر کے لیے انگریزی' },
+  welcome: { en: 'English for your trip to Europe', ur: 'یورپ کے سفر کے لیے انگریزی' },
   home: { en: 'Home', ur: 'ہوم' },
   practice: { en: 'Practice', ur: 'مشق' },
   interview: { en: 'Interview', ur: 'انٹرویو' },
@@ -43,8 +43,8 @@ const LABELS = {
     ur: 'پاسپورٹ کنٹرول کے سوالوں کی مشق کریں۔'
   },
   interviewIntro: {
-    en: 'You have just landed at Schiphol Airport. The officer at passport control asks you some questions. Listen and choose the best answer.',
-    ur: 'آپ ابھی اسخیپول ایئرپورٹ پر اترے ہیں۔ پاسپورٹ کنٹرول پر افسر آپ سے کچھ سوال پوچھے گا۔ غور سے سنیں اور بہترین جواب چنیں۔'
+    en: 'You have just landed at an airport in Europe. The officer at passport control asks you some questions. Listen and choose the best answer.',
+    ur: 'آپ ابھی یورپ کے ایک ایئرپورٹ پر اترے ہیں۔ پاسپورٹ کنٹرول پر افسر آپ سے کچھ سوال پوچھے گا۔ غور سے سنیں اور بہترین جواب چنیں۔'
   },
   correctAnswers: { en: 'Questions and good answers', ur: 'سوال اور اچھے جواب' },
   correct: { en: 'Correct!', ur: 'درست!' },
@@ -108,7 +108,7 @@ const LABELS = {
     en: 'No difficult cards yet. Tap ⭐ on a card to add it here.',
     ur: 'ابھی کوئی مشکل کارڈ نہیں۔ کسی کارڈ پر ⭐ دبائیں۔'
   },
-  showDutch: { en: 'Show Dutch translation', ur: 'ڈچ ترجمہ دکھائیں' },
+  showDutch: { en: 'Show Dutch translation (for the Netherlands)', ur: 'ڈچ ترجمہ دکھائیں (نیدرلینڈز کے لیے)' },
   autoPlay: { en: 'Play English audio automatically', ur: 'انگریزی آواز خود بخود چلائیں' },
   voice: { en: 'English voice', ur: 'انگریزی آواز' },
   testVoice: { en: 'Test voice', ur: 'آواز آزمائیں' },
