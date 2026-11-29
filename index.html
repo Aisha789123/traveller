@@ -18,7 +18,6 @@
     <div class="app-header-inner">
       <button type="button" class="header-button" id="back-button" aria-label="Back" hidden>←</button>
       <h1 class="app-title" id="page-title">Traveller</h1>
-      <a class="header-button" href="#/settings" aria-label="Settings">⚙️</a>
     </div>
   </header>
 
@@ -27,11 +26,28 @@
   </main>
 
   <nav class="bottom-nav" aria-label="Main">
-    <a class="nav-link" href="#/home" data-nav="home"><span class="nav-icon">🏠</span><span class="nav-text">Home</span></a>
-    <a class="nav-link" href="#/practice" data-nav="practice"><span class="nav-icon">🎯</span><span class="nav-text">Practice</span></a>
-    <a class="nav-link" href="#/interview" data-nav="interview"><span class="nav-icon">🛂</span><span class="nav-text">Interview</span></a>
-    <a class="nav-link" href="#/difficult" data-nav="difficult"><span class="nav-icon">⭐</span><span class="nav-text">Difficult</span></a>
-    <a class="nav-link" href="#/my-story" data-nav="my-story"><span class="nav-icon">👤</span><span class="nav-text">My story</span></a>
+    <div class="bottom-nav-inner">
+      <a class="nav-link" href="#/home" data-nav="home">
+        <span class="nav-icon" aria-hidden="true">🏠</span>
+        <span class="nav-text">Home</span>
+        <span class="nav-text-urdu" lang="ur" dir="rtl">ہوم</span>
+      </a>
+      <a class="nav-link" href="#/topics" data-nav="topics">
+        <span class="nav-icon" aria-hidden="true">📚</span>
+        <span class="nav-text">Topics</span>
+        <span class="nav-text-urdu" lang="ur" dir="rtl">موضوعات</span>
+      </a>
+      <a class="nav-link" href="#/practice" data-nav="practice">
+        <span class="nav-icon" aria-hidden="true">🎯</span>
+        <span class="nav-text">Practice</span>
+        <span class="nav-text-urdu" lang="ur" dir="rtl">مشق</span>
+      </a>
+      <a class="nav-link" href="#/me" data-nav="me">
+        <span class="nav-icon" aria-hidden="true">👤</span>
+        <span class="nav-text">Me</span>
+        <span class="nav-text-urdu" lang="ur" dir="rtl">میں</span>
+      </a>
+    </div>
   </nav>
 
   <script src="js/storage.js"></script>
@@ -50,6 +66,7 @@
   <script src="js/profile.js"></script>
   <script src="js/plan.js"></script>
   <script src="js/settings.js"></script>
+  <script src="js/me.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

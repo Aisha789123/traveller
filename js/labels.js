@@ -6,11 +6,13 @@ const LABELS = {
   interview: { en: 'Interview', ur: 'انٹرویو' },
   difficult: { en: 'Difficult', ur: 'مشکل' },
   myStory: { en: 'My story', ur: 'میری کہانی' },
+  me: { en: 'Me', ur: 'میں' },
   settings: { en: 'Settings', ur: 'سیٹنگز' },
   back: { en: 'Back', ur: 'پیچھے' },
   next: { en: 'Next', ur: 'آگے' },
   finish: { en: 'Finish', ur: 'ختم' },
   cards: { en: 'cards', ur: 'کارڈز' },
+  sentences: { en: 'sentences', ur: 'جملے' },
   all: { en: 'All', ur: 'سب' },
   categories: { en: 'Topics', ur: 'موضوعات' },
   words: { en: 'Words', ur: 'الفاظ' },
@@ -28,7 +30,6 @@ const LABELS = {
   interviewSimulation: { en: 'Airport interview', ur: 'ایئرپورٹ انٹرویو' },
   practiseDifficult: { en: 'Practise difficult', ur: 'مشکل کارڈز کی مشق' },
   mixedPractice: { en: 'Mixed practice', ur: 'ملی جلی مشق' },
-  byTopic: { en: 'Practise by topic', ur: 'موضوع کے حساب سے مشق' },
   interviewIntroShort: {
     en: 'Practise the questions at passport control.',
     ur: 'پاسپورٹ کنٹرول کے سوالوں کی مشق کریں۔'

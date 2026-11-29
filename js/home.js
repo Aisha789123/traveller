@@ -30,4 +30,17 @@ const HomePage = {
   }
 };
 
+const TopicsPage = {
+  render() {
+    Router.setTitle(LABELS.categories.en);
+    Router.render(`
+      <h2 class="section-title">${label('categories')}</h2>
+      <div class="category-grid">
+        ${Data.categories.map((category, index) => HomePage.categoryCard(category, index)).join('')}
+      </div>
+    `);
+  }
+};
+
 Router.register('home', () => HomePage.render());
+Router.register('topics', () => TopicsPage.render());

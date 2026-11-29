@@ -169,6 +169,140 @@ textarea {
 }
 
 /* ==========================================================================
+   Bottom navigation
+   ========================================================================== */
+
+.bottom-nav {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 10;
+  padding-bottom: env(safe-area-inset-bottom);
+  background: var(--color-surface);
+  box-shadow: 0 -2px 12px rgba(27, 38, 41, 0.12);
+}
+
+.bottom-nav-inner {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  max-width: var(--content-width);
+  height: var(--nav-height);
+  margin: 0 auto;
+  padding: 6px 8px;
+}
+
+.nav-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  border-radius: var(--radius-small);
+  color: var(--color-muted);
+  text-decoration: none;
+}
+
+.nav-icon {
+  font-size: 26px;
+  line-height: 1.1;
+}
+
+.nav-text {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.nav-text-urdu {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.nav-link.is-active {
+  background: var(--color-primary-light);
+  color: var(--color-primary-dark);
+}
+
+.nav-link.is-active .nav-text {
+  font-weight: 800;
+}
+
+/* ==========================================================================
+   Menu rows (Me page)
+   ========================================================================== */
+
+.me-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space);
+}
+
+.me-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--color-primary-light);
+  font-size: 36px;
+}
+
+.me-name {
+  font-size: 24px;
+}
+
+.menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.menu-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 72px;
+  padding: 10px var(--space);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  box-shadow: var(--shadow);
+  color: var(--color-text);
+  font-size: 19px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.menu-icon {
+  font-size: 30px;
+}
+
+.menu-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.menu-text .label-ur {
+  font-weight: 400;
+}
+
+.menu-detail {
+  display: block;
+  color: var(--color-muted);
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.menu-arrow {
+  color: var(--color-primary);
+  font-size: 34px;
+  line-height: 1;
+}
+
+/* ==========================================================================
    Text blocks (English, Urdu, Dutch)
    ========================================================================== */
 
@@ -205,41 +339,6 @@ textarea {
   font-size: 22px;
   text-decoration: none;
   cursor: pointer;
-}
-
-.bottom-nav {
-  position: fixed;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  z-index: 10;
-  display: flex;
-  height: var(--nav-height);
-  padding-bottom: env(safe-area-inset-bottom);
-  background: var(--color-surface);
-  border-top: 1px solid var(--color-border);
-}
-
-.nav-link {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 2px;
-  color: var(--color-muted);
-  font-size: 12px;
-  text-decoration: none;
-}
-
-.nav-icon {
-  font-size: 24px;
-  line-height: 1;
-}
-
-.nav-link.is-active {
-  color: var(--color-primary);
-  font-weight: 700;
 }
 
 .phrase-english-row {

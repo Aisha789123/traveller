@@ -2,6 +2,21 @@
 // Works on GitHub Pages without any server setup.
 const Router = {
   routes: {},
+  // Which bottom navigation item is active for each page.
+  navigationSections: {
+    home: 'home',
+    day: 'home',
+    topics: 'topics',
+    category: 'topics',
+    practice: 'practice',
+    quiz: 'practice',
+    learn: 'practice',
+    interview: 'practice',
+    me: 'me',
+    'my-story': 'me',
+    settings: 'me',
+    difficult: 'me'
+  },
   appElement: null,
   // Called before leaving a page, e.g. to stop audio.
   leaveHandler: null,
@@ -54,8 +69,15 @@ const Router = {
 
   updateNavigation(routeName) {
     document.getElementById('back-button').hidden = routeName === 'home';
+    const activeSection = this.navigationSections[routeName];
     document.querySelectorAll('[data-nav]').forEach((link) => {
-      link.classList.toggle('is-active', link.dataset.nav === routeName);
+      const isActive = link.dataset.nav === activeSection;
+      link.classList.toggle('is-active', isActive);
+      if (isActive) {
+        link.setAttribute('aria-current', 'page');
+      } else {
+        link.removeAttribute('aria-current');
+      }
     });
   },
 

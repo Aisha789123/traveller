@@ -25,17 +25,6 @@ const PracticePage = {
         </div>
       </section>
 
-      <section class="page-section">
-        <h2 class="section-title">${label('byTopic')}</h2>
-        <div class="topic-list">
-          ${Data.categories.map((category) => `
-            <a class="topic-row" href="${routeLink('category', { id: category.id })}">
-              ${itemPicture(category, 'topic-emoji')}
-              <span class="topic-title">${escapeHtml(category.title.en)}</span>
-              <span class="topic-title-urdu" lang="ur" dir="rtl">${escapeHtml(category.title.ur)}</span>
-            </a>`).join('')}
-        </div>
-      </section>
     `);
   }
 };
